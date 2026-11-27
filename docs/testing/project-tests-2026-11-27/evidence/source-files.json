@@ -1,0 +1,3442 @@
+[
+  {
+    "original_project_path": "competitor-analysis-setup-20261029-current/smoke-report/report.html",
+    "archive_path": "artifacts/install-smoke/report.html",
+    "original_sha256": "9c38ec87b41faf192a43ed055c1340b9c717ca3cc8d164a998263b9af7d9bd6d",
+    "archive_sha256": "9c38ec87b41faf192a43ed055c1340b9c717ca3cc8d164a998263b9af7d9bd6d",
+    "bytes": 15978,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "competitor-analysis-setup-20261029-current/smoke-report/report_data.json",
+    "archive_path": "artifacts/install-smoke/report_data.json",
+    "original_sha256": "8faf08e4c95dcba8d59e09d4ed91d2c0abc13ece40b44bbd6e903dda59293a63",
+    "archive_sha256": "8faf08e4c95dcba8d59e09d4ed91d2c0abc13ece40b44bbd6e903dda59293a63",
+    "bytes": 10660,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "competitor-analysis-setup-20261029-current/smoke-report/classification.json",
+    "archive_path": "artifacts/install-smoke/classification.json",
+    "original_sha256": "bf7ef3af6d11b4b2c4702f61025e253a42a2cfa1a1a13728f5b994cb94a4fd6e",
+    "archive_sha256": "bf7ef3af6d11b4b2c4702f61025e253a42a2cfa1a1a13728f5b994cb94a4fd6e",
+    "bytes": 498,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "competitor-analysis-setup-20261029-current/smoke-report/assets/current-32b91d0b63014d6c.png",
+    "archive_path": "artifacts/install-smoke/assets/current-32b91d0b63014d6c.png",
+    "original_sha256": "3afb66db99784bc0cb3537782df7dafa1c8449f0ab41039622b3bf9f8acfc429",
+    "archive_sha256": "3afb66db99784bc0cb3537782df7dafa1c8449f0ab41039622b3bf9f8acfc429",
+    "bytes": 913,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "competitor-analysis-setup-20261029-current/smoke-report/assets/59a306255564c1ab.png",
+    "archive_path": "artifacts/install-smoke/assets/59a306255564c1ab.png",
+    "original_sha256": "3afb66db99784bc0cb3537782df7dafa1c8449f0ab41039622b3bf9f8acfc429",
+    "archive_sha256": "3afb66db99784bc0cb3537782df7dafa1c8449f0ab41039622b3bf9f8acfc429",
+    "bytes": 913,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/final/report.html",
+    "archive_path": "artifacts/huya-original/report.html",
+    "original_sha256": "4a36c946d8914831930d42abd94b2bcb8bb7e1ba64ddefda31f0a7961b767ffd",
+    "archive_sha256": "4a36c946d8914831930d42abd94b2bcb8bb7e1ba64ddefda31f0a7961b767ffd",
+    "bytes": 84095,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/final/report_data.json",
+    "archive_path": "artifacts/huya-original/report_data.json",
+    "original_sha256": "84a83175f6145e1b46252c8c70e5b0cad3cfb5fbb397e94091ca94526a0ad61d",
+    "archive_sha256": "84a83175f6145e1b46252c8c70e5b0cad3cfb5fbb397e94091ca94526a0ad61d",
+    "bytes": 320623,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/final/classification.json",
+    "archive_path": "artifacts/huya-original/classification.json",
+    "original_sha256": "b92dcb6e0dbb9d32d027dff7570b9030e3c6af28e1c39d7a370c357eb4b93626",
+    "archive_sha256": "b92dcb6e0dbb9d32d027dff7570b9030e3c6af28e1c39d7a370c357eb4b93626",
+    "bytes": 8330,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/final/assets/current-a12310f662a9fba6.png",
+    "archive_path": "artifacts/huya-original/assets/current-a12310f662a9fba6.png",
+    "original_sha256": "12e27b9b4e5cad865db56e71c6f21005d3bec1538c9468e0255f74f3229fc51c",
+    "archive_sha256": "12e27b9b4e5cad865db56e71c6f21005d3bec1538c9468e0255f74f3229fc51c",
+    "bytes": 651817,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/final/assets/07f95a7f5c58912a.webp",
+    "archive_path": "artifacts/huya-original/assets/07f95a7f5c58912a.webp",
+    "original_sha256": "89b04aead5bc9e9b24d7d3814b863354a90c1746cde65492ff03c9326cb25f42",
+    "archive_sha256": "89b04aead5bc9e9b24d7d3814b863354a90c1746cde65492ff03c9326cb25f42",
+    "bytes": 149488,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/final/assets/df51b23095ef7d92.webp",
+    "archive_path": "artifacts/huya-original/assets/df51b23095ef7d92.webp",
+    "original_sha256": "b304b72dc491b449bd3e1d11be2b66f6aa3889b7979b8b64d927aeb06b0f34e2",
+    "archive_sha256": "b304b72dc491b449bd3e1d11be2b66f6aa3889b7979b8b64d927aeb06b0f34e2",
+    "bytes": 90194,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/final/assets/ca44a2bc543d5c28.webp",
+    "archive_path": "artifacts/huya-original/assets/ca44a2bc543d5c28.webp",
+    "original_sha256": "64a1c0013e2f8e46844c82812d8220102bd3ad44216cfb5435f5c36e7e4869c0",
+    "archive_sha256": "64a1c0013e2f8e46844c82812d8220102bd3ad44216cfb5435f5c36e7e4869c0",
+    "bytes": 72746,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/final/assets/b02f9f59196ecea9.webp",
+    "archive_path": "artifacts/huya-original/assets/b02f9f59196ecea9.webp",
+    "original_sha256": "1fd58e1f72c88d768696fc36522e360f4683b9909f5ce7955d95a95e68026c07",
+    "archive_sha256": "1fd58e1f72c88d768696fc36522e360f4683b9909f5ce7955d95a95e68026c07",
+    "bytes": 70628,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/final/assets/56ba95ee83ffcec5.webp",
+    "archive_path": "artifacts/huya-original/assets/56ba95ee83ffcec5.webp",
+    "original_sha256": "c6d7e044bc8b6308f25695b0da6af2e2e7df3e81b854e7f74698042fb6d38ace",
+    "archive_sha256": "c6d7e044bc8b6308f25695b0da6af2e2e7df3e81b854e7f74698042fb6d38ace",
+    "bytes": 164142,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/final/assets/142f2fead29b1c92.webp",
+    "archive_path": "artifacts/huya-original/assets/142f2fead29b1c92.webp",
+    "original_sha256": "da6f180f800124c2de377cc8228a4964a8d7fd483b9ee279d36f7a16ca3dfb8f",
+    "archive_sha256": "da6f180f800124c2de377cc8228a4964a8d7fd483b9ee279d36f7a16ca3dfb8f",
+    "bytes": 143904,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/final/assets/ba62a4a126b3fb8e.webp",
+    "archive_path": "artifacts/huya-original/assets/ba62a4a126b3fb8e.webp",
+    "original_sha256": "8d68d71ec2a9f6217fabfa55c332ade36ac30cf59e1230fa229a4cc937e907b9",
+    "archive_sha256": "8d68d71ec2a9f6217fabfa55c332ade36ac30cf59e1230fa229a4cc937e907b9",
+    "bytes": 137464,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/simplified/report.html",
+    "archive_path": "artifacts/huya-simplified/report.html",
+    "original_sha256": "4a36c946d8914831930d42abd94b2bcb8bb7e1ba64ddefda31f0a7961b767ffd",
+    "archive_sha256": "4a36c946d8914831930d42abd94b2bcb8bb7e1ba64ddefda31f0a7961b767ffd",
+    "bytes": 84095,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/simplified/report_data.json",
+    "archive_path": "artifacts/huya-simplified/report_data.json",
+    "original_sha256": "84a83175f6145e1b46252c8c70e5b0cad3cfb5fbb397e94091ca94526a0ad61d",
+    "archive_sha256": "84a83175f6145e1b46252c8c70e5b0cad3cfb5fbb397e94091ca94526a0ad61d",
+    "bytes": 320623,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/simplified/classification.json",
+    "archive_path": "artifacts/huya-simplified/classification.json",
+    "original_sha256": "b92dcb6e0dbb9d32d027dff7570b9030e3c6af28e1c39d7a370c357eb4b93626",
+    "archive_sha256": "b92dcb6e0dbb9d32d027dff7570b9030e3c6af28e1c39d7a370c357eb4b93626",
+    "bytes": 8330,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/simplified/assets/current-a12310f662a9fba6.png",
+    "archive_path": "artifacts/huya-simplified/assets/current-a12310f662a9fba6.png",
+    "original_sha256": "12e27b9b4e5cad865db56e71c6f21005d3bec1538c9468e0255f74f3229fc51c",
+    "archive_sha256": "12e27b9b4e5cad865db56e71c6f21005d3bec1538c9468e0255f74f3229fc51c",
+    "bytes": 651817,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/simplified/assets/07f95a7f5c58912a.webp",
+    "archive_path": "artifacts/huya-simplified/assets/07f95a7f5c58912a.webp",
+    "original_sha256": "89b04aead5bc9e9b24d7d3814b863354a90c1746cde65492ff03c9326cb25f42",
+    "archive_sha256": "89b04aead5bc9e9b24d7d3814b863354a90c1746cde65492ff03c9326cb25f42",
+    "bytes": 149488,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/simplified/assets/df51b23095ef7d92.webp",
+    "archive_path": "artifacts/huya-simplified/assets/df51b23095ef7d92.webp",
+    "original_sha256": "b304b72dc491b449bd3e1d11be2b66f6aa3889b7979b8b64d927aeb06b0f34e2",
+    "archive_sha256": "b304b72dc491b449bd3e1d11be2b66f6aa3889b7979b8b64d927aeb06b0f34e2",
+    "bytes": 90194,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/simplified/assets/ca44a2bc543d5c28.webp",
+    "archive_path": "artifacts/huya-simplified/assets/ca44a2bc543d5c28.webp",
+    "original_sha256": "64a1c0013e2f8e46844c82812d8220102bd3ad44216cfb5435f5c36e7e4869c0",
+    "archive_sha256": "64a1c0013e2f8e46844c82812d8220102bd3ad44216cfb5435f5c36e7e4869c0",
+    "bytes": 72746,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/simplified/assets/b02f9f59196ecea9.webp",
+    "archive_path": "artifacts/huya-simplified/assets/b02f9f59196ecea9.webp",
+    "original_sha256": "1fd58e1f72c88d768696fc36522e360f4683b9909f5ce7955d95a95e68026c07",
+    "archive_sha256": "1fd58e1f72c88d768696fc36522e360f4683b9909f5ce7955d95a95e68026c07",
+    "bytes": 70628,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/simplified/assets/56ba95ee83ffcec5.webp",
+    "archive_path": "artifacts/huya-simplified/assets/56ba95ee83ffcec5.webp",
+    "original_sha256": "c6d7e044bc8b6308f25695b0da6af2e2e7df3e81b854e7f74698042fb6d38ace",
+    "archive_sha256": "c6d7e044bc8b6308f25695b0da6af2e2e7df3e81b854e7f74698042fb6d38ace",
+    "bytes": 164142,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/simplified/assets/142f2fead29b1c92.webp",
+    "archive_path": "artifacts/huya-simplified/assets/142f2fead29b1c92.webp",
+    "original_sha256": "da6f180f800124c2de377cc8228a4964a8d7fd483b9ee279d36f7a16ca3dfb8f",
+    "archive_sha256": "da6f180f800124c2de377cc8228a4964a8d7fd483b9ee279d36f7a16ca3dfb8f",
+    "bytes": 143904,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/simplified/assets/ba62a4a126b3fb8e.webp",
+    "archive_path": "artifacts/huya-simplified/assets/ba62a4a126b3fb8e.webp",
+    "original_sha256": "8d68d71ec2a9f6217fabfa55c332ade36ac30cf59e1230fa229a4cc937e907b9",
+    "archive_sha256": "8d68d71ec2a9f6217fabfa55c332ade36ac30cf59e1230fa229a4cc937e907b9",
+    "bytes": 137464,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-profile-20261029/report.html",
+    "archive_path": "artifacts/profile-14/report.html",
+    "original_sha256": "23549370dac1d5990c14f39669a56169fb9a32381b3537dcfcd3145951f07859",
+    "archive_sha256": "23549370dac1d5990c14f39669a56169fb9a32381b3537dcfcd3145951f07859",
+    "bytes": 103472,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-profile-20261029/report_data.json",
+    "archive_path": "artifacts/profile-14/report_data.json",
+    "original_sha256": "1dd319e0f03971f46788ad8117ec918ea72ee286caf1cf32c37c9264743f7949",
+    "archive_sha256": "1dd319e0f03971f46788ad8117ec918ea72ee286caf1cf32c37c9264743f7949",
+    "bytes": 359434,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-profile-20261029/classification.json",
+    "archive_path": "artifacts/profile-14/classification.json",
+    "original_sha256": "d1f8c6a147a79a498012bc4f71dfec8790e28a721896f114edfcb6b208036698",
+    "archive_sha256": "d1f8c6a147a79a498012bc4f71dfec8790e28a721896f114edfcb6b208036698",
+    "bytes": 17828,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-profile-20261029/assets/0fe360b303cf19ce.webp",
+    "archive_path": "artifacts/profile-14/assets/0fe360b303cf19ce.webp",
+    "original_sha256": "72e8f145425eaaab719a316405384826759fff8eab195a00bee1a5f2ef124114",
+    "archive_sha256": "72e8f145425eaaab719a316405384826759fff8eab195a00bee1a5f2ef124114",
+    "bytes": 198544,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-profile-20261029/assets/c49fb93eb27fc8c8.webp",
+    "archive_path": "artifacts/profile-14/assets/c49fb93eb27fc8c8.webp",
+    "original_sha256": "355922193ab2e105db0785e1802f3f519a7c92646361eb4dbf71792f93300c7d",
+    "archive_sha256": "355922193ab2e105db0785e1802f3f519a7c92646361eb4dbf71792f93300c7d",
+    "bytes": 300172,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-profile-20261029/assets/5f0fc64e75c7768e.webp",
+    "archive_path": "artifacts/profile-14/assets/5f0fc64e75c7768e.webp",
+    "original_sha256": "052d26905206e5507a82eacc32592910d7c5b9bab9403f408c8a1d43df44e811",
+    "archive_sha256": "052d26905206e5507a82eacc32592910d7c5b9bab9403f408c8a1d43df44e811",
+    "bytes": 58800,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-profile-20261029/assets/3c25455e6104f8b7.webp",
+    "archive_path": "artifacts/profile-14/assets/3c25455e6104f8b7.webp",
+    "original_sha256": "2ed2afc2c4f316a224a97598d3e52ddd606d97000c77f41e1dfbd7366c13e8d3",
+    "archive_sha256": "2ed2afc2c4f316a224a97598d3e52ddd606d97000c77f41e1dfbd7366c13e8d3",
+    "bytes": 42570,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-profile-20261029/assets/db3b2beb9ca8d314.webp",
+    "archive_path": "artifacts/profile-14/assets/db3b2beb9ca8d314.webp",
+    "original_sha256": "7ea970c29de806e09b8c61238f2f89ea9f4018e3f9b10eb19a0c9657e419e7e1",
+    "archive_sha256": "7ea970c29de806e09b8c61238f2f89ea9f4018e3f9b10eb19a0c9657e419e7e1",
+    "bytes": 34546,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-profile-20261029/assets/7e28d09c757c15ad.webp",
+    "archive_path": "artifacts/profile-14/assets/7e28d09c757c15ad.webp",
+    "original_sha256": "bec77c19a0127422da6d61ee32c2818b7799fce3d0d112aeb463e4222e925b07",
+    "archive_sha256": "bec77c19a0127422da6d61ee32c2818b7799fce3d0d112aeb463e4222e925b07",
+    "bytes": 23756,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-profile-20261029/assets/fc44be4e9d8e2301.webp",
+    "archive_path": "artifacts/profile-14/assets/fc44be4e9d8e2301.webp",
+    "original_sha256": "3572d58c72be048f8bd6b1bb3336ad84a06ef55785f02aca478df1abe166769b",
+    "archive_sha256": "3572d58c72be048f8bd6b1bb3336ad84a06ef55785f02aca478df1abe166769b",
+    "bytes": 12716,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-profile-20261029/assets/b6208626c2910ed5.webp",
+    "archive_path": "artifacts/profile-14/assets/b6208626c2910ed5.webp",
+    "original_sha256": "1f468d7129b9f58333a80bcfa7f4a003cfbcd0fec3bdbb63b80ac85077c6dd73",
+    "archive_sha256": "1f468d7129b9f58333a80bcfa7f4a003cfbcd0fec3bdbb63b80ac85077c6dd73",
+    "bytes": 24764,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-profile-20261029/assets/110ce1cafbb90440.webp",
+    "archive_path": "artifacts/profile-14/assets/110ce1cafbb90440.webp",
+    "original_sha256": "5780593b340fd94b0237ca40914abff81171aaf96e1479ef98a5037146330037",
+    "archive_sha256": "5780593b340fd94b0237ca40914abff81171aaf96e1479ef98a5037146330037",
+    "bytes": 24966,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-profile-20261029/assets/cc00e85a091d5f41.webp",
+    "archive_path": "artifacts/profile-14/assets/cc00e85a091d5f41.webp",
+    "original_sha256": "17c20dfb4ad6d7a9d5488ba083eebbe8478da22bd2ac792bde21d53af38c777b",
+    "archive_sha256": "17c20dfb4ad6d7a9d5488ba083eebbe8478da22bd2ac792bde21d53af38c777b",
+    "bytes": 30590,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-profile-20261029/assets/89235eeeaecfd022.webp",
+    "archive_path": "artifacts/profile-14/assets/89235eeeaecfd022.webp",
+    "original_sha256": "d8b63cebb0a04f585dd03828207dd7b26c78830a3165b30c037b0d2df8ba98f4",
+    "archive_sha256": "d8b63cebb0a04f585dd03828207dd7b26c78830a3165b30c037b0d2df8ba98f4",
+    "bytes": 57146,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-profile-20261029/assets/3dad4f35dcf13f94.webp",
+    "archive_path": "artifacts/profile-14/assets/3dad4f35dcf13f94.webp",
+    "original_sha256": "d42771b6abf9a6abc655c2d0bf1e92162412bbede15c64423965bb774d66f007",
+    "archive_sha256": "d42771b6abf9a6abc655c2d0bf1e92162412bbede15c64423965bb774d66f007",
+    "bytes": 49436,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-profile-20261029/assets/5aa8d8cf5524f623.jpg",
+    "archive_path": "artifacts/profile-14/assets/5aa8d8cf5524f623.jpg",
+    "original_sha256": "2111bd33f370c7f59a29d3cb04a4305a8e369267138f181a641c47c9df0f2dfe",
+    "archive_sha256": "2111bd33f370c7f59a29d3cb04a4305a8e369267138f181a641c47c9df0f2dfe",
+    "bytes": 49036,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-profile-20261029/assets/5c88abd4bd9967a8.png",
+    "archive_path": "artifacts/profile-14/assets/5c88abd4bd9967a8.png",
+    "original_sha256": "7f8dbc54bab759e09aaf2787e259afd003fd97fed1427d685f49b6761ef4c86a",
+    "archive_sha256": "7f8dbc54bab759e09aaf2787e259afd003fd97fed1427d685f49b6761ef4c86a",
+    "bytes": 293659,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-search-20261029/final/report.html",
+    "archive_path": "artifacts/search-13/report.html",
+    "original_sha256": "4d21fa7d5afdc1463171e81edf71fd7685de02bcb8d4549da419dd3487bd9ff2",
+    "archive_sha256": "4d21fa7d5afdc1463171e81edf71fd7685de02bcb8d4549da419dd3487bd9ff2",
+    "bytes": 78675,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-search-20261029/final/report_data.json",
+    "archive_path": "artifacts/search-13/report_data.json",
+    "original_sha256": "732c936132065c4bef8eb11278234a9d5ec4de718aff29637f42e6eef9c20b78",
+    "archive_sha256": "732c936132065c4bef8eb11278234a9d5ec4de718aff29637f42e6eef9c20b78",
+    "bytes": 204305,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-search-20261029/final/classification.json",
+    "archive_path": "artifacts/search-13/classification.json",
+    "original_sha256": "6566676cbbdd37bffc182d636b36bb7334be2dccc8a2b5822df7e75691f7175e",
+    "archive_sha256": "6566676cbbdd37bffc182d636b36bb7334be2dccc8a2b5822df7e75691f7175e",
+    "bytes": 12855,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-search-20261029/final/assets/f821c257e65fe318.webp",
+    "archive_path": "artifacts/search-13/assets/f821c257e65fe318.webp",
+    "original_sha256": "9f99cc8c22cd9428fe286e699258df0b0d679c7c8f7acfb462ebd8f599afccee",
+    "archive_sha256": "9f99cc8c22cd9428fe286e699258df0b0d679c7c8f7acfb462ebd8f599afccee",
+    "bytes": 164502,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-search-20261029/final/assets/256b68773ba541c4.webp",
+    "archive_path": "artifacts/search-13/assets/256b68773ba541c4.webp",
+    "original_sha256": "544a692be986aa69e465e48e314ccaf5c943ef443716a81cf9e472496123474f",
+    "archive_sha256": "544a692be986aa69e465e48e314ccaf5c943ef443716a81cf9e472496123474f",
+    "bytes": 108540,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-search-20261029/final/assets/26754bcde9ff991b.webp",
+    "archive_path": "artifacts/search-13/assets/26754bcde9ff991b.webp",
+    "original_sha256": "f08490b698b1de38ddf442f496e78e9d487e97efd87fa8aed6c3f2c8fad2cdea",
+    "archive_sha256": "f08490b698b1de38ddf442f496e78e9d487e97efd87fa8aed6c3f2c8fad2cdea",
+    "bytes": 262730,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-search-20261029/final/assets/703a426c20486b44.webp",
+    "archive_path": "artifacts/search-13/assets/703a426c20486b44.webp",
+    "original_sha256": "a738de9946d3963a927fc261a05de9ae10fe7ad05759c9173c41a84bb18221d7",
+    "archive_sha256": "a738de9946d3963a927fc261a05de9ae10fe7ad05759c9173c41a84bb18221d7",
+    "bytes": 54354,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-search-20261029/final/assets/64fec8dd01623364.png",
+    "archive_path": "artifacts/search-13/assets/64fec8dd01623364.png",
+    "original_sha256": "c93c992b4c8b96caf4fe2ff1a43f26886cdf1d221e7d817b853ec34477d5ae7c",
+    "archive_sha256": "c93c992b4c8b96caf4fe2ff1a43f26886cdf1d221e7d817b853ec34477d5ae7c",
+    "bytes": 309283,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-search-20261029/final/assets/b629fc776bff2f1b.webp",
+    "archive_path": "artifacts/search-13/assets/b629fc776bff2f1b.webp",
+    "original_sha256": "058b997db2204b59fe5c1d28b036b8a4eda0e82a91799beeed142a27a68a01eb",
+    "archive_sha256": "058b997db2204b59fe5c1d28b036b8a4eda0e82a91799beeed142a27a68a01eb",
+    "bytes": 56590,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-search-20261029/final/assets/0f8af69233f2ee86.webp",
+    "archive_path": "artifacts/search-13/assets/0f8af69233f2ee86.webp",
+    "original_sha256": "cdf02eacaaaf2e145aae4b5019d9fe34a45554563161a4fb9c522a2df71724a3",
+    "archive_sha256": "cdf02eacaaaf2e145aae4b5019d9fe34a45554563161a4fb9c522a2df71724a3",
+    "bytes": 265440,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-search-20261029/final/assets/8889c67211422a9d.webp",
+    "archive_path": "artifacts/search-13/assets/8889c67211422a9d.webp",
+    "original_sha256": "2ce9a54057d310f4f694a89d46368bfcad498b9ca19a933af3a9d417536efe7f",
+    "archive_sha256": "2ce9a54057d310f4f694a89d46368bfcad498b9ca19a933af3a9d417536efe7f",
+    "bytes": 283454,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-search-20261029/final/assets/54736e3cacf20d9d.png",
+    "archive_path": "artifacts/search-13/assets/54736e3cacf20d9d.png",
+    "original_sha256": "3679b8d2287e3fbac705edb3f1851b198f002ab777a30e5a0cb49ae15a3710b4",
+    "archive_sha256": "3679b8d2287e3fbac705edb3f1851b198f002ab777a30e5a0cb49ae15a3710b4",
+    "bytes": 214303,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-search-20261029/final/assets/64d0c9886cd6adff.webp",
+    "archive_path": "artifacts/search-13/assets/64d0c9886cd6adff.webp",
+    "original_sha256": "c7a0c2fb32a09ac7bf34bf829a0558922048abccb703cb1e4939ebdae3b6c04c",
+    "archive_sha256": "c7a0c2fb32a09ac7bf34bf829a0558922048abccb703cb1e4939ebdae3b6c04c",
+    "bytes": 229520,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-search-20261029/final/assets/a29244dac833f48a.webp",
+    "archive_path": "artifacts/search-13/assets/a29244dac833f48a.webp",
+    "original_sha256": "5ee69b74b736eac89db0109b235875a8ef0d77cebc9ac42b2bfee21f5c64a71c",
+    "archive_sha256": "5ee69b74b736eac89db0109b235875a8ef0d77cebc9ac42b2bfee21f5c64a71c",
+    "bytes": 475014,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-search-20261029/final/assets/e693b68e0dc537bc.png",
+    "archive_path": "artifacts/search-13/assets/e693b68e0dc537bc.png",
+    "original_sha256": "1aa1d637b811f2f9a293db6f649231d63a264ca5d5f53db3e571371b3dceede0",
+    "archive_sha256": "1aa1d637b811f2f9a293db6f649231d63a264ca5d5f53db3e571371b3dceede0",
+    "bytes": 535354,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-search-20261029/final/assets/bca7e9f292896d02.jpg",
+    "archive_path": "artifacts/search-13/assets/bca7e9f292896d02.jpg",
+    "original_sha256": "13321085e000750c5d63e78b2b8a1e350cb3b0183c8004bcbece85960ac8e4ef",
+    "archive_sha256": "13321085e000750c5d63e78b2b8a1e350cb3b0183c8004bcbece85960ac8e4ef",
+    "bytes": 285307,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/report.html",
+    "archive_path": "artifacts/my-19/report.html",
+    "original_sha256": "9f59d4aa775e2439618976c98498587fc4e3831a7246e925570988443e69ee4b",
+    "archive_sha256": "9f59d4aa775e2439618976c98498587fc4e3831a7246e925570988443e69ee4b",
+    "bytes": 132551,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/report_data.json",
+    "archive_path": "artifacts/my-19/report_data.json",
+    "original_sha256": "08cab02b46e16173621a5e229525b61f1195412d4ed8fbe3c06608de90fb804b",
+    "archive_sha256": "08cab02b46e16173621a5e229525b61f1195412d4ed8fbe3c06608de90fb804b",
+    "bytes": 423195,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/classification.json",
+    "archive_path": "artifacts/my-19/classification.json",
+    "original_sha256": "092633cf57751cca32a9d59a7d2f4db8000509b5d8e3fb166c842d042f4a70e1",
+    "archive_sha256": "092633cf57751cca32a9d59a7d2f4db8000509b5d8e3fb166c842d042f4a70e1",
+    "bytes": 17945,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/assets/b21e4be146d64019.webp",
+    "archive_path": "artifacts/my-19/assets/b21e4be146d64019.webp",
+    "original_sha256": "71f9ac661b83316fb07681bb38c3f242dfa60868fe6dd5dbd11be464cc451f4c",
+    "archive_sha256": "71f9ac661b83316fb07681bb38c3f242dfa60868fe6dd5dbd11be464cc451f4c",
+    "bytes": 304554,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/assets/9f3d9cf2f176c9d1.webp",
+    "archive_path": "artifacts/my-19/assets/9f3d9cf2f176c9d1.webp",
+    "original_sha256": "15e37d86759db671e201dfc5412f547bfd3104252de063d9fffd36b8a7803264",
+    "archive_sha256": "15e37d86759db671e201dfc5412f547bfd3104252de063d9fffd36b8a7803264",
+    "bytes": 182704,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/assets/9001795dfabf9fc2.webp",
+    "archive_path": "artifacts/my-19/assets/9001795dfabf9fc2.webp",
+    "original_sha256": "5b712ffec22bc6863b5c12a8efbb0f6be636c5cf8330486300eabd8246fed2d0",
+    "archive_sha256": "5b712ffec22bc6863b5c12a8efbb0f6be636c5cf8330486300eabd8246fed2d0",
+    "bytes": 107112,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/assets/8b8265fea62fbe9e.webp",
+    "archive_path": "artifacts/my-19/assets/8b8265fea62fbe9e.webp",
+    "original_sha256": "052d26905206e5507a82eacc32592910d7c5b9bab9403f408c8a1d43df44e811",
+    "archive_sha256": "052d26905206e5507a82eacc32592910d7c5b9bab9403f408c8a1d43df44e811",
+    "bytes": 58800,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/assets/12f13464ea2e88aa.webp",
+    "archive_path": "artifacts/my-19/assets/12f13464ea2e88aa.webp",
+    "original_sha256": "64a1c0013e2f8e46844c82812d8220102bd3ad44216cfb5435f5c36e7e4869c0",
+    "archive_sha256": "64a1c0013e2f8e46844c82812d8220102bd3ad44216cfb5435f5c36e7e4869c0",
+    "bytes": 72746,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/assets/1b0cbe9a3ecf5c8d.webp",
+    "archive_path": "artifacts/my-19/assets/1b0cbe9a3ecf5c8d.webp",
+    "original_sha256": "e5c39ecbe937f1f540562a7e5f3a44c485e70029f13a827efaa9032fdea6dd6e",
+    "archive_sha256": "e5c39ecbe937f1f540562a7e5f3a44c485e70029f13a827efaa9032fdea6dd6e",
+    "bytes": 68840,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/assets/393cd452b04acb9a.webp",
+    "archive_path": "artifacts/my-19/assets/393cd452b04acb9a.webp",
+    "original_sha256": "458cad5592f617278e89e79f2b39a5f3e396c9ab31839d263f12fd005b35ac1a",
+    "archive_sha256": "458cad5592f617278e89e79f2b39a5f3e396c9ab31839d263f12fd005b35ac1a",
+    "bytes": 51178,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/assets/d998b1f2d824bb11.webp",
+    "archive_path": "artifacts/my-19/assets/d998b1f2d824bb11.webp",
+    "original_sha256": "f50b7ff9515aec909d701a733e2f6d9457b1f8b1687286eb57aa64dbb08cbe9a",
+    "archive_sha256": "f50b7ff9515aec909d701a733e2f6d9457b1f8b1687286eb57aa64dbb08cbe9a",
+    "bytes": 48472,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/assets/6ca247932eb472a7.webp",
+    "archive_path": "artifacts/my-19/assets/6ca247932eb472a7.webp",
+    "original_sha256": "6139001819162996ca90bb3b95741d491d271410448bea6c8178c221c264b94d",
+    "archive_sha256": "6139001819162996ca90bb3b95741d491d271410448bea6c8178c221c264b94d",
+    "bytes": 71620,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/assets/b46122b84091516a.webp",
+    "archive_path": "artifacts/my-19/assets/b46122b84091516a.webp",
+    "original_sha256": "f41077110622bcf6377f8a13e5a3ba0661566a4a94603831b38a65406c409b92",
+    "archive_sha256": "f41077110622bcf6377f8a13e5a3ba0661566a4a94603831b38a65406c409b92",
+    "bytes": 35872,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/assets/1130d200af25acaa.webp",
+    "archive_path": "artifacts/my-19/assets/1130d200af25acaa.webp",
+    "original_sha256": "6e09fc1343d3058127944c4630447fa6cb86e805631c45134dcfa1bcde116c3c",
+    "archive_sha256": "6e09fc1343d3058127944c4630447fa6cb86e805631c45134dcfa1bcde116c3c",
+    "bytes": 47084,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/assets/86dcf985f08f9bb8.webp",
+    "archive_path": "artifacts/my-19/assets/86dcf985f08f9bb8.webp",
+    "original_sha256": "71ea36af435af22a3824d0c9cc9131ed9c96d4110f8e49421d001f940c1377dd",
+    "archive_sha256": "71ea36af435af22a3824d0c9cc9131ed9c96d4110f8e49421d001f940c1377dd",
+    "bytes": 68816,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/assets/cd300d7edd20500a.webp",
+    "archive_path": "artifacts/my-19/assets/cd300d7edd20500a.webp",
+    "original_sha256": "e1aca281cf6ca29ef30c1a41578213e428845c86afd18ef50e36faf0ca7768b6",
+    "archive_sha256": "e1aca281cf6ca29ef30c1a41578213e428845c86afd18ef50e36faf0ca7768b6",
+    "bytes": 55690,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/assets/80523fe720f84541.webp",
+    "archive_path": "artifacts/my-19/assets/80523fe720f84541.webp",
+    "original_sha256": "a963f36e8a79bc2f582d372de2811edfe055584c581ca4db4fd1864e5b8ff5ee",
+    "archive_sha256": "a963f36e8a79bc2f582d372de2811edfe055584c581ca4db4fd1864e5b8ff5ee",
+    "bytes": 134104,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/assets/0debeaaa86d1ad5a.webp",
+    "archive_path": "artifacts/my-19/assets/0debeaaa86d1ad5a.webp",
+    "original_sha256": "dd5fcc93ea6cf1bc51ad8323365b970614bc7c3dde69d5f72a0f6d6ba787490a",
+    "archive_sha256": "dd5fcc93ea6cf1bc51ad8323365b970614bc7c3dde69d5f72a0f6d6ba787490a",
+    "bytes": 71582,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/assets/873003b48d047181.webp",
+    "archive_path": "artifacts/my-19/assets/873003b48d047181.webp",
+    "original_sha256": "592c3d4ccd30e8ee275c2163e47536b229c58e09ff5a459dc23c8c41f22418d6",
+    "archive_sha256": "592c3d4ccd30e8ee275c2163e47536b229c58e09ff5a459dc23c8c41f22418d6",
+    "bytes": 80166,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/assets/633d3a41fa591a9a.webp",
+    "archive_path": "artifacts/my-19/assets/633d3a41fa591a9a.webp",
+    "original_sha256": "b0377fe7e7b5a51438da9d148ec706925a5d0f7e016108d4671a6eb4e69f4db5",
+    "archive_sha256": "b0377fe7e7b5a51438da9d148ec706925a5d0f7e016108d4671a6eb4e69f4db5",
+    "bytes": 87478,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/assets/f540edc67aadf7d0.webp",
+    "archive_path": "artifacts/my-19/assets/f540edc67aadf7d0.webp",
+    "original_sha256": "1fd58e1f72c88d768696fc36522e360f4683b9909f5ce7955d95a95e68026c07",
+    "archive_sha256": "1fd58e1f72c88d768696fc36522e360f4683b9909f5ce7955d95a95e68026c07",
+    "bytes": 70628,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/assets/08f00b3400b82b9a.webp",
+    "archive_path": "artifacts/my-19/assets/08f00b3400b82b9a.webp",
+    "original_sha256": "ada35551dd03f3e46466f670a827c84b8e9bd585716ef17985170399fd64a4c5",
+    "archive_sha256": "ada35551dd03f3e46466f670a827c84b8e9bd585716ef17985170399fd64a4c5",
+    "bytes": 189784,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/report.html",
+    "archive_path": "artifacts/search-25/report.html",
+    "original_sha256": "c6997ba4b05295a6b60218811775c7aa9b29cf4a3226a7089840311cc6567345",
+    "archive_sha256": "c6997ba4b05295a6b60218811775c7aa9b29cf4a3226a7089840311cc6567345",
+    "bytes": 152503,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/report_data.json",
+    "archive_path": "artifacts/search-25/report_data.json",
+    "original_sha256": "249adbaac2aa646e822910cd2eed3adf8feb815452d947f2d1ff8ec5bf178888",
+    "archive_sha256": "249adbaac2aa646e822910cd2eed3adf8feb815452d947f2d1ff8ec5bf178888",
+    "bytes": 359928,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/classification.json",
+    "archive_path": "artifacts/search-25/classification.json",
+    "original_sha256": "ec4f8b1ff4579475b11633daf7f18fa00f89f8664c05055824613d9d711a5196",
+    "archive_sha256": "ec4f8b1ff4579475b11633daf7f18fa00f89f8664c05055824613d9d711a5196",
+    "bytes": 24694,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/0763c7db8767f243.webp",
+    "archive_path": "artifacts/search-25/assets/0763c7db8767f243.webp",
+    "original_sha256": "2d5218747fd1716ec822b0e067a45f3daa772ff1a768f007589238df5a5f0b06",
+    "archive_sha256": "2d5218747fd1716ec822b0e067a45f3daa772ff1a768f007589238df5a5f0b06",
+    "bytes": 112606,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/3fb6680a0af41f7b.webp",
+    "archive_path": "artifacts/search-25/assets/3fb6680a0af41f7b.webp",
+    "original_sha256": "9f99cc8c22cd9428fe286e699258df0b0d679c7c8f7acfb462ebd8f599afccee",
+    "archive_sha256": "9f99cc8c22cd9428fe286e699258df0b0d679c7c8f7acfb462ebd8f599afccee",
+    "bytes": 164502,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/aee43be9a5f307ff.webp",
+    "archive_path": "artifacts/search-25/assets/aee43be9a5f307ff.webp",
+    "original_sha256": "544a692be986aa69e465e48e314ccaf5c943ef443716a81cf9e472496123474f",
+    "archive_sha256": "544a692be986aa69e465e48e314ccaf5c943ef443716a81cf9e472496123474f",
+    "bytes": 108540,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/f8a7714bc8fd7ad1.webp",
+    "archive_path": "artifacts/search-25/assets/f8a7714bc8fd7ad1.webp",
+    "original_sha256": "e0c1a504340adf82fc466d790c648aaf6a3e770af4f3b4fac91b4c794d83f18b",
+    "archive_sha256": "e0c1a504340adf82fc466d790c648aaf6a3e770af4f3b4fac91b4c794d83f18b",
+    "bytes": 232428,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/6f1a69e6511071d6.webp",
+    "archive_path": "artifacts/search-25/assets/6f1a69e6511071d6.webp",
+    "original_sha256": "50745b73a409e94d67b758f21e8ec2c7c789c7adc01f2f63e23d02c90d7f4010",
+    "archive_sha256": "50745b73a409e94d67b758f21e8ec2c7c789c7adc01f2f63e23d02c90d7f4010",
+    "bytes": 131648,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/c8f2c7c448c916c7.webp",
+    "archive_path": "artifacts/search-25/assets/c8f2c7c448c916c7.webp",
+    "original_sha256": "5b40695649f278c46d670c4ab396b0c63251ebe9e030788f5fa53d17f83ed781",
+    "archive_sha256": "5b40695649f278c46d670c4ab396b0c63251ebe9e030788f5fa53d17f83ed781",
+    "bytes": 189130,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/f3ec957a18687017.webp",
+    "archive_path": "artifacts/search-25/assets/f3ec957a18687017.webp",
+    "original_sha256": "a9465fbf1620f03714cff5a21f868d9c84187a3be96a4325f37f1b4633837dcd",
+    "archive_sha256": "a9465fbf1620f03714cff5a21f868d9c84187a3be96a4325f37f1b4633837dcd",
+    "bytes": 173058,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/f78d89a44241d1a2.webp",
+    "archive_path": "artifacts/search-25/assets/f78d89a44241d1a2.webp",
+    "original_sha256": "f5037223e493f6358c7a1c61ca65ffd64dff53071115b48bf4c16e7bde253109",
+    "archive_sha256": "f5037223e493f6358c7a1c61ca65ffd64dff53071115b48bf4c16e7bde253109",
+    "bytes": 77824,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/8acd4e9f1fb41840.webp",
+    "archive_path": "artifacts/search-25/assets/8acd4e9f1fb41840.webp",
+    "original_sha256": "687b36342b31c2731d5ab94e0acb2c97dcaa702a49968372144724cf9eae2220",
+    "archive_sha256": "687b36342b31c2731d5ab94e0acb2c97dcaa702a49968372144724cf9eae2220",
+    "bytes": 61460,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/de4ba1b7f09945dc.webp",
+    "archive_path": "artifacts/search-25/assets/de4ba1b7f09945dc.webp",
+    "original_sha256": "e9df170a9b9a2d590c508b9384f2794062bf164f771b18bd5178132f3abd2a15",
+    "archive_sha256": "e9df170a9b9a2d590c508b9384f2794062bf164f771b18bd5178132f3abd2a15",
+    "bytes": 100006,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/12dd637214df8974.webp",
+    "archive_path": "artifacts/search-25/assets/12dd637214df8974.webp",
+    "original_sha256": "420cd0a840fef3d9d3f17ff5ed1cd280970b27cf1658af5457095c8fc1224ba9",
+    "archive_sha256": "420cd0a840fef3d9d3f17ff5ed1cd280970b27cf1658af5457095c8fc1224ba9",
+    "bytes": 74878,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/193c305cdf883dc5.webp",
+    "archive_path": "artifacts/search-25/assets/193c305cdf883dc5.webp",
+    "original_sha256": "59ae931ff8f2e27736ce3aad6ef22a0c367630183ab3374823c9ef77a3bd615f",
+    "archive_sha256": "59ae931ff8f2e27736ce3aad6ef22a0c367630183ab3374823c9ef77a3bd615f",
+    "bytes": 50022,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/d3c67a6ed7265b82.webp",
+    "archive_path": "artifacts/search-25/assets/d3c67a6ed7265b82.webp",
+    "original_sha256": "5946ceb1e55f29a5a74fdbf9d8883dc8d46fd344f937b04e5f037731fe9d1afc",
+    "archive_sha256": "5946ceb1e55f29a5a74fdbf9d8883dc8d46fd344f937b04e5f037731fe9d1afc",
+    "bytes": 36504,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/9a8fd5757b23e7b2.webp",
+    "archive_path": "artifacts/search-25/assets/9a8fd5757b23e7b2.webp",
+    "original_sha256": "fb940cbef456845a77a2266b3e708b652d044e49dba30527aa2840f75441d86c",
+    "archive_sha256": "fb940cbef456845a77a2266b3e708b652d044e49dba30527aa2840f75441d86c",
+    "bytes": 35640,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/07348a771731d907.webp",
+    "archive_path": "artifacts/search-25/assets/07348a771731d907.webp",
+    "original_sha256": "0e52d6050b85095b6ae6a37c44a707335b552a3245bb0bdabe91774a2f0639b0",
+    "archive_sha256": "0e52d6050b85095b6ae6a37c44a707335b552a3245bb0bdabe91774a2f0639b0",
+    "bytes": 53780,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/f4bec6cb86d41f72.webp",
+    "archive_path": "artifacts/search-25/assets/f4bec6cb86d41f72.webp",
+    "original_sha256": "9eee236f422f569f7bf9a57908a3ebb390cd1ecd2052e0d537bea85847b6d269",
+    "archive_sha256": "9eee236f422f569f7bf9a57908a3ebb390cd1ecd2052e0d537bea85847b6d269",
+    "bytes": 104344,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/43f16eb53c0f7a85.webp",
+    "archive_path": "artifacts/search-25/assets/43f16eb53c0f7a85.webp",
+    "original_sha256": "080496b9442e1a04300e05f800e8ca49f0183d28d3afb0cd287ed0282164ce92",
+    "archive_sha256": "080496b9442e1a04300e05f800e8ca49f0183d28d3afb0cd287ed0282164ce92",
+    "bytes": 103038,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/81b59725596b6379.webp",
+    "archive_path": "artifacts/search-25/assets/81b59725596b6379.webp",
+    "original_sha256": "05c37a1023390f19c8075c540aa5d4d2b34f340d1975e647d615f602459b87d6",
+    "archive_sha256": "05c37a1023390f19c8075c540aa5d4d2b34f340d1975e647d615f602459b87d6",
+    "bytes": 84728,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/6cd67185ed07f6b2.webp",
+    "archive_path": "artifacts/search-25/assets/6cd67185ed07f6b2.webp",
+    "original_sha256": "f82fbac92d5a63f77a275c7b54cd24b382de28b71434d385096827d1ea188ee4",
+    "archive_sha256": "f82fbac92d5a63f77a275c7b54cd24b382de28b71434d385096827d1ea188ee4",
+    "bytes": 95118,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/f8f0e50b67491f6a.webp",
+    "archive_path": "artifacts/search-25/assets/f8f0e50b67491f6a.webp",
+    "original_sha256": "a738de9946d3963a927fc261a05de9ae10fe7ad05759c9173c41a84bb18221d7",
+    "archive_sha256": "a738de9946d3963a927fc261a05de9ae10fe7ad05759c9173c41a84bb18221d7",
+    "bytes": 54354,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/6c82c6ca1b09e34d.webp",
+    "archive_path": "artifacts/search-25/assets/6c82c6ca1b09e34d.webp",
+    "original_sha256": "ebe1844cd3c4ee62ea164621eb571c51e1f5093c1d1eb9219981b45a646aa08d",
+    "archive_sha256": "ebe1844cd3c4ee62ea164621eb571c51e1f5093c1d1eb9219981b45a646aa08d",
+    "bytes": 152674,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/5b5016cc746309c8.webp",
+    "archive_path": "artifacts/search-25/assets/5b5016cc746309c8.webp",
+    "original_sha256": "8bca7a88e27a2fddbc3436865836707188477aa7b63537c7c0f0d587f6acb5a0",
+    "archive_sha256": "8bca7a88e27a2fddbc3436865836707188477aa7b63537c7c0f0d587f6acb5a0",
+    "bytes": 83186,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/ac1a690ac2c0a657.webp",
+    "archive_path": "artifacts/search-25/assets/ac1a690ac2c0a657.webp",
+    "original_sha256": "0f61973ebf8335182191f1ee85d2be3e3045a6f692b697a48f9ba2cf82ae9362",
+    "archive_sha256": "0f61973ebf8335182191f1ee85d2be3e3045a6f692b697a48f9ba2cf82ae9362",
+    "bytes": 106432,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/aa9f9bb15784d213.webp",
+    "archive_path": "artifacts/search-25/assets/aa9f9bb15784d213.webp",
+    "original_sha256": "79ba2ceff14fd0b4c5bc378789fea3ebab18b4598b09b68099d5a6361ecca680",
+    "archive_sha256": "79ba2ceff14fd0b4c5bc378789fea3ebab18b4598b09b68099d5a6361ecca680",
+    "bytes": 666916,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/图册/assets/d4eff308511828bf.webp",
+    "archive_path": "artifacts/search-25/assets/d4eff308511828bf.webp",
+    "original_sha256": "fcf22801cc797c4fc5cf502f8874c4a74c8b81425c8359c782f8d719926e94ca",
+    "archive_sha256": "fcf22801cc797c4fc5cf502f8874c4a74c8b81425c8359c782f8d719926e94ca",
+    "bytes": 51144,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final-before-uinotes/report.html",
+    "archive_path": "artifacts/redesign-before-ui-notes/report.html",
+    "original_sha256": "47a6271818b6cf51bf4b5c8e2a4c2188cd83a493f071e454ac757c529271067c",
+    "archive_sha256": "47a6271818b6cf51bf4b5c8e2a4c2188cd83a493f071e454ac757c529271067c",
+    "bytes": 65451,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final-before-uinotes/report_data.json",
+    "archive_path": "artifacts/redesign-before-ui-notes/report_data.json",
+    "original_sha256": "e3f59480efbe6a837be99ad1a90d0faa4ea94295527e228b2df3f76234932d5a",
+    "archive_sha256": "e3f59480efbe6a837be99ad1a90d0faa4ea94295527e228b2df3f76234932d5a",
+    "bytes": 194246,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final-before-uinotes/classification.json",
+    "archive_path": "artifacts/redesign-before-ui-notes/classification.json",
+    "original_sha256": "afcc960fa0a7f24fdd959db3dd56d057112a604d7e3a9ac10a26cacc06ff78d9",
+    "archive_sha256": "afcc960fa0a7f24fdd959db3dd56d057112a604d7e3a9ac10a26cacc06ff78d9",
+    "bytes": 6673,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final-before-uinotes/assets/current-32b91d0b63014d6c.png",
+    "archive_path": "artifacts/redesign-before-ui-notes/assets/current-32b91d0b63014d6c.png",
+    "original_sha256": "159d8c4ea7992d4367fd6757d3369d3317f7de47345294a51544dbd72c69811d",
+    "archive_sha256": "159d8c4ea7992d4367fd6757d3369d3317f7de47345294a51544dbd72c69811d",
+    "bytes": 651991,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final-before-uinotes/assets/ca44a2bc543d5c28.webp",
+    "archive_path": "artifacts/redesign-before-ui-notes/assets/ca44a2bc543d5c28.webp",
+    "original_sha256": "64a1c0013e2f8e46844c82812d8220102bd3ad44216cfb5435f5c36e7e4869c0",
+    "archive_sha256": "64a1c0013e2f8e46844c82812d8220102bd3ad44216cfb5435f5c36e7e4869c0",
+    "bytes": 72746,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final-before-uinotes/assets/ba6bc795496090ed.webp",
+    "archive_path": "artifacts/redesign-before-ui-notes/assets/ba6bc795496090ed.webp",
+    "original_sha256": "0134e01ba75352908a16be506754e07b8c10c9b901d9fe77159a6457ec9e6cbd",
+    "archive_sha256": "0134e01ba75352908a16be506754e07b8c10c9b901d9fe77159a6457ec9e6cbd",
+    "bytes": 54098,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final-before-uinotes/assets/2f5bdf41b8bcfe3e.jpeg",
+    "archive_path": "artifacts/redesign-before-ui-notes/assets/2f5bdf41b8bcfe3e.jpeg",
+    "original_sha256": "2db4756627c2371d077f275cfe25c0bc876fbcbf6a8725f5ae2e5eb997840429",
+    "archive_sha256": "2db4756627c2371d077f275cfe25c0bc876fbcbf6a8725f5ae2e5eb997840429",
+    "bytes": 184215,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final-before-uinotes/assets/abc71c437eb0a55d.png",
+    "archive_path": "artifacts/redesign-before-ui-notes/assets/abc71c437eb0a55d.png",
+    "original_sha256": "3b5614a0a6019b69bbf2ca7cd103e843d84e85c3c1dc44e8463181824abdd276",
+    "archive_sha256": "3b5614a0a6019b69bbf2ca7cd103e843d84e85c3c1dc44e8463181824abdd276",
+    "bytes": 95464,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final-before-uinotes/assets/41ce332ed0b0a166.jpg",
+    "archive_path": "artifacts/redesign-before-ui-notes/assets/41ce332ed0b0a166.jpg",
+    "original_sha256": "436aae55cc4a9745b44b9b43d097a668ac55a5d7d7f5973e6e931662056a383d",
+    "archive_sha256": "436aae55cc4a9745b44b9b43d097a668ac55a5d7d7f5973e6e931662056a383d",
+    "bytes": 264533,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final-before-uinotes/assets/8364fd7408e6db97.png",
+    "archive_path": "artifacts/redesign-before-ui-notes/assets/8364fd7408e6db97.png",
+    "original_sha256": "e36d00f5e094d4df108e3a8c1f4c4332631dcdcd159c14959eccc537f86b2858",
+    "archive_sha256": "e36d00f5e094d4df108e3a8c1f4c4332631dcdcd159c14959eccc537f86b2858",
+    "bytes": 269463,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final-before-uinotes/assets/85c8b62dc9fb9dd8.webp",
+    "archive_path": "artifacts/redesign-before-ui-notes/assets/85c8b62dc9fb9dd8.webp",
+    "original_sha256": "e9c28a082b935847ba5f71af679b5052db02298a58e82033875da8e6ddfbe8db",
+    "archive_sha256": "e9c28a082b935847ba5f71af679b5052db02298a58e82033875da8e6ddfbe8db",
+    "bytes": 41250,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final/report.html",
+    "archive_path": "artifacts/redesign-11/report.html",
+    "original_sha256": "f9fcb68bea7ed4f56eb00efd1fde4d8c795df3739fe6dd5b90b304167984cfe3",
+    "archive_sha256": "f9fcb68bea7ed4f56eb00efd1fde4d8c795df3739fe6dd5b90b304167984cfe3",
+    "bytes": 106740,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final/report_data.json",
+    "archive_path": "artifacts/redesign-11/report_data.json",
+    "original_sha256": "055f0256bba1f2089fec83d51cd4397fa15e80c6e91ac52cb87b93efdc9580cc",
+    "archive_sha256": "055f0256bba1f2089fec83d51cd4397fa15e80c6e91ac52cb87b93efdc9580cc",
+    "bytes": 434495,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final/classification.json",
+    "archive_path": "artifacts/redesign-11/classification.json",
+    "original_sha256": "fcae493dba95740a991dd9940071c9dc9344a3ae0e91abc65c5465b5dc9076ea",
+    "archive_sha256": "fcae493dba95740a991dd9940071c9dc9344a3ae0e91abc65c5465b5dc9076ea",
+    "bytes": 9286,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final/assets/current-32b91d0b63014d6c.png",
+    "archive_path": "artifacts/redesign-11/assets/current-32b91d0b63014d6c.png",
+    "original_sha256": "159d8c4ea7992d4367fd6757d3369d3317f7de47345294a51544dbd72c69811d",
+    "archive_sha256": "159d8c4ea7992d4367fd6757d3369d3317f7de47345294a51544dbd72c69811d",
+    "bytes": 651991,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final/assets/a8b0e6042936230a.webp",
+    "archive_path": "artifacts/redesign-11/assets/a8b0e6042936230a.webp",
+    "original_sha256": "ada35551dd03f3e46466f670a827c84b8e9bd585716ef17985170399fd64a4c5",
+    "archive_sha256": "ada35551dd03f3e46466f670a827c84b8e9bd585716ef17985170399fd64a4c5",
+    "bytes": 189784,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final/assets/ea04578a6f48b402.webp",
+    "archive_path": "artifacts/redesign-11/assets/ea04578a6f48b402.webp",
+    "original_sha256": "d306609047f8557724f646246e5a9ff2ad9030acf29da2ce6462849a261cb739",
+    "archive_sha256": "d306609047f8557724f646246e5a9ff2ad9030acf29da2ce6462849a261cb739",
+    "bytes": 166246,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final/assets/ca44a2bc543d5c28.webp",
+    "archive_path": "artifacts/redesign-11/assets/ca44a2bc543d5c28.webp",
+    "original_sha256": "64a1c0013e2f8e46844c82812d8220102bd3ad44216cfb5435f5c36e7e4869c0",
+    "archive_sha256": "64a1c0013e2f8e46844c82812d8220102bd3ad44216cfb5435f5c36e7e4869c0",
+    "bytes": 72746,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final/assets/ba6bc795496090ed.webp",
+    "archive_path": "artifacts/redesign-11/assets/ba6bc795496090ed.webp",
+    "original_sha256": "0134e01ba75352908a16be506754e07b8c10c9b901d9fe77159a6457ec9e6cbd",
+    "archive_sha256": "0134e01ba75352908a16be506754e07b8c10c9b901d9fe77159a6457ec9e6cbd",
+    "bytes": 54098,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final/assets/122a77eb534164b9.webp",
+    "archive_path": "artifacts/redesign-11/assets/122a77eb534164b9.webp",
+    "original_sha256": "68a8fce7531c75eedc8578b7571e8236974f96c8b9890fdc51e954db26a6cf8a",
+    "archive_sha256": "68a8fce7531c75eedc8578b7571e8236974f96c8b9890fdc51e954db26a6cf8a",
+    "bytes": 182978,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final/assets/2f5bdf41b8bcfe3e.jpeg",
+    "archive_path": "artifacts/redesign-11/assets/2f5bdf41b8bcfe3e.jpeg",
+    "original_sha256": "2db4756627c2371d077f275cfe25c0bc876fbcbf6a8725f5ae2e5eb997840429",
+    "archive_sha256": "2db4756627c2371d077f275cfe25c0bc876fbcbf6a8725f5ae2e5eb997840429",
+    "bytes": 184215,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final/assets/abc71c437eb0a55d.png",
+    "archive_path": "artifacts/redesign-11/assets/abc71c437eb0a55d.png",
+    "original_sha256": "3b5614a0a6019b69bbf2ca7cd103e843d84e85c3c1dc44e8463181824abdd276",
+    "archive_sha256": "3b5614a0a6019b69bbf2ca7cd103e843d84e85c3c1dc44e8463181824abdd276",
+    "bytes": 95464,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final/assets/41ce332ed0b0a166.jpg",
+    "archive_path": "artifacts/redesign-11/assets/41ce332ed0b0a166.jpg",
+    "original_sha256": "436aae55cc4a9745b44b9b43d097a668ac55a5d7d7f5973e6e931662056a383d",
+    "archive_sha256": "436aae55cc4a9745b44b9b43d097a668ac55a5d7d7f5973e6e931662056a383d",
+    "bytes": 264533,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final/assets/48ee0451f1eb700d.webp",
+    "archive_path": "artifacts/redesign-11/assets/48ee0451f1eb700d.webp",
+    "original_sha256": "da6f180f800124c2de377cc8228a4964a8d7fd483b9ee279d36f7a16ca3dfb8f",
+    "archive_sha256": "da6f180f800124c2de377cc8228a4964a8d7fd483b9ee279d36f7a16ca3dfb8f",
+    "bytes": 143904,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final/assets/8364fd7408e6db97.png",
+    "archive_path": "artifacts/redesign-11/assets/8364fd7408e6db97.png",
+    "original_sha256": "e36d00f5e094d4df108e3a8c1f4c4332631dcdcd159c14959eccc537f86b2858",
+    "archive_sha256": "e36d00f5e094d4df108e3a8c1f4c4332631dcdcd159c14959eccc537f86b2858",
+    "bytes": 269463,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/final/assets/85c8b62dc9fb9dd8.webp",
+    "archive_path": "artifacts/redesign-11/assets/85c8b62dc9fb9dd8.webp",
+    "original_sha256": "e9c28a082b935847ba5f71af679b5052db02298a58e82033875da8e6ddfbe8db",
+    "archive_sha256": "e9c28a082b935847ba5f71af679b5052db02298a58e82033875da8e6ddfbe8db",
+    "bytes": 41250,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/report.html",
+    "archive_path": "artifacts/membership-23/report.html",
+    "original_sha256": "6ff9b35fcb5a1e210f096bb577a6271fe29806899504070ba2552f8919d9fb85",
+    "archive_sha256": "6ff9b35fcb5a1e210f096bb577a6271fe29806899504070ba2552f8919d9fb85",
+    "bytes": 191357,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/report_data.json",
+    "archive_path": "artifacts/membership-23/report_data.json",
+    "original_sha256": "883e83642e4df7d947750ebd6cd529e14c5c564b3f0d6097d0bd7871d28d5255",
+    "archive_sha256": "883e83642e4df7d947750ebd6cd529e14c5c564b3f0d6097d0bd7871d28d5255",
+    "bytes": 890288,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/classification.json",
+    "archive_path": "artifacts/membership-23/classification.json",
+    "original_sha256": "23695f003e20f958993b7086242ac380243123b60f749d45905a9b9fbc9c90db",
+    "archive_sha256": "23695f003e20f958993b7086242ac380243123b60f749d45905a9b9fbc9c90db",
+    "bytes": 20020,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/9aa4f3071036d735.webp",
+    "archive_path": "artifacts/membership-23/assets/9aa4f3071036d735.webp",
+    "original_sha256": "609bad16c104e7e63d58a549b25281682112e7b5bc7f23dc503e947f92d5668b",
+    "archive_sha256": "609bad16c104e7e63d58a549b25281682112e7b5bc7f23dc503e947f92d5668b",
+    "bytes": 252208,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/59e4abdf5363c6d3.webp",
+    "archive_path": "artifacts/membership-23/assets/59e4abdf5363c6d3.webp",
+    "original_sha256": "73b27a8c8e1b75f04e8e3502ead67874ddb0ab6bf1c1f7b14768f2b422ce36b9",
+    "archive_sha256": "73b27a8c8e1b75f04e8e3502ead67874ddb0ab6bf1c1f7b14768f2b422ce36b9",
+    "bytes": 260052,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/d77e302302c5fde7.webp",
+    "archive_path": "artifacts/membership-23/assets/d77e302302c5fde7.webp",
+    "original_sha256": "8768ea4e1f4e04bda0bda27910e8d6d003ea29021df4936786dcc8478a5cf5b4",
+    "archive_sha256": "8768ea4e1f4e04bda0bda27910e8d6d003ea29021df4936786dcc8478a5cf5b4",
+    "bytes": 185698,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/e8324f36e233f9d0.webp",
+    "archive_path": "artifacts/membership-23/assets/e8324f36e233f9d0.webp",
+    "original_sha256": "90165ef299d6e6214c2d8b94648b59275718383aac3cd489126b17deaf7c1e69",
+    "archive_sha256": "90165ef299d6e6214c2d8b94648b59275718383aac3cd489126b17deaf7c1e69",
+    "bytes": 154152,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/f0d993ddf6de0e55.webp",
+    "archive_path": "artifacts/membership-23/assets/f0d993ddf6de0e55.webp",
+    "original_sha256": "9f93bac6acfabdef85e089c855d9fbced8a31c5d3ef38da0c4136175e99c0592",
+    "archive_sha256": "9f93bac6acfabdef85e089c855d9fbced8a31c5d3ef38da0c4136175e99c0592",
+    "bytes": 146138,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/f2ccc61dfc9014fd.webp",
+    "archive_path": "artifacts/membership-23/assets/f2ccc61dfc9014fd.webp",
+    "original_sha256": "b0c494a90c994e8cc53added66edcc0ad0e8158c00304c7f2c10d2d69d6fb018",
+    "archive_sha256": "b0c494a90c994e8cc53added66edcc0ad0e8158c00304c7f2c10d2d69d6fb018",
+    "bytes": 128502,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/f7e80ac4610dec31.webp",
+    "archive_path": "artifacts/membership-23/assets/f7e80ac4610dec31.webp",
+    "original_sha256": "47ec58f96df57a0d2fe6966884b7e006c285d0f012d2162043faa01d790107ad",
+    "archive_sha256": "47ec58f96df57a0d2fe6966884b7e006c285d0f012d2162043faa01d790107ad",
+    "bytes": 482022,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/53ea7b036c792288.webp",
+    "archive_path": "artifacts/membership-23/assets/53ea7b036c792288.webp",
+    "original_sha256": "c4f0f47110497e4f6b432f9945ee06f175cc5e34341d3e8bb894ad862382c196",
+    "archive_sha256": "c4f0f47110497e4f6b432f9945ee06f175cc5e34341d3e8bb894ad862382c196",
+    "bytes": 171000,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/cd3722c689f27b16.webp",
+    "archive_path": "artifacts/membership-23/assets/cd3722c689f27b16.webp",
+    "original_sha256": "956c3377117718cb398150dd74fc7be7f4109024661a22b46c7f19eb1df56396",
+    "archive_sha256": "956c3377117718cb398150dd74fc7be7f4109024661a22b46c7f19eb1df56396",
+    "bytes": 204822,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/648a430eca872049.webp",
+    "archive_path": "artifacts/membership-23/assets/648a430eca872049.webp",
+    "original_sha256": "1f32923c88ba3e892ca3e1826fea1b6594e4920456b9ab564ce54b531366ba4f",
+    "archive_sha256": "1f32923c88ba3e892ca3e1826fea1b6594e4920456b9ab564ce54b531366ba4f",
+    "bytes": 205062,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/0c8b724e134de026.webp",
+    "archive_path": "artifacts/membership-23/assets/0c8b724e134de026.webp",
+    "original_sha256": "942a75b7dbca86085c86cda04cf80017b518122b3fb296ebe9b129890c361abf",
+    "archive_sha256": "942a75b7dbca86085c86cda04cf80017b518122b3fb296ebe9b129890c361abf",
+    "bytes": 221312,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/3e0825b2b0854325.webp",
+    "archive_path": "artifacts/membership-23/assets/3e0825b2b0854325.webp",
+    "original_sha256": "c327c63ff4be8b1b51d12f5b4ad448068b138f58ed5f351d227061ae725c9fb9",
+    "archive_sha256": "c327c63ff4be8b1b51d12f5b4ad448068b138f58ed5f351d227061ae725c9fb9",
+    "bytes": 210390,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/a443d49a62e88cd7.webp",
+    "archive_path": "artifacts/membership-23/assets/a443d49a62e88cd7.webp",
+    "original_sha256": "eaa33c5a454ee413cfce5562aad4ad944e051b0b82cb2b66e7993d4a3c742d58",
+    "archive_sha256": "eaa33c5a454ee413cfce5562aad4ad944e051b0b82cb2b66e7993d4a3c742d58",
+    "bytes": 176860,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/0a74038aa626428a.webp",
+    "archive_path": "artifacts/membership-23/assets/0a74038aa626428a.webp",
+    "original_sha256": "f2926e512b10ffcebd2915b105ecec841d481166729e908bb5159f8ca1299d63",
+    "archive_sha256": "f2926e512b10ffcebd2915b105ecec841d481166729e908bb5159f8ca1299d63",
+    "bytes": 250322,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/8eac0f702bafded1.webp",
+    "archive_path": "artifacts/membership-23/assets/8eac0f702bafded1.webp",
+    "original_sha256": "91a20faa5c617697c58e22f80ee14290be20f8f5e847666fd333d978e14e7128",
+    "archive_sha256": "91a20faa5c617697c58e22f80ee14290be20f8f5e847666fd333d978e14e7128",
+    "bytes": 281376,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/095d6648d9ab5307.webp",
+    "archive_path": "artifacts/membership-23/assets/095d6648d9ab5307.webp",
+    "original_sha256": "cdc8a3d09fc63d9e0c9ef96a9cb629937d590fe928cae7f16d9634a8c2c74a19",
+    "archive_sha256": "cdc8a3d09fc63d9e0c9ef96a9cb629937d590fe928cae7f16d9634a8c2c74a19",
+    "bytes": 137418,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/adf723accd6ffbb0.webp",
+    "archive_path": "artifacts/membership-23/assets/adf723accd6ffbb0.webp",
+    "original_sha256": "078059ad75ad451253ad06ee9dd772b4a3a883adb6ab3f6dc37e188f980cfa73",
+    "archive_sha256": "078059ad75ad451253ad06ee9dd772b4a3a883adb6ab3f6dc37e188f980cfa73",
+    "bytes": 202332,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/1da92b034601a18d.webp",
+    "archive_path": "artifacts/membership-23/assets/1da92b034601a18d.webp",
+    "original_sha256": "565ff1ad1d047c1e62883e79e8a48862df39062f1c6434caa5a0d4cf7d364078",
+    "archive_sha256": "565ff1ad1d047c1e62883e79e8a48862df39062f1c6434caa5a0d4cf7d364078",
+    "bytes": 155354,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/e1d9695aa17b4df1.webp",
+    "archive_path": "artifacts/membership-23/assets/e1d9695aa17b4df1.webp",
+    "original_sha256": "9807ca22352dbf0aee5a0fa50c4e7077f730848f90b47076180394226d601eb5",
+    "archive_sha256": "9807ca22352dbf0aee5a0fa50c4e7077f730848f90b47076180394226d601eb5",
+    "bytes": 149966,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/818e2e7a3d56ce65.webp",
+    "archive_path": "artifacts/membership-23/assets/818e2e7a3d56ce65.webp",
+    "original_sha256": "f509b96d6517e232b1b228b0585dd97620c72e577a0c2ea9b1a4d5e560e22894",
+    "archive_sha256": "f509b96d6517e232b1b228b0585dd97620c72e577a0c2ea9b1a4d5e560e22894",
+    "bytes": 159162,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/d7d2830875f0a488.webp",
+    "archive_path": "artifacts/membership-23/assets/d7d2830875f0a488.webp",
+    "original_sha256": "321ff4ae998a0cfcc13504b13fb158684fb0efb7d386f38149505498e2a4910a",
+    "archive_sha256": "321ff4ae998a0cfcc13504b13fb158684fb0efb7d386f38149505498e2a4910a",
+    "bytes": 136898,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/56e1e6e6c47fee1e.webp",
+    "archive_path": "artifacts/membership-23/assets/56e1e6e6c47fee1e.webp",
+    "original_sha256": "6baa0ef6defca3ebecc3b4cb49644e288821a13bd291da3ecd0b575a303fc98a",
+    "archive_sha256": "6baa0ef6defca3ebecc3b4cb49644e288821a13bd291da3ecd0b575a303fc98a",
+    "bytes": 100984,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/assets/cac73a46fd9dc8ad.jpg",
+    "archive_path": "artifacts/membership-23/assets/cac73a46fd9dc8ad.jpg",
+    "original_sha256": "25fdd6bc179acef3170e30f8cf15ff96ca290605d8af736d4e5a0fd78a6a034a",
+    "archive_sha256": "25fdd6bc179acef3170e30f8cf15ff96ca290605d8af736d4e5a0fd78a6a034a",
+    "bytes": 211650,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/voice-avatar-20261105/final/report.html",
+    "archive_path": "artifacts/voice-avatar/report.html",
+    "original_sha256": "a10e995856fb05cb5f7827cf4a89b958bd2fbf4184c564587417f3b3c1ffc6a4",
+    "archive_sha256": "a10e995856fb05cb5f7827cf4a89b958bd2fbf4184c564587417f3b3c1ffc6a4",
+    "bytes": 48550,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/voice-avatar-20261105/final/report_data.json",
+    "archive_path": "artifacts/voice-avatar/report_data.json",
+    "original_sha256": "cb8c8a6788ea50f84b00f5256229e845e08b6574964bff8d25c7a2fbf0968dff",
+    "archive_sha256": "cb8c8a6788ea50f84b00f5256229e845e08b6574964bff8d25c7a2fbf0968dff",
+    "bytes": 149890,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/voice-avatar-20261105/final/classification.json",
+    "archive_path": "artifacts/voice-avatar/classification.json",
+    "original_sha256": "47ba5a8210bd86cc082cefca83c948b5fcc37300f610381f5749516d83a85f9e",
+    "archive_sha256": "47ba5a8210bd86cc082cefca83c948b5fcc37300f610381f5749516d83a85f9e",
+    "bytes": 4487,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/voice-avatar-20261105/final/assets/current-a12310f662a9fba6.png",
+    "archive_path": "artifacts/voice-avatar/assets/current-a12310f662a9fba6.png",
+    "original_sha256": "09e13ecf929b28d6efd7d8cd09c40a98ee2b7fa9d0143f42de2546db422a68b9",
+    "archive_sha256": "09e13ecf929b28d6efd7d8cd09c40a98ee2b7fa9d0143f42de2546db422a68b9",
+    "bytes": 926268,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/voice-avatar-20261105/final/assets/4c813b724244c171.gif",
+    "archive_path": "artifacts/voice-avatar/assets/4c813b724244c171.gif",
+    "original_sha256": "16f2f8c1de8e1f4c1b2cad7f37fdc78ad5b74f16d6a801495b62558ea0a67201",
+    "archive_sha256": "16f2f8c1de8e1f4c1b2cad7f37fdc78ad5b74f16d6a801495b62558ea0a67201",
+    "bytes": 3407760,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/voice-avatar-20261105/final/assets/ab79c0637bc59c23.png",
+    "archive_path": "artifacts/voice-avatar/assets/ab79c0637bc59c23.png",
+    "original_sha256": "92cdf306bd254567c735adf308057f5290ed3c85bacb3290d27a3f750f0e03a3",
+    "archive_sha256": "92cdf306bd254567c735adf308057f5290ed3c85bacb3290d27a3f750f0e03a3",
+    "bytes": 827079,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/voice-avatar-20261105/final/assets/8c4ae73402bd3fa8.png",
+    "archive_path": "artifacts/voice-avatar/assets/8c4ae73402bd3fa8.png",
+    "original_sha256": "6376cc043d2b4899ecbd55be8ad67c78918157819b03d4a63c47ea860ca6b323",
+    "archive_sha256": "6376cc043d2b4899ecbd55be8ad67c78918157819b03d4a63c47ea860ca6b323",
+    "bytes": 403051,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/report.html",
+    "archive_path": "artifacts/incentive-four/report.html",
+    "original_sha256": "395b4cdf861c39ac453a3f2c8bb003405c91443f7881c6a95070530a338713fa",
+    "archive_sha256": "395b4cdf861c39ac453a3f2c8bb003405c91443f7881c6a95070530a338713fa",
+    "bytes": 111206,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/report_data.json",
+    "archive_path": "artifacts/incentive-four/report_data.json",
+    "original_sha256": "41b3fae8ae53fb3272db8638e0137cac167eb46b56e6bdd6834115634ca5ec70",
+    "archive_sha256": "41b3fae8ae53fb3272db8638e0137cac167eb46b56e6bdd6834115634ca5ec70",
+    "bytes": 370000,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/1b98cfcfcc061505.webp",
+    "archive_path": "artifacts/incentive-four/assets/1b98cfcfcc061505.webp",
+    "original_sha256": "6097f87b3fc15a52bf335441045266fd9ab35601ee1b4215721a731c037b95b4",
+    "archive_sha256": "6097f87b3fc15a52bf335441045266fd9ab35601ee1b4215721a731c037b95b4",
+    "bytes": 554666,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/adc6bd4acf565387.webp",
+    "archive_path": "artifacts/incentive-four/assets/adc6bd4acf565387.webp",
+    "original_sha256": "a44b33a7f5ad5a7137552184216d4bc0ba6c5e7051b5f244734a7bd7935d4389",
+    "archive_sha256": "a44b33a7f5ad5a7137552184216d4bc0ba6c5e7051b5f244734a7bd7935d4389",
+    "bytes": 246136,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/1aaabc59e8045c68.webp",
+    "archive_path": "artifacts/incentive-four/assets/1aaabc59e8045c68.webp",
+    "original_sha256": "0cea3bf23a65c64e31ad02eabaadec04162529a684df4bd1316cefef95def275",
+    "archive_sha256": "0cea3bf23a65c64e31ad02eabaadec04162529a684df4bd1316cefef95def275",
+    "bytes": 442502,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/050d49396f46a36d.webp",
+    "archive_path": "artifacts/incentive-four/assets/050d49396f46a36d.webp",
+    "original_sha256": "8738a5bbf57049663b19494c3f30cd3246b86106525f1c1086e153d23bc193a6",
+    "archive_sha256": "8738a5bbf57049663b19494c3f30cd3246b86106525f1c1086e153d23bc193a6",
+    "bytes": 498928,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/2e6285198943a9ee.webp",
+    "archive_path": "artifacts/incentive-four/assets/2e6285198943a9ee.webp",
+    "original_sha256": "24fb7a2dc4ea50a55d3cf71c8bfa0fcb31645c884897e87b98012cb1d4d22451",
+    "archive_sha256": "24fb7a2dc4ea50a55d3cf71c8bfa0fcb31645c884897e87b98012cb1d4d22451",
+    "bytes": 197646,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/68ced6332a670117.webp",
+    "archive_path": "artifacts/incentive-four/assets/68ced6332a670117.webp",
+    "original_sha256": "c0e92024d44ccba776fbf274ddb73df34ab9b5b4c2d5dc71c7951c6075134f9b",
+    "archive_sha256": "c0e92024d44ccba776fbf274ddb73df34ab9b5b4c2d5dc71c7951c6075134f9b",
+    "bytes": 465966,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/7ee52dadfeec8e14.webp",
+    "archive_path": "artifacts/incentive-four/assets/7ee52dadfeec8e14.webp",
+    "original_sha256": "51a18696fed6b6151cd7dc9678dd706d518bb827ebd64f0ce031d5c7b3ddaaed",
+    "archive_sha256": "51a18696fed6b6151cd7dc9678dd706d518bb827ebd64f0ce031d5c7b3ddaaed",
+    "bytes": 200320,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/1da65888133207bd.webp",
+    "archive_path": "artifacts/incentive-four/assets/1da65888133207bd.webp",
+    "original_sha256": "5352985914bfb01d6309e17f4d5a366acddb184771660c39bf320aedc5e5d808",
+    "archive_sha256": "5352985914bfb01d6309e17f4d5a366acddb184771660c39bf320aedc5e5d808",
+    "bytes": 112786,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/f680d78e16fde09d.webp",
+    "archive_path": "artifacts/incentive-four/assets/f680d78e16fde09d.webp",
+    "original_sha256": "2288b8c2d457d3336f59f38c2c3f2b44646da43588ef9ab5e2868f293e0bcee2",
+    "archive_sha256": "2288b8c2d457d3336f59f38c2c3f2b44646da43588ef9ab5e2868f293e0bcee2",
+    "bytes": 373596,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/160e5c3d71ec3d74.webp",
+    "archive_path": "artifacts/incentive-four/assets/160e5c3d71ec3d74.webp",
+    "original_sha256": "1823d689ddda08a4de16a42c283123f5a892fc1340e02205a0a174f4e0493145",
+    "archive_sha256": "1823d689ddda08a4de16a42c283123f5a892fc1340e02205a0a174f4e0493145",
+    "bytes": 166116,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/55e529553710b51b.webp",
+    "archive_path": "artifacts/incentive-four/assets/55e529553710b51b.webp",
+    "original_sha256": "11669020d21fc55df9d51541a87040f5d4923cf5964d6648826b365322eefdd6",
+    "archive_sha256": "11669020d21fc55df9d51541a87040f5d4923cf5964d6648826b365322eefdd6",
+    "bytes": 149892,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/36b5a6d7f22ddc1e.webp",
+    "archive_path": "artifacts/incentive-four/assets/36b5a6d7f22ddc1e.webp",
+    "original_sha256": "3eacf89979906d8a9534a835460e94ab6a20397eb1f97baf66fa806130d85bf1",
+    "archive_sha256": "3eacf89979906d8a9534a835460e94ab6a20397eb1f97baf66fa806130d85bf1",
+    "bytes": 258970,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/2d6f0ec653bff520.webp",
+    "archive_path": "artifacts/incentive-four/assets/2d6f0ec653bff520.webp",
+    "original_sha256": "3834430a59910aa2f62f1ec983ffe68ecbf0473710c2d4bf1567ab9cd3f52d08",
+    "archive_sha256": "3834430a59910aa2f62f1ec983ffe68ecbf0473710c2d4bf1567ab9cd3f52d08",
+    "bytes": 183652,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/286e465e71a8a9bd.webp",
+    "archive_path": "artifacts/incentive-four/assets/286e465e71a8a9bd.webp",
+    "original_sha256": "ee4fb1dfc28bcbf70a077416a636ae4257b87743d78aa89bc56ee21a7068604e",
+    "archive_sha256": "ee4fb1dfc28bcbf70a077416a636ae4257b87743d78aa89bc56ee21a7068604e",
+    "bytes": 258234,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/fa826ce732153e4c.webp",
+    "archive_path": "artifacts/incentive-four/assets/fa826ce732153e4c.webp",
+    "original_sha256": "a5faa79ec4e30cadc4be3292663893aa6f7262fd20dcaf742ed2764c0177e3ff",
+    "archive_sha256": "a5faa79ec4e30cadc4be3292663893aa6f7262fd20dcaf742ed2764c0177e3ff",
+    "bytes": 183902,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/49abbcc912692e67.webp",
+    "archive_path": "artifacts/incentive-four/assets/49abbcc912692e67.webp",
+    "original_sha256": "728d587199ed4b934255607a448965fbe6f1bc706956ddf25cb52daca677a14b",
+    "archive_sha256": "728d587199ed4b934255607a448965fbe6f1bc706956ddf25cb52daca677a14b",
+    "bytes": 253374,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/dc6d1cd6e4fcf101.webp",
+    "archive_path": "artifacts/incentive-four/assets/dc6d1cd6e4fcf101.webp",
+    "original_sha256": "c91b0fdf964dd25fd77a19b9cfe26ead563571797f20a1362b87727cd9b8a961",
+    "archive_sha256": "c91b0fdf964dd25fd77a19b9cfe26ead563571797f20a1362b87727cd9b8a961",
+    "bytes": 303738,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/456fc93eb58d562a.webp",
+    "archive_path": "artifacts/incentive-four/assets/456fc93eb58d562a.webp",
+    "original_sha256": "ca1607e21d101639c446166e21e52e37af29a4a17662e4ef98d83633d40e7e40",
+    "archive_sha256": "ca1607e21d101639c446166e21e52e37af29a4a17662e4ef98d83633d40e7e40",
+    "bytes": 198898,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/c6540238144cde5c.webp",
+    "archive_path": "artifacts/incentive-four/assets/c6540238144cde5c.webp",
+    "original_sha256": "cac54163e32db1e7fed100d02385f31959131178bba62831235f96fac7c20f84",
+    "archive_sha256": "cac54163e32db1e7fed100d02385f31959131178bba62831235f96fac7c20f84",
+    "bytes": 333156,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/7b871b0680291be9.webp",
+    "archive_path": "artifacts/incentive-four/assets/7b871b0680291be9.webp",
+    "original_sha256": "0362dc717ff9ea4922e7f5ee77bc0193b54d578719c6b7fa0759eaa9a3625141",
+    "archive_sha256": "0362dc717ff9ea4922e7f5ee77bc0193b54d578719c6b7fa0759eaa9a3625141",
+    "bytes": 75702,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/3593dfd0cac8027e.webp",
+    "archive_path": "artifacts/incentive-four/assets/3593dfd0cac8027e.webp",
+    "original_sha256": "effebf944fc77f55c350b482a9186d1381f0247ea2107f763d0fadba14103ecd",
+    "archive_sha256": "effebf944fc77f55c350b482a9186d1381f0247ea2107f763d0fadba14103ecd",
+    "bytes": 154736,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/37fcee60f2e61eb9.webp",
+    "archive_path": "artifacts/incentive-four/assets/37fcee60f2e61eb9.webp",
+    "original_sha256": "767bd1d66f5415909f1465019268c38c8354e3c5affde20cd0ab9465236133de",
+    "archive_sha256": "767bd1d66f5415909f1465019268c38c8354e3c5affde20cd0ab9465236133de",
+    "bytes": 152604,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/assets/2e73cba8f033f89f.webp",
+    "archive_path": "artifacts/incentive-four/assets/2e73cba8f033f89f.webp",
+    "original_sha256": "a9932465e623cb3ffb8f72ee0cfb4277b480b49dcb5afb71b332e80e29e34dfe",
+    "archive_sha256": "a9932465e623cb3ffb8f72ee0cfb4277b480b49dcb5afb71b332e80e29e34dfe",
+    "bytes": 151184,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/report.html",
+    "archive_path": "artifacts/incentive-thirty/report.html",
+    "original_sha256": "d2bb8c7a21dff2c0193069f663e648c7c6298a695648669693f74a3a464e0319",
+    "archive_sha256": "d2bb8c7a21dff2c0193069f663e648c7c6298a695648669693f74a3a464e0319",
+    "bytes": 423853,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/report_data.json",
+    "archive_path": "artifacts/incentive-thirty/report_data.json",
+    "original_sha256": "617c6d091f08a8662bb9b075d3d2f0db63e27ae542a18b45d54b2f2c7c299d61",
+    "archive_sha256": "617c6d091f08a8662bb9b075d3d2f0db63e27ae542a18b45d54b2f2c7c299d61",
+    "bytes": 1125889,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/classification.json",
+    "archive_path": "artifacts/incentive-thirty/classification.json",
+    "original_sha256": "f6b173c888a0489bf3d9a5bdc86f5dd45728a6471319a9e0b11eee90e8aa8e4b",
+    "archive_sha256": "f6b173c888a0489bf3d9a5bdc86f5dd45728a6471319a9e0b11eee90e8aa8e4b",
+    "bytes": 101478,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/1b98cfcfcc061505.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/1b98cfcfcc061505.webp",
+    "original_sha256": "6097f87b3fc15a52bf335441045266fd9ab35601ee1b4215721a731c037b95b4",
+    "archive_sha256": "6097f87b3fc15a52bf335441045266fd9ab35601ee1b4215721a731c037b95b4",
+    "bytes": 554666,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/adc6bd4acf565387.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/adc6bd4acf565387.webp",
+    "original_sha256": "a44b33a7f5ad5a7137552184216d4bc0ba6c5e7051b5f244734a7bd7935d4389",
+    "archive_sha256": "a44b33a7f5ad5a7137552184216d4bc0ba6c5e7051b5f244734a7bd7935d4389",
+    "bytes": 246136,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/1aaabc59e8045c68.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/1aaabc59e8045c68.webp",
+    "original_sha256": "0cea3bf23a65c64e31ad02eabaadec04162529a684df4bd1316cefef95def275",
+    "archive_sha256": "0cea3bf23a65c64e31ad02eabaadec04162529a684df4bd1316cefef95def275",
+    "bytes": 442502,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/050d49396f46a36d.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/050d49396f46a36d.webp",
+    "original_sha256": "8738a5bbf57049663b19494c3f30cd3246b86106525f1c1086e153d23bc193a6",
+    "archive_sha256": "8738a5bbf57049663b19494c3f30cd3246b86106525f1c1086e153d23bc193a6",
+    "bytes": 498928,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/2e6285198943a9ee.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/2e6285198943a9ee.webp",
+    "original_sha256": "24fb7a2dc4ea50a55d3cf71c8bfa0fcb31645c884897e87b98012cb1d4d22451",
+    "archive_sha256": "24fb7a2dc4ea50a55d3cf71c8bfa0fcb31645c884897e87b98012cb1d4d22451",
+    "bytes": 197646,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/68ced6332a670117.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/68ced6332a670117.webp",
+    "original_sha256": "c0e92024d44ccba776fbf274ddb73df34ab9b5b4c2d5dc71c7951c6075134f9b",
+    "archive_sha256": "c0e92024d44ccba776fbf274ddb73df34ab9b5b4c2d5dc71c7951c6075134f9b",
+    "bytes": 465966,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/7ee52dadfeec8e14.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/7ee52dadfeec8e14.webp",
+    "original_sha256": "51a18696fed6b6151cd7dc9678dd706d518bb827ebd64f0ce031d5c7b3ddaaed",
+    "archive_sha256": "51a18696fed6b6151cd7dc9678dd706d518bb827ebd64f0ce031d5c7b3ddaaed",
+    "bytes": 200320,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/1da65888133207bd.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/1da65888133207bd.webp",
+    "original_sha256": "5352985914bfb01d6309e17f4d5a366acddb184771660c39bf320aedc5e5d808",
+    "archive_sha256": "5352985914bfb01d6309e17f4d5a366acddb184771660c39bf320aedc5e5d808",
+    "bytes": 112786,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/f680d78e16fde09d.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/f680d78e16fde09d.webp",
+    "original_sha256": "2288b8c2d457d3336f59f38c2c3f2b44646da43588ef9ab5e2868f293e0bcee2",
+    "archive_sha256": "2288b8c2d457d3336f59f38c2c3f2b44646da43588ef9ab5e2868f293e0bcee2",
+    "bytes": 373596,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/160e5c3d71ec3d74.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/160e5c3d71ec3d74.webp",
+    "original_sha256": "1823d689ddda08a4de16a42c283123f5a892fc1340e02205a0a174f4e0493145",
+    "archive_sha256": "1823d689ddda08a4de16a42c283123f5a892fc1340e02205a0a174f4e0493145",
+    "bytes": 166116,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/55e529553710b51b.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/55e529553710b51b.webp",
+    "original_sha256": "11669020d21fc55df9d51541a87040f5d4923cf5964d6648826b365322eefdd6",
+    "archive_sha256": "11669020d21fc55df9d51541a87040f5d4923cf5964d6648826b365322eefdd6",
+    "bytes": 149892,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/36b5a6d7f22ddc1e.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/36b5a6d7f22ddc1e.webp",
+    "original_sha256": "3eacf89979906d8a9534a835460e94ab6a20397eb1f97baf66fa806130d85bf1",
+    "archive_sha256": "3eacf89979906d8a9534a835460e94ab6a20397eb1f97baf66fa806130d85bf1",
+    "bytes": 258970,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/2d6f0ec653bff520.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/2d6f0ec653bff520.webp",
+    "original_sha256": "3834430a59910aa2f62f1ec983ffe68ecbf0473710c2d4bf1567ab9cd3f52d08",
+    "archive_sha256": "3834430a59910aa2f62f1ec983ffe68ecbf0473710c2d4bf1567ab9cd3f52d08",
+    "bytes": 183652,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/286e465e71a8a9bd.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/286e465e71a8a9bd.webp",
+    "original_sha256": "ee4fb1dfc28bcbf70a077416a636ae4257b87743d78aa89bc56ee21a7068604e",
+    "archive_sha256": "ee4fb1dfc28bcbf70a077416a636ae4257b87743d78aa89bc56ee21a7068604e",
+    "bytes": 258234,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/fa826ce732153e4c.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/fa826ce732153e4c.webp",
+    "original_sha256": "a5faa79ec4e30cadc4be3292663893aa6f7262fd20dcaf742ed2764c0177e3ff",
+    "archive_sha256": "a5faa79ec4e30cadc4be3292663893aa6f7262fd20dcaf742ed2764c0177e3ff",
+    "bytes": 183902,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/49abbcc912692e67.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/49abbcc912692e67.webp",
+    "original_sha256": "728d587199ed4b934255607a448965fbe6f1bc706956ddf25cb52daca677a14b",
+    "archive_sha256": "728d587199ed4b934255607a448965fbe6f1bc706956ddf25cb52daca677a14b",
+    "bytes": 253374,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/dc6d1cd6e4fcf101.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/dc6d1cd6e4fcf101.webp",
+    "original_sha256": "c91b0fdf964dd25fd77a19b9cfe26ead563571797f20a1362b87727cd9b8a961",
+    "archive_sha256": "c91b0fdf964dd25fd77a19b9cfe26ead563571797f20a1362b87727cd9b8a961",
+    "bytes": 303738,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/456fc93eb58d562a.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/456fc93eb58d562a.webp",
+    "original_sha256": "ca1607e21d101639c446166e21e52e37af29a4a17662e4ef98d83633d40e7e40",
+    "archive_sha256": "ca1607e21d101639c446166e21e52e37af29a4a17662e4ef98d83633d40e7e40",
+    "bytes": 198898,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/c6540238144cde5c.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/c6540238144cde5c.webp",
+    "original_sha256": "cac54163e32db1e7fed100d02385f31959131178bba62831235f96fac7c20f84",
+    "archive_sha256": "cac54163e32db1e7fed100d02385f31959131178bba62831235f96fac7c20f84",
+    "bytes": 333156,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/91e132f4a400ee4a.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/91e132f4a400ee4a.webp",
+    "original_sha256": "c1a4814296afa3b273533eb1f7f4166674efa6d7bc21067c5e1f2c770dc64e46",
+    "archive_sha256": "c1a4814296afa3b273533eb1f7f4166674efa6d7bc21067c5e1f2c770dc64e46",
+    "bytes": 224150,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/60d52434eb435249.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/60d52434eb435249.webp",
+    "original_sha256": "c339cd2da0ee19e396987e4ca911979d8989d928b138dc91364308983ef5f96d",
+    "archive_sha256": "c339cd2da0ee19e396987e4ca911979d8989d928b138dc91364308983ef5f96d",
+    "bytes": 196258,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/e99c66494dc84aa4.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/e99c66494dc84aa4.webp",
+    "original_sha256": "8abacc4bc559d12bd7e087805c5565e5b743b6fcc801f76438a51c3061157d79",
+    "archive_sha256": "8abacc4bc559d12bd7e087805c5565e5b743b6fcc801f76438a51c3061157d79",
+    "bytes": 264042,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/53b0ee12320b7875.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/53b0ee12320b7875.webp",
+    "original_sha256": "c4095b8dbe7d2aab70c6b914327338783ac941a10603e31346559ea8a4cfb862",
+    "archive_sha256": "c4095b8dbe7d2aab70c6b914327338783ac941a10603e31346559ea8a4cfb862",
+    "bytes": 327942,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/c5cdbd13d69411d2.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/c5cdbd13d69411d2.webp",
+    "original_sha256": "7482f5b1010b2414dc860530725a58f8ed5f070cf5c7fc5ac7069f09eeb9b993",
+    "archive_sha256": "7482f5b1010b2414dc860530725a58f8ed5f070cf5c7fc5ac7069f09eeb9b993",
+    "bytes": 343708,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/ac76767ee6119ea6.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/ac76767ee6119ea6.webp",
+    "original_sha256": "b1f5ce5be34401f3f1f5097952003d1f060cce35555c997c21d79e136d7cd0ab",
+    "archive_sha256": "b1f5ce5be34401f3f1f5097952003d1f060cce35555c997c21d79e136d7cd0ab",
+    "bytes": 315462,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/334ddaf2bedf3812.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/334ddaf2bedf3812.webp",
+    "original_sha256": "e0e91e5047407632d592c1e5e1c5a25b3732f93f6f3b3015be83fcc0e423990b",
+    "archive_sha256": "e0e91e5047407632d592c1e5e1c5a25b3732f93f6f3b3015be83fcc0e423990b",
+    "bytes": 301732,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/8c6be1b70a065bdc.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/8c6be1b70a065bdc.webp",
+    "original_sha256": "837c4c523fb2c78c558673517fe50ea5078e6ecff00967fd6f5dcb4dd6ad0867",
+    "archive_sha256": "837c4c523fb2c78c558673517fe50ea5078e6ecff00967fd6f5dcb4dd6ad0867",
+    "bytes": 204768,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/619d54bd5d340766.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/619d54bd5d340766.webp",
+    "original_sha256": "74655b5a9aceb723839f6991a768208069235d20374513851a97ffa158f3305a",
+    "archive_sha256": "74655b5a9aceb723839f6991a768208069235d20374513851a97ffa158f3305a",
+    "bytes": 224320,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/c162be56212d3065.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/c162be56212d3065.webp",
+    "original_sha256": "afd5f44720d19a995e28598fbce9860786dcc5756a2dd24ec811dcaf40ff6164",
+    "archive_sha256": "afd5f44720d19a995e28598fbce9860786dcc5756a2dd24ec811dcaf40ff6164",
+    "bytes": 322306,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/1517c0e2116a59d8.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/1517c0e2116a59d8.webp",
+    "original_sha256": "37aeaafc11f41744f319b4cc589950a104f5a8f7a57e9eea74151a3a9ec8f073",
+    "archive_sha256": "37aeaafc11f41744f319b4cc589950a104f5a8f7a57e9eea74151a3a9ec8f073",
+    "bytes": 130604,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/032e75d620dd4027.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/032e75d620dd4027.webp",
+    "original_sha256": "be1a93c8952c983aa380f097c7e529b95597de20596368b33b820b671bb62921",
+    "archive_sha256": "be1a93c8952c983aa380f097c7e529b95597de20596368b33b820b671bb62921",
+    "bytes": 483550,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/d9fead39622ef3a2.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/d9fead39622ef3a2.webp",
+    "original_sha256": "cfe2f23c481a7bb165153446ff9ace5d1b58a33fc1c966fe5309edf767851bf3",
+    "archive_sha256": "cfe2f23c481a7bb165153446ff9ace5d1b58a33fc1c966fe5309edf767851bf3",
+    "bytes": 206292,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/5d7f9c81cce64736.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/5d7f9c81cce64736.webp",
+    "original_sha256": "3559ec53220e17fa796eb4258881762f6c8b30a6e01a1e1fb39b50079ac911b5",
+    "archive_sha256": "3559ec53220e17fa796eb4258881762f6c8b30a6e01a1e1fb39b50079ac911b5",
+    "bytes": 113178,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/a23bd90f0897ba47.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/a23bd90f0897ba47.webp",
+    "original_sha256": "a9364119663ce8d5cddf51d393e138dbccb320c36251b7b2541974fde23eb4a7",
+    "archive_sha256": "a9364119663ce8d5cddf51d393e138dbccb320c36251b7b2541974fde23eb4a7",
+    "bytes": 167304,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/3dc04d0dafd6c5a7.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/3dc04d0dafd6c5a7.webp",
+    "original_sha256": "86df334b7a877b7dc316259809bae8d5a9c15ce062241f5a613ecd45531f13a5",
+    "archive_sha256": "86df334b7a877b7dc316259809bae8d5a9c15ce062241f5a613ecd45531f13a5",
+    "bytes": 177108,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/90fa65c191c8c6eb.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/90fa65c191c8c6eb.webp",
+    "original_sha256": "140f239c6f71d6bbf330616ba89568d9624cc49489289452b5e75db3ae3cd01e",
+    "archive_sha256": "140f239c6f71d6bbf330616ba89568d9624cc49489289452b5e75db3ae3cd01e",
+    "bytes": 167786,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/35d808ad0e706cfa.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/35d808ad0e706cfa.webp",
+    "original_sha256": "53383009e6581ac4932d5ce4883a57828b0784d0a1844239e1d7bd1d735f48e1",
+    "archive_sha256": "53383009e6581ac4932d5ce4883a57828b0784d0a1844239e1d7bd1d735f48e1",
+    "bytes": 220842,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/75965059aac2b561.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/75965059aac2b561.webp",
+    "original_sha256": "b1d61921f53678b88598c58105de4f740b7bf5cdc02e1e8378e90e54ad18febd",
+    "archive_sha256": "b1d61921f53678b88598c58105de4f740b7bf5cdc02e1e8378e90e54ad18febd",
+    "bytes": 198524,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/cf5f88d7e2398afd.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/cf5f88d7e2398afd.webp",
+    "original_sha256": "5c0b33ec700714e9ce196d194823fa43658b5f0dfaee95a0f777ebd06f75a37b",
+    "archive_sha256": "5c0b33ec700714e9ce196d194823fa43658b5f0dfaee95a0f777ebd06f75a37b",
+    "bytes": 349052,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/18bd585dd0b45d67.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/18bd585dd0b45d67.webp",
+    "original_sha256": "29a4cb5133e2d00c71c7e2d57086dc5f66ef6015e1a4d8a1430135be0c4050fe",
+    "archive_sha256": "29a4cb5133e2d00c71c7e2d57086dc5f66ef6015e1a4d8a1430135be0c4050fe",
+    "bytes": 187752,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/998c52acee48877b.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/998c52acee48877b.webp",
+    "original_sha256": "c9ee7f41dc7a1a44896054c999918ec32d0c747454e2bf187243fe03264870a5",
+    "archive_sha256": "c9ee7f41dc7a1a44896054c999918ec32d0c747454e2bf187243fe03264870a5",
+    "bytes": 189662,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/cfec7bed24c6120c.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/cfec7bed24c6120c.webp",
+    "original_sha256": "6837cd73b734659efb09a877266150ce8c36f1e4cca4b9c47785733cf0243718",
+    "archive_sha256": "6837cd73b734659efb09a877266150ce8c36f1e4cca4b9c47785733cf0243718",
+    "bytes": 225818,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/05a5b91c06f7ba90.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/05a5b91c06f7ba90.webp",
+    "original_sha256": "f66018b0d19b8290d0b18888a4eff49797b3d731cc24e6733c8fe00121bc6ddd",
+    "archive_sha256": "f66018b0d19b8290d0b18888a4eff49797b3d731cc24e6733c8fe00121bc6ddd",
+    "bytes": 154240,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/9169d8734cb9c622.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/9169d8734cb9c622.webp",
+    "original_sha256": "54352adbfdd1e14bdbf06620a4eed988710c37c2d150fce4370fce0c9145516d",
+    "archive_sha256": "54352adbfdd1e14bdbf06620a4eed988710c37c2d150fce4370fce0c9145516d",
+    "bytes": 221466,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/9bf8712c06d0d8b8.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/9bf8712c06d0d8b8.webp",
+    "original_sha256": "b0ddbbf80650cf6b5519b0fefce98527315609c2b38cbf096c8d9c291c69cb98",
+    "archive_sha256": "b0ddbbf80650cf6b5519b0fefce98527315609c2b38cbf096c8d9c291c69cb98",
+    "bytes": 156424,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/a98eea2bf2091642.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/a98eea2bf2091642.webp",
+    "original_sha256": "d189e2fc052188c4dd2ad0797908257bfde158295f0f383a1dffa146027dc508",
+    "archive_sha256": "d189e2fc052188c4dd2ad0797908257bfde158295f0f383a1dffa146027dc508",
+    "bytes": 181844,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/51c6eb67a4ec05d6.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/51c6eb67a4ec05d6.webp",
+    "original_sha256": "0dd64f9131dfe29bc939aa9bc18d6a23bd55e88a0912e912b9163cdf0f9bd0b9",
+    "archive_sha256": "0dd64f9131dfe29bc939aa9bc18d6a23bd55e88a0912e912b9163cdf0f9bd0b9",
+    "bytes": 165720,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/7f6bfd89f7f55340.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/7f6bfd89f7f55340.webp",
+    "original_sha256": "927afae8da9cfb453d4fde34d3d3796606c1557c884ce38f7c036ea942ab8065",
+    "archive_sha256": "927afae8da9cfb453d4fde34d3d3796606c1557c884ce38f7c036ea942ab8065",
+    "bytes": 291332,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/b75aca80b1fa1a70.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/b75aca80b1fa1a70.webp",
+    "original_sha256": "eb2f48ebe7b8ba8aa79444144b6784a5a8bed3d4beb8608df9f8c7148f11e8cd",
+    "archive_sha256": "eb2f48ebe7b8ba8aa79444144b6784a5a8bed3d4beb8608df9f8c7148f11e8cd",
+    "bytes": 238758,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/d69da8db8a530627.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/d69da8db8a530627.webp",
+    "original_sha256": "5c61ff131dece06d86fb6deb975d87179081eedb1b99daa99f6792b9a4595895",
+    "archive_sha256": "5c61ff131dece06d86fb6deb975d87179081eedb1b99daa99f6792b9a4595895",
+    "bytes": 188504,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/c95d15b8f37a839b.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/c95d15b8f37a839b.webp",
+    "original_sha256": "89036abad85aa3f20f218a7dc1253b5bd1436fb8ab8e6213061582635cf26cc0",
+    "archive_sha256": "89036abad85aa3f20f218a7dc1253b5bd1436fb8ab8e6213061582635cf26cc0",
+    "bytes": 198708,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/d4645708d5d6be15.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/d4645708d5d6be15.webp",
+    "original_sha256": "4f85f3143d4e06eabc2034a75c74e1526489690e167d9c20b9365049443028b6",
+    "archive_sha256": "4f85f3143d4e06eabc2034a75c74e1526489690e167d9c20b9365049443028b6",
+    "bytes": 354752,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/7c952d34884db6ff.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/7c952d34884db6ff.webp",
+    "original_sha256": "87dfb7630acdbc13fd18dbf395a1785b6f3670e0c2320ef5f6972a3cad221dd8",
+    "archive_sha256": "87dfb7630acdbc13fd18dbf395a1785b6f3670e0c2320ef5f6972a3cad221dd8",
+    "bytes": 174434,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/cd468a7ecd2cbffa.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/cd468a7ecd2cbffa.webp",
+    "original_sha256": "19c8c5bf11ff35141000ea0249cdb1b6192bdfe49130328bb29251ba51dc7a95",
+    "archive_sha256": "19c8c5bf11ff35141000ea0249cdb1b6192bdfe49130328bb29251ba51dc7a95",
+    "bytes": 234060,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/06c5ae943e4279a1.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/06c5ae943e4279a1.webp",
+    "original_sha256": "78fde872e3515082d2b72580377cf5f2617484b3c3c22a956af4b82c70891fa7",
+    "archive_sha256": "78fde872e3515082d2b72580377cf5f2617484b3c3c22a956af4b82c70891fa7",
+    "bytes": 188638,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/7b871b0680291be9.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/7b871b0680291be9.webp",
+    "original_sha256": "0362dc717ff9ea4922e7f5ee77bc0193b54d578719c6b7fa0759eaa9a3625141",
+    "archive_sha256": "0362dc717ff9ea4922e7f5ee77bc0193b54d578719c6b7fa0759eaa9a3625141",
+    "bytes": 75702,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/3593dfd0cac8027e.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/3593dfd0cac8027e.webp",
+    "original_sha256": "effebf944fc77f55c350b482a9186d1381f0247ea2107f763d0fadba14103ecd",
+    "archive_sha256": "effebf944fc77f55c350b482a9186d1381f0247ea2107f763d0fadba14103ecd",
+    "bytes": 154736,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/37fcee60f2e61eb9.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/37fcee60f2e61eb9.webp",
+    "original_sha256": "767bd1d66f5415909f1465019268c38c8354e3c5affde20cd0ab9465236133de",
+    "archive_sha256": "767bd1d66f5415909f1465019268c38c8354e3c5affde20cd0ab9465236133de",
+    "bytes": 152604,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/2e73cba8f033f89f.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/2e73cba8f033f89f.webp",
+    "original_sha256": "a9932465e623cb3ffb8f72ee0cfb4277b480b49dcb5afb71b332e80e29e34dfe",
+    "archive_sha256": "a9932465e623cb3ffb8f72ee0cfb4277b480b49dcb5afb71b332e80e29e34dfe",
+    "bytes": 151184,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/1c78a8c73a9d85d8.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/1c78a8c73a9d85d8.webp",
+    "original_sha256": "7b59878fbdd53df1d45cff2dc5b93a476347b35ea8176562c9282cd2476563eb",
+    "archive_sha256": "7b59878fbdd53df1d45cff2dc5b93a476347b35ea8176562c9282cd2476563eb",
+    "bytes": 80652,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/219c7bc50ab79eed.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/219c7bc50ab79eed.webp",
+    "original_sha256": "ebd956ff94e39954902b7f01911e12973254c4db251eaaef92875d19e277bb33",
+    "archive_sha256": "ebd956ff94e39954902b7f01911e12973254c4db251eaaef92875d19e277bb33",
+    "bytes": 65918,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/77e3c3ca7155711d.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/77e3c3ca7155711d.webp",
+    "original_sha256": "b96cdd6e656f2d754efce8124746e211089423504e7bb840bcc3bce67a906d29",
+    "archive_sha256": "b96cdd6e656f2d754efce8124746e211089423504e7bb840bcc3bce67a906d29",
+    "bytes": 89316,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/4eaa24e130f924ec.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/4eaa24e130f924ec.webp",
+    "original_sha256": "73e8c61caacf5199c522ad01ab377a12c54ab04f5c934537b993655220387a01",
+    "archive_sha256": "73e8c61caacf5199c522ad01ab377a12c54ab04f5c934537b993655220387a01",
+    "bytes": 69948,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/53c6334c5c5cc652.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/53c6334c5c5cc652.webp",
+    "original_sha256": "e2753edf1fbee678690dc876a9304bc0dd92b24d1d88c3092ff14041ee8131bc",
+    "archive_sha256": "e2753edf1fbee678690dc876a9304bc0dd92b24d1d88c3092ff14041ee8131bc",
+    "bytes": 73926,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/c043fe74d1c6cf9d.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/c043fe74d1c6cf9d.webp",
+    "original_sha256": "a1e97dee43055aac887d2c80544a511c9b55bc21fe0cee1e8b01a1861cd438f1",
+    "archive_sha256": "a1e97dee43055aac887d2c80544a511c9b55bc21fe0cee1e8b01a1861cd438f1",
+    "bytes": 99482,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/2dfb5a5a37b82d97.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/2dfb5a5a37b82d97.webp",
+    "original_sha256": "aacfdd342ba74e06aedb32c669edfc63dad6c6a83301119a78aa10de8a69a57d",
+    "archive_sha256": "aacfdd342ba74e06aedb32c669edfc63dad6c6a83301119a78aa10de8a69a57d",
+    "bytes": 47320,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/7648e72b7be6a693.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/7648e72b7be6a693.webp",
+    "original_sha256": "06c43090c21be94f161e177de4b374ed719a1798c2beb1e47c96d6f8d237aa18",
+    "archive_sha256": "06c43090c21be94f161e177de4b374ed719a1798c2beb1e47c96d6f8d237aa18",
+    "bytes": 52662,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/53af458f04adbdda.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/53af458f04adbdda.webp",
+    "original_sha256": "3c696e8e3253e58588855b9e4c922eacbd8baada7a2ec8bd512cdcd4526a31e2",
+    "archive_sha256": "3c696e8e3253e58588855b9e4c922eacbd8baada7a2ec8bd512cdcd4526a31e2",
+    "bytes": 219808,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/2b1b0d0fe3d657b5.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/2b1b0d0fe3d657b5.webp",
+    "original_sha256": "628e29ab3f70e5b865edb23645427d02213d28658ebb62413c760aab89f07223",
+    "archive_sha256": "628e29ab3f70e5b865edb23645427d02213d28658ebb62413c760aab89f07223",
+    "bytes": 106132,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/0cbe62a0a034c92e.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/0cbe62a0a034c92e.webp",
+    "original_sha256": "b168b2bdd7faec8cf209a577f7c4b380c8428c45ce8a3452428cc9d2295cb942",
+    "archive_sha256": "b168b2bdd7faec8cf209a577f7c4b380c8428c45ce8a3452428cc9d2295cb942",
+    "bytes": 518762,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/e023c86349d60ab6.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/e023c86349d60ab6.webp",
+    "original_sha256": "4784afe68c2c5c13ec8d484e6b2841f2e4f7f075ff4c3f0a353ab32c521b8243",
+    "archive_sha256": "4784afe68c2c5c13ec8d484e6b2841f2e4f7f075ff4c3f0a353ab32c521b8243",
+    "bytes": 472118,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/9abd2366661a0d81.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/9abd2366661a0d81.webp",
+    "original_sha256": "c6378f0e666cd0e6e728ed3e2460c6e1a6c60ed4048052b8247fbb396e286b0a",
+    "archive_sha256": "c6378f0e666cd0e6e728ed3e2460c6e1a6c60ed4048052b8247fbb396e286b0a",
+    "bytes": 232456,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/f4a1709a3ac59806.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/f4a1709a3ac59806.webp",
+    "original_sha256": "d15be81dd0782b23cb83c013d0fcdc18e9256898d0e05f948e5d2078cf6e40e2",
+    "archive_sha256": "d15be81dd0782b23cb83c013d0fcdc18e9256898d0e05f948e5d2078cf6e40e2",
+    "bytes": 307504,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/3a3ed8923b161895.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/3a3ed8923b161895.webp",
+    "original_sha256": "c25009c1331b0da86298727c58f93950e130ec0bf89158b134a15083f699cf69",
+    "archive_sha256": "c25009c1331b0da86298727c58f93950e130ec0bf89158b134a15083f699cf69",
+    "bytes": 196476,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/d5744cfea5189ff8.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/d5744cfea5189ff8.webp",
+    "original_sha256": "9c4bc4a5dcea3466eb1abce61dc8c6308125d73638b6c5985fdc0f2ee8f56549",
+    "archive_sha256": "9c4bc4a5dcea3466eb1abce61dc8c6308125d73638b6c5985fdc0f2ee8f56549",
+    "bytes": 141668,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/bb1a01fcd53ed035.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/bb1a01fcd53ed035.webp",
+    "original_sha256": "d21b36fdfd9d58064a319f42dda6028a49b4e1fe5c2aefcad96620b84bad6168",
+    "archive_sha256": "d21b36fdfd9d58064a319f42dda6028a49b4e1fe5c2aefcad96620b84bad6168",
+    "bytes": 282536,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/1a3ca29fc71a6ca9.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/1a3ca29fc71a6ca9.webp",
+    "original_sha256": "c0b91d6732b73952c6b5512c33a90199301fec323bc44e431df478eb2fcf4873",
+    "archive_sha256": "c0b91d6732b73952c6b5512c33a90199301fec323bc44e431df478eb2fcf4873",
+    "bytes": 213724,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/6ef17fbb8239b427.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/6ef17fbb8239b427.webp",
+    "original_sha256": "36a6f356396e64131ca20bd71a2fec984d50b701b09a92c17f9f75d0aadb81f3",
+    "archive_sha256": "36a6f356396e64131ca20bd71a2fec984d50b701b09a92c17f9f75d0aadb81f3",
+    "bytes": 233918,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/02f590af91e20530.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/02f590af91e20530.webp",
+    "original_sha256": "6fff145619469df5e8ebc88a99bc31dbfde86d83124be475d81853e2c9082920",
+    "archive_sha256": "6fff145619469df5e8ebc88a99bc31dbfde86d83124be475d81853e2c9082920",
+    "bytes": 237692,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/81d9de927e7d7589.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/81d9de927e7d7589.webp",
+    "original_sha256": "488ce071dddc92c49e4986022616fae09a9cec162b151a4d7a2c1e6a55e75a43",
+    "archive_sha256": "488ce071dddc92c49e4986022616fae09a9cec162b151a4d7a2c1e6a55e75a43",
+    "bytes": 179494,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/c790a042bd352cfb.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/c790a042bd352cfb.webp",
+    "original_sha256": "a22ff93d17e5f90cb36792428b38732c946c9f9f4164b2c2269a56cdee24bb66",
+    "archive_sha256": "a22ff93d17e5f90cb36792428b38732c946c9f9f4164b2c2269a56cdee24bb66",
+    "bytes": 357678,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/0ea60dc3a1a968e6.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/0ea60dc3a1a968e6.webp",
+    "original_sha256": "c2c84bfea474d4f4e838ea72b1aad57a9df89fda1c3ea99ada0014c6728f20de",
+    "archive_sha256": "c2c84bfea474d4f4e838ea72b1aad57a9df89fda1c3ea99ada0014c6728f20de",
+    "bytes": 165580,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/aef43a68b69f699d.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/aef43a68b69f699d.webp",
+    "original_sha256": "65f4dea1151313b89d637dfb897997977a65abc239b871c1544382d476c7664d",
+    "archive_sha256": "65f4dea1151313b89d637dfb897997977a65abc239b871c1544382d476c7664d",
+    "bytes": 153610,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/f202479143118dc2.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/f202479143118dc2.webp",
+    "original_sha256": "444b40ec1b91ceea4094d65d439d06288b2018900064395577c88db409b76518",
+    "archive_sha256": "444b40ec1b91ceea4094d65d439d06288b2018900064395577c88db409b76518",
+    "bytes": 311692,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/be004336148cc294.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/be004336148cc294.webp",
+    "original_sha256": "30cf011142aa13523d578526311577c89707def4254830d2f2cf9b9b8bcf3301",
+    "archive_sha256": "30cf011142aa13523d578526311577c89707def4254830d2f2cf9b9b8bcf3301",
+    "bytes": 186386,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/b5962a412b687567.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/b5962a412b687567.webp",
+    "original_sha256": "db32809a1aec6eb7d3f96e7c134992e542a23af10cf1c50548a5724df8cc155d",
+    "archive_sha256": "db32809a1aec6eb7d3f96e7c134992e542a23af10cf1c50548a5724df8cc155d",
+    "bytes": 149666,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/6c959fbdc9db30ab.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/6c959fbdc9db30ab.webp",
+    "original_sha256": "a3c4ed44102a73c4f064c5d0c04c744e8a4524b2c20e241d1dedcfbd8199534e",
+    "archive_sha256": "a3c4ed44102a73c4f064c5d0c04c744e8a4524b2c20e241d1dedcfbd8199534e",
+    "bytes": 199130,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/820e075061d4ccb4.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/820e075061d4ccb4.webp",
+    "original_sha256": "e6b29a9c50d98331cc1fbef557855d1791559cec2e4d9facb96e7b99d6c4ef74",
+    "archive_sha256": "e6b29a9c50d98331cc1fbef557855d1791559cec2e4d9facb96e7b99d6c4ef74",
+    "bytes": 149946,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/442fb266e641b84d.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/442fb266e641b84d.webp",
+    "original_sha256": "1ac0284325ca1e92223a6ebf10338318d1c28de9b3732b2936acb95bb505829d",
+    "archive_sha256": "1ac0284325ca1e92223a6ebf10338318d1c28de9b3732b2936acb95bb505829d",
+    "bytes": 97086,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/28279608bad3e55e.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/28279608bad3e55e.webp",
+    "original_sha256": "9e4a2b32a1eca2337962a5f45733c06fbf7deb8c6d6e45297cf0c6e9dc4b6bfe",
+    "archive_sha256": "9e4a2b32a1eca2337962a5f45733c06fbf7deb8c6d6e45297cf0c6e9dc4b6bfe",
+    "bytes": 213342,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/669f901a407d9a9a.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/669f901a407d9a9a.webp",
+    "original_sha256": "f2c88e468fb948a7428e5375439ec842e50e6f9e8c0536a24cd73d53def2a1ec",
+    "archive_sha256": "f2c88e468fb948a7428e5375439ec842e50e6f9e8c0536a24cd73d53def2a1ec",
+    "bytes": 152690,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/2b489d10551e39d1.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/2b489d10551e39d1.webp",
+    "original_sha256": "4dfd8db6ee87ca00694fddc8ad1be144109f9a7b35ad8c3977b4aa1e20022735",
+    "archive_sha256": "4dfd8db6ee87ca00694fddc8ad1be144109f9a7b35ad8c3977b4aa1e20022735",
+    "bytes": 147320,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/df38ba8e828740c3.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/df38ba8e828740c3.webp",
+    "original_sha256": "bfacdbe2c3e5b720540754143fa401abf5c55a360fc99824a5395676aec00606",
+    "archive_sha256": "bfacdbe2c3e5b720540754143fa401abf5c55a360fc99824a5395676aec00606",
+    "bytes": 339310,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/5c75dbf6ca6d177f.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/5c75dbf6ca6d177f.webp",
+    "original_sha256": "9d7eaef5bc021bfe2d0c0e89b663cfde025828b1112a9ef381c6252a0e72aea6",
+    "archive_sha256": "9d7eaef5bc021bfe2d0c0e89b663cfde025828b1112a9ef381c6252a0e72aea6",
+    "bytes": 271464,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/2bd825fc5870d60e.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/2bd825fc5870d60e.webp",
+    "original_sha256": "177d240495905697d9421762933abb81eef650f861e1e16d91da81118be2341f",
+    "archive_sha256": "177d240495905697d9421762933abb81eef650f861e1e16d91da81118be2341f",
+    "bytes": 242468,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/e953d95aa6594b30.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/e953d95aa6594b30.webp",
+    "original_sha256": "c8c3e1757df1fc6b90149c5f29e5ae38f9ed286cddfcc651f839ea46af5af2ff",
+    "archive_sha256": "c8c3e1757df1fc6b90149c5f29e5ae38f9ed286cddfcc651f839ea46af5af2ff",
+    "bytes": 203180,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/924fb637873275b7.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/924fb637873275b7.webp",
+    "original_sha256": "38ca59c9290f99dfebe92094d78e8184dcd0a1af3468a6fe6839ca9734276369",
+    "archive_sha256": "38ca59c9290f99dfebe92094d78e8184dcd0a1af3468a6fe6839ca9734276369",
+    "bytes": 125232,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/e81215f4b9c17f21.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/e81215f4b9c17f21.webp",
+    "original_sha256": "0921d35c59bcbb62cc547948b64d33bac6a2838d007d0b7316edd0ac83ed32a5",
+    "archive_sha256": "0921d35c59bcbb62cc547948b64d33bac6a2838d007d0b7316edd0ac83ed32a5",
+    "bytes": 113000,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/cc33cc99c46f819a.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/cc33cc99c46f819a.webp",
+    "original_sha256": "ce6e94b536f2e3968cce435f04b439e92a8ff94dcb1214f0345b30cdfa555b17",
+    "archive_sha256": "ce6e94b536f2e3968cce435f04b439e92a8ff94dcb1214f0345b30cdfa555b17",
+    "bytes": 143456,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/22b3e1d55e4c8077.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/22b3e1d55e4c8077.webp",
+    "original_sha256": "95fb2566f35a12f5e11d0d3182adc481bd8e077589ed052a4619e891453dc6c7",
+    "archive_sha256": "95fb2566f35a12f5e11d0d3182adc481bd8e077589ed052a4619e891453dc6c7",
+    "bytes": 157500,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/f0225b1818c3c59b.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/f0225b1818c3c59b.webp",
+    "original_sha256": "bd127ab35163a48863c2ccf47573def4e10e90b5834b2fd60b876beeae2e16ab",
+    "archive_sha256": "bd127ab35163a48863c2ccf47573def4e10e90b5834b2fd60b876beeae2e16ab",
+    "bytes": 182570,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/401960ae1a7cebea.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/401960ae1a7cebea.webp",
+    "original_sha256": "e06a112bc149fced45ce0f0c73da5aaf88802f15d72264c3ea5d6422180b54b3",
+    "archive_sha256": "e06a112bc149fced45ce0f0c73da5aaf88802f15d72264c3ea5d6422180b54b3",
+    "bytes": 153570,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/assets/3cb0eec2828fb86e.webp",
+    "archive_path": "artifacts/incentive-thirty/assets/3cb0eec2828fb86e.webp",
+    "original_sha256": "9e3f06263eca398c56b30193fd3f2854c1fbc42c77f85d39a41bd8704e99108e",
+    "archive_sha256": "9e3f06263eca398c56b30193fd3f2854c1fbc42c77f85d39a41bd8704e99108e",
+    "bytes": 182720,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/audit/discovery-ledger.json",
+    "archive_path": "artifacts/incentive-thirty/audit/discovery-ledger.json",
+    "original_sha256": "c5e372e78977a7e66c9abf6716a5611d63b4690ef8a7f638c06e58a51e7cd47d",
+    "archive_sha256": "c5e372e78977a7e66c9abf6716a5611d63b4690ef8a7f638c06e58a51e7cd47d",
+    "bytes": 362510,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/audit/screenshot-manifest.json",
+    "archive_path": "artifacts/incentive-thirty/audit/screenshot-manifest.json",
+    "original_sha256": "d11935754fac2df75a2ed48e90fb5d1d2b150ff1bfb6d04664c3f1c1960dc6ac",
+    "archive_sha256": "b4bd76cf585dcd245eb3ef6f179dc7f1ab6d79bb56c3e292f75e598ec467b7bd",
+    "bytes": 807994,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/audit/source-attempts.json",
+    "archive_path": "artifacts/incentive-thirty/audit/source-attempts.json",
+    "original_sha256": "a6c71d3652ed803da9065849dea50e7428aa9f277daa28b07fdaa7309023a6da",
+    "archive_sha256": "a6c71d3652ed803da9065849dea50e7428aa9f277daa28b07fdaa7309023a6da",
+    "bytes": 56503,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/audit/rule-ledger.json",
+    "archive_path": "artifacts/incentive-thirty/audit/rule-ledger.json",
+    "original_sha256": "a86edb4dab689982960c30fc1e6aadc15869eab22dc6ad20de1b719b715af38c",
+    "archive_sha256": "a86edb4dab689982960c30fc1e6aadc15869eab22dc6ad20de1b719b715af38c",
+    "bytes": 30977,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/05_visual_report/audit/delivery-counts.json",
+    "archive_path": "artifacts/incentive-thirty/audit/delivery-counts.json",
+    "original_sha256": "987ec19263da9c76138ce43fdcbfd5cd9915644c160d7a37123c01bf4ea01c42",
+    "archive_sha256": "987ec19263da9c76138ce43fdcbfd5cd9915644c160d7a37123c01bf4ea01c42",
+    "bytes": 497,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/report.html",
+    "archive_path": "artifacts/paid-play-v2/report.html",
+    "original_sha256": "de5dc782188b27057b7dd998d35214511b07d7cffa2d9fc7485e35ea2d1666e9",
+    "archive_sha256": "599bc8201480321087b806962009f77948491d6017fbf81775dcfa5db5e0d221",
+    "bytes": 143477,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/report_data.json",
+    "archive_path": "artifacts/paid-play-v2/report_data.json",
+    "original_sha256": "df5a659734099c89c8d66b6a0839b00425403d010c02563999a03d20949e7bb9",
+    "archive_sha256": "646d873ee31ba86bd019ce436b1182f49575a11d2e47d509468ba3a18245e6e1",
+    "bytes": 1120720,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/classification.json",
+    "archive_path": "artifacts/paid-play-v2/classification.json",
+    "original_sha256": "57d23ffc545674ca01dc301c58739d3aa4e739abbaac7babb05b00f754db5df6",
+    "archive_sha256": "57d23ffc545674ca01dc301c58739d3aa4e739abbaac7babb05b00f754db5df6",
+    "bytes": 48319,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/8e1b014b4c073888.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/8e1b014b4c073888.webp",
+    "original_sha256": "e1cd4276c4329018fd62f005211f61a47a53f16b8bc9383bedd4e6c91eaaf768",
+    "archive_sha256": "e1cd4276c4329018fd62f005211f61a47a53f16b8bc9383bedd4e6c91eaaf768",
+    "bytes": 53628,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/85e6144a8109d90e.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/85e6144a8109d90e.webp",
+    "original_sha256": "e785f3cb79c76498f3a829878ceea27935368ef80236c146f675b33b91ce22a4",
+    "archive_sha256": "e785f3cb79c76498f3a829878ceea27935368ef80236c146f675b33b91ce22a4",
+    "bytes": 50114,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/7b871b0680291be9.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/7b871b0680291be9.webp",
+    "original_sha256": "0362dc717ff9ea4922e7f5ee77bc0193b54d578719c6b7fa0759eaa9a3625141",
+    "archive_sha256": "0362dc717ff9ea4922e7f5ee77bc0193b54d578719c6b7fa0759eaa9a3625141",
+    "bytes": 75702,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/3593dfd0cac8027e.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/3593dfd0cac8027e.webp",
+    "original_sha256": "effebf944fc77f55c350b482a9186d1381f0247ea2107f763d0fadba14103ecd",
+    "archive_sha256": "effebf944fc77f55c350b482a9186d1381f0247ea2107f763d0fadba14103ecd",
+    "bytes": 154736,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/37fcee60f2e61eb9.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/37fcee60f2e61eb9.webp",
+    "original_sha256": "767bd1d66f5415909f1465019268c38c8354e3c5affde20cd0ab9465236133de",
+    "archive_sha256": "767bd1d66f5415909f1465019268c38c8354e3c5affde20cd0ab9465236133de",
+    "bytes": 152604,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/2e73cba8f033f89f.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/2e73cba8f033f89f.webp",
+    "original_sha256": "a9932465e623cb3ffb8f72ee0cfb4277b480b49dcb5afb71b332e80e29e34dfe",
+    "archive_sha256": "a9932465e623cb3ffb8f72ee0cfb4277b480b49dcb5afb71b332e80e29e34dfe",
+    "bytes": 151184,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/0cbe62a0a034c92e.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/0cbe62a0a034c92e.webp",
+    "original_sha256": "b168b2bdd7faec8cf209a577f7c4b380c8428c45ce8a3452428cc9d2295cb942",
+    "archive_sha256": "b168b2bdd7faec8cf209a577f7c4b380c8428c45ce8a3452428cc9d2295cb942",
+    "bytes": 518762,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/e023c86349d60ab6.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/e023c86349d60ab6.webp",
+    "original_sha256": "4784afe68c2c5c13ec8d484e6b2841f2e4f7f075ff4c3f0a353ab32c521b8243",
+    "archive_sha256": "4784afe68c2c5c13ec8d484e6b2841f2e4f7f075ff4c3f0a353ab32c521b8243",
+    "bytes": 472118,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/9abd2366661a0d81.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/9abd2366661a0d81.webp",
+    "original_sha256": "c6378f0e666cd0e6e728ed3e2460c6e1a6c60ed4048052b8247fbb396e286b0a",
+    "archive_sha256": "c6378f0e666cd0e6e728ed3e2460c6e1a6c60ed4048052b8247fbb396e286b0a",
+    "bytes": 232456,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/f4a1709a3ac59806.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/f4a1709a3ac59806.webp",
+    "original_sha256": "d15be81dd0782b23cb83c013d0fcdc18e9256898d0e05f948e5d2078cf6e40e2",
+    "archive_sha256": "d15be81dd0782b23cb83c013d0fcdc18e9256898d0e05f948e5d2078cf6e40e2",
+    "bytes": 307504,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/3a3ed8923b161895.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/3a3ed8923b161895.webp",
+    "original_sha256": "c25009c1331b0da86298727c58f93950e130ec0bf89158b134a15083f699cf69",
+    "archive_sha256": "c25009c1331b0da86298727c58f93950e130ec0bf89158b134a15083f699cf69",
+    "bytes": 196476,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/d5744cfea5189ff8.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/d5744cfea5189ff8.webp",
+    "original_sha256": "9c4bc4a5dcea3466eb1abce61dc8c6308125d73638b6c5985fdc0f2ee8f56549",
+    "archive_sha256": "9c4bc4a5dcea3466eb1abce61dc8c6308125d73638b6c5985fdc0f2ee8f56549",
+    "bytes": 141668,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/e46c0671e40f74f5.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/e46c0671e40f74f5.webp",
+    "original_sha256": "24b56b76e7b462d9b4589deee7a4da5c3252ddbfd4a4ce013358530b343b951c",
+    "archive_sha256": "24b56b76e7b462d9b4589deee7a4da5c3252ddbfd4a4ce013358530b343b951c",
+    "bytes": 219526,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/2d664323c6a666d3.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/2d664323c6a666d3.webp",
+    "original_sha256": "1676c83cfc9f0cce62be6280a846046cbf29d7d03eedca712934e6c1b05423a1",
+    "archive_sha256": "1676c83cfc9f0cce62be6280a846046cbf29d7d03eedca712934e6c1b05423a1",
+    "bytes": 313816,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/1a610d32eef0c0be.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/1a610d32eef0c0be.webp",
+    "original_sha256": "21dbfcc6ddb7f26f06d2fa5b4c51ea9c5da54565f0156a5cfafd4fb5c2cbe3cd",
+    "archive_sha256": "21dbfcc6ddb7f26f06d2fa5b4c51ea9c5da54565f0156a5cfafd4fb5c2cbe3cd",
+    "bytes": 497020,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/6cebef060b7effa9.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/6cebef060b7effa9.webp",
+    "original_sha256": "3211da1d481f503f69e0a1276d339f687eeaf4289043bc3c9127fc7dd93bb03d",
+    "archive_sha256": "3211da1d481f503f69e0a1276d339f687eeaf4289043bc3c9127fc7dd93bb03d",
+    "bytes": 234798,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/53d17667b69d6f61.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/53d17667b69d6f61.webp",
+    "original_sha256": "a55bbb03d5acc85e951ac13eae22405e05d68a5c160722afc920be9e7d056710",
+    "archive_sha256": "a55bbb03d5acc85e951ac13eae22405e05d68a5c160722afc920be9e7d056710",
+    "bytes": 316230,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/87234aa2811b4f69.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/87234aa2811b4f69.webp",
+    "original_sha256": "fa4eb95677593e24c744b35c217a92328c2fbbad38cd12d7ee57bb2aa4d6babb",
+    "archive_sha256": "fa4eb95677593e24c744b35c217a92328c2fbbad38cd12d7ee57bb2aa4d6babb",
+    "bytes": 243024,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/a3e14a2562423b43.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/a3e14a2562423b43.webp",
+    "original_sha256": "c566be0ba712eb8b5cbd97d1cc995a4e5a1198531cfdba634682e3d4c0a00db1",
+    "archive_sha256": "c566be0ba712eb8b5cbd97d1cc995a4e5a1198531cfdba634682e3d4c0a00db1",
+    "bytes": 260576,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/daf996b89d5b8d43.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/daf996b89d5b8d43.webp",
+    "original_sha256": "4d5479949691d8de9189655635240ed5afa3aa082ad6a077f34f5365f892728e",
+    "archive_sha256": "4d5479949691d8de9189655635240ed5afa3aa082ad6a077f34f5365f892728e",
+    "bytes": 274606,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/f233dc3e2f40abea.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/f233dc3e2f40abea.webp",
+    "original_sha256": "689b1b7701897fe6cee6de28f0fcbc7f28882425d139604b2876cf4223517d2f",
+    "archive_sha256": "689b1b7701897fe6cee6de28f0fcbc7f28882425d139604b2876cf4223517d2f",
+    "bytes": 149604,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/fd8659000fe230d0.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/fd8659000fe230d0.webp",
+    "original_sha256": "aaf420633dfc755210ce4e72ba775984256ef0651bed9ad23981c2a089169469",
+    "archive_sha256": "aaf420633dfc755210ce4e72ba775984256ef0651bed9ad23981c2a089169469",
+    "bytes": 185428,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/9a5cee13735f8f04.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/9a5cee13735f8f04.webp",
+    "original_sha256": "324dcd2cbd5529e40b459435a62e44bbb3ad8551acb134e5b05a34ba34c1bea9",
+    "archive_sha256": "324dcd2cbd5529e40b459435a62e44bbb3ad8551acb134e5b05a34ba34c1bea9",
+    "bytes": 173706,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/0ea60dc3a1a968e6.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/0ea60dc3a1a968e6.webp",
+    "original_sha256": "c2c84bfea474d4f4e838ea72b1aad57a9df89fda1c3ea99ada0014c6728f20de",
+    "archive_sha256": "c2c84bfea474d4f4e838ea72b1aad57a9df89fda1c3ea99ada0014c6728f20de",
+    "bytes": 165580,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/aef43a68b69f699d.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/aef43a68b69f699d.webp",
+    "original_sha256": "65f4dea1151313b89d637dfb897997977a65abc239b871c1544382d476c7664d",
+    "archive_sha256": "65f4dea1151313b89d637dfb897997977a65abc239b871c1544382d476c7664d",
+    "bytes": 153610,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/f202479143118dc2.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/f202479143118dc2.webp",
+    "original_sha256": "444b40ec1b91ceea4094d65d439d06288b2018900064395577c88db409b76518",
+    "archive_sha256": "444b40ec1b91ceea4094d65d439d06288b2018900064395577c88db409b76518",
+    "bytes": 311692,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/be004336148cc294.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/be004336148cc294.webp",
+    "original_sha256": "30cf011142aa13523d578526311577c89707def4254830d2f2cf9b9b8bcf3301",
+    "archive_sha256": "30cf011142aa13523d578526311577c89707def4254830d2f2cf9b9b8bcf3301",
+    "bytes": 186386,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/b5962a412b687567.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/b5962a412b687567.webp",
+    "original_sha256": "db32809a1aec6eb7d3f96e7c134992e542a23af10cf1c50548a5724df8cc155d",
+    "archive_sha256": "db32809a1aec6eb7d3f96e7c134992e542a23af10cf1c50548a5724df8cc155d",
+    "bytes": 149666,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/7f1af4b566e00364.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/7f1af4b566e00364.webp",
+    "original_sha256": "06b5a99ec044f2d1625dd7f2fc84a307f6ddeb397ef8e04fd534c42f677e3926",
+    "archive_sha256": "06b5a99ec044f2d1625dd7f2fc84a307f6ddeb397ef8e04fd534c42f677e3926",
+    "bytes": 350074,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/db5f77a30b2245f6.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/db5f77a30b2245f6.webp",
+    "original_sha256": "db0aafe8cd18903eb816dfbf7924b3ae95def8bc8b2cc2ee5dd3cb51a5078a71",
+    "archive_sha256": "db0aafe8cd18903eb816dfbf7924b3ae95def8bc8b2cc2ee5dd3cb51a5078a71",
+    "bytes": 506764,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/b4ec1cb1627f6cf9.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/b4ec1cb1627f6cf9.webp",
+    "original_sha256": "e924b98a5626d79c1dfb9c2cf28c94f5f29595ddec254a3cf0527719354a97ea",
+    "archive_sha256": "e924b98a5626d79c1dfb9c2cf28c94f5f29595ddec254a3cf0527719354a97ea",
+    "bytes": 380810,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/ff4babee363f3e00.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/ff4babee363f3e00.webp",
+    "original_sha256": "94b2e2164f5470b3ca9f6a2bc95a68ee2db5b028956adfb63d7cb246369edc52",
+    "archive_sha256": "94b2e2164f5470b3ca9f6a2bc95a68ee2db5b028956adfb63d7cb246369edc52",
+    "bytes": 296228,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/1b98cfcfcc061505.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/1b98cfcfcc061505.webp",
+    "original_sha256": "6097f87b3fc15a52bf335441045266fd9ab35601ee1b4215721a731c037b95b4",
+    "archive_sha256": "6097f87b3fc15a52bf335441045266fd9ab35601ee1b4215721a731c037b95b4",
+    "bytes": 554666,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/adc6bd4acf565387.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/adc6bd4acf565387.webp",
+    "original_sha256": "a44b33a7f5ad5a7137552184216d4bc0ba6c5e7051b5f244734a7bd7935d4389",
+    "archive_sha256": "a44b33a7f5ad5a7137552184216d4bc0ba6c5e7051b5f244734a7bd7935d4389",
+    "bytes": 246136,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/1aaabc59e8045c68.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/1aaabc59e8045c68.webp",
+    "original_sha256": "0cea3bf23a65c64e31ad02eabaadec04162529a684df4bd1316cefef95def275",
+    "archive_sha256": "0cea3bf23a65c64e31ad02eabaadec04162529a684df4bd1316cefef95def275",
+    "bytes": 442502,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/050d49396f46a36d.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/050d49396f46a36d.webp",
+    "original_sha256": "8738a5bbf57049663b19494c3f30cd3246b86106525f1c1086e153d23bc193a6",
+    "archive_sha256": "8738a5bbf57049663b19494c3f30cd3246b86106525f1c1086e153d23bc193a6",
+    "bytes": 498928,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/2e6285198943a9ee.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/2e6285198943a9ee.webp",
+    "original_sha256": "24fb7a2dc4ea50a55d3cf71c8bfa0fcb31645c884897e87b98012cb1d4d22451",
+    "archive_sha256": "24fb7a2dc4ea50a55d3cf71c8bfa0fcb31645c884897e87b98012cb1d4d22451",
+    "bytes": 197646,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/68ced6332a670117.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/68ced6332a670117.webp",
+    "original_sha256": "c0e92024d44ccba776fbf274ddb73df34ab9b5b4c2d5dc71c7951c6075134f9b",
+    "archive_sha256": "c0e92024d44ccba776fbf274ddb73df34ab9b5b4c2d5dc71c7951c6075134f9b",
+    "bytes": 465966,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/7ee52dadfeec8e14.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/7ee52dadfeec8e14.webp",
+    "original_sha256": "51a18696fed6b6151cd7dc9678dd706d518bb827ebd64f0ce031d5c7b3ddaaed",
+    "archive_sha256": "51a18696fed6b6151cd7dc9678dd706d518bb827ebd64f0ce031d5c7b3ddaaed",
+    "bytes": 200320,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/1da65888133207bd.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/1da65888133207bd.webp",
+    "original_sha256": "5352985914bfb01d6309e17f4d5a366acddb184771660c39bf320aedc5e5d808",
+    "archive_sha256": "5352985914bfb01d6309e17f4d5a366acddb184771660c39bf320aedc5e5d808",
+    "bytes": 112786,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/ba8bc25cf24b43c7.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/ba8bc25cf24b43c7.webp",
+    "original_sha256": "2157f898fe7ebaf11a98ad891cd32c57d90c9f34c9126af25bd6413099ff81fe",
+    "archive_sha256": "2157f898fe7ebaf11a98ad891cd32c57d90c9f34c9126af25bd6413099ff81fe",
+    "bytes": 429710,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/02e7ed88d5b2c087.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/02e7ed88d5b2c087.webp",
+    "original_sha256": "ea0cc5477c4a588aa4ec64933dd22bc57e3680cad8eb0482a1fcaa585af6c1eb",
+    "archive_sha256": "ea0cc5477c4a588aa4ec64933dd22bc57e3680cad8eb0482a1fcaa585af6c1eb",
+    "bytes": 410228,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/17f33e3f713e8f99.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/17f33e3f713e8f99.webp",
+    "original_sha256": "80d44f85e9e0599e290776373834ec24162cb84bcd4428f6f4c205afc222db6e",
+    "archive_sha256": "80d44f85e9e0599e290776373834ec24162cb84bcd4428f6f4c205afc222db6e",
+    "bytes": 301128,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/f7a092ce4883f1b5.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/f7a092ce4883f1b5.webp",
+    "original_sha256": "88f9fc5d7618128474b5a75a28cf7d8eb2bdd2265d6a012b14e37b584e339fbe",
+    "archive_sha256": "88f9fc5d7618128474b5a75a28cf7d8eb2bdd2265d6a012b14e37b584e339fbe",
+    "bytes": 254978,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/assets/1d41d2f02357396e.webp",
+    "archive_path": "artifacts/paid-play-v2/assets/1d41d2f02357396e.webp",
+    "original_sha256": "4858595f5201f62a3c2393536b3589d443674e35bbe18c321e95929356647d29",
+    "archive_sha256": "4858595f5201f62a3c2393536b3589d443674e35bbe18c321e95929356647d29",
+    "bytes": 180326,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/audit/discovery-ledger.json",
+    "archive_path": "artifacts/paid-play-v2/audit/discovery-ledger.json",
+    "original_sha256": "4c3f263b6dc87832b32d51856e804aa0999493bae36db67b4c009ab545fc8f29",
+    "archive_sha256": "4c3f263b6dc87832b32d51856e804aa0999493bae36db67b4c009ab545fc8f29",
+    "bytes": 257710,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/audit/screenshot-manifest.json",
+    "archive_path": "artifacts/paid-play-v2/audit/screenshot-manifest.json",
+    "original_sha256": "495c3fd9a1cbebead1a98aa244f695638a662d14509012d0614242c41a5e1302",
+    "archive_sha256": "4de6a8cdd7a88f6176f0e0e98238c3685dd9bff65f29473cbc4e1f214e6f95bf",
+    "bytes": 37783,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/audit/source-attempts.json",
+    "archive_path": "artifacts/paid-play-v2/audit/source-attempts.json",
+    "original_sha256": "6f879ce56c19b2dae91b81fa0a54b816e0f4122557ce2bb0e6a327ed6e045e5e",
+    "archive_sha256": "6f879ce56c19b2dae91b81fa0a54b816e0f4122557ce2bb0e6a327ed6e045e5e",
+    "bytes": 30531,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/audit/semantic-reviews.json",
+    "archive_path": "artifacts/paid-play-v2/audit/semantic-reviews.json",
+    "original_sha256": "b89adb1621c417ae75e9e028be7affa1a7d6e27f6efe87f22e8ec1b482347ed4",
+    "archive_sha256": "b89adb1621c417ae75e9e028be7affa1a7d6e27f6efe87f22e8ec1b482347ed4",
+    "bytes": 46658,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/audit/analysis.json",
+    "archive_path": "artifacts/paid-play-v2/audit/analysis.json",
+    "original_sha256": "1f33139ce3147e5c6cfd25357cd32353f6605328d30f7444e91b63a734bcce1f",
+    "archive_sha256": "1f33139ce3147e5c6cfd25357cd32353f6605328d30f7444e91b63a734bcce1f",
+    "bytes": 84715,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/report/audit/verification.json",
+    "archive_path": "artifacts/paid-play-v2/audit/verification.json",
+    "original_sha256": "6478bc768aea71aec279c6f895a08cc265699f41dfdb191769ac378c6018dd17",
+    "archive_sha256": "6478bc768aea71aec279c6f895a08cc265699f41dfdb191769ac378c6018dd17",
+    "bytes": 831,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/blind-box-20261120/final/report.html",
+    "archive_path": "artifacts/blind-box/report.html",
+    "original_sha256": "3f387e57edc7233beabbc2ce1e10d9debcad29c9bd14f5b0d410d0519f65a5cb",
+    "archive_sha256": "3f387e57edc7233beabbc2ce1e10d9debcad29c9bd14f5b0d410d0519f65a5cb",
+    "bytes": 141762,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/blind-box-20261120/final/report_data.json",
+    "archive_path": "artifacts/blind-box/report_data.json",
+    "original_sha256": "b51ab7996a4eb117212e6a6122ed6ec19ffbee2090a6531b82ff5651d576f312",
+    "archive_sha256": "b51ab7996a4eb117212e6a6122ed6ec19ffbee2090a6531b82ff5651d576f312",
+    "bytes": 631697,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/blind-box-20261120/final/classification.json",
+    "archive_path": "artifacts/blind-box/classification.json",
+    "original_sha256": "83bad2f90c1fdc8eff66aa404bf7bf7da6627f618ed38bc0fef03185aefcf6cf",
+    "archive_sha256": "83bad2f90c1fdc8eff66aa404bf7bf7da6627f618ed38bc0fef03185aefcf6cf",
+    "bytes": 13882,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/blind-box-20261120/final/assets/1d8703ef1c564bd0.webp",
+    "archive_path": "artifacts/blind-box/assets/1d8703ef1c564bd0.webp",
+    "original_sha256": "c8afdb9afbc831ff207b3897f1e0204e7be7d3e787aba10d466028ba9c54269d",
+    "archive_sha256": "c8afdb9afbc831ff207b3897f1e0204e7be7d3e787aba10d466028ba9c54269d",
+    "bytes": 347596,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/blind-box-20261120/final/assets/ad66c0f4aa99f71f.webp",
+    "archive_path": "artifacts/blind-box/assets/ad66c0f4aa99f71f.webp",
+    "original_sha256": "0c7e3604d789e401feb60873b62c8f38f0d8ece24dc732b951367bb19df6f23c",
+    "archive_sha256": "0c7e3604d789e401feb60873b62c8f38f0d8ece24dc732b951367bb19df6f23c",
+    "bytes": 209222,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/blind-box-20261120/final/assets/adbed5aa713c373e.webp",
+    "archive_path": "artifacts/blind-box/assets/adbed5aa713c373e.webp",
+    "original_sha256": "f42960ad586a34ac48e211d48af01e380e907c77ad873698ec5cea217382cb02",
+    "archive_sha256": "f42960ad586a34ac48e211d48af01e380e907c77ad873698ec5cea217382cb02",
+    "bytes": 303834,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/blind-box-20261120/final/assets/ced76e81599a5f37.webp",
+    "archive_path": "artifacts/blind-box/assets/ced76e81599a5f37.webp",
+    "original_sha256": "0cea3bf23a65c64e31ad02eabaadec04162529a684df4bd1316cefef95def275",
+    "archive_sha256": "0cea3bf23a65c64e31ad02eabaadec04162529a684df4bd1316cefef95def275",
+    "bytes": 442502,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/blind-box-20261120/final/assets/0b1040c933ab7a62.webp",
+    "archive_path": "artifacts/blind-box/assets/0b1040c933ab7a62.webp",
+    "original_sha256": "a97295e33865c91c2bba1edcb904a1874bd6743e23f89cf3cb1f5e49134c4e8d",
+    "archive_sha256": "a97295e33865c91c2bba1edcb904a1874bd6743e23f89cf3cb1f5e49134c4e8d",
+    "bytes": 215114,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/blind-box-20261120/final/assets/5f988886b8576bb8.webp",
+    "archive_path": "artifacts/blind-box/assets/5f988886b8576bb8.webp",
+    "original_sha256": "b3eb0523acc3807f73c349bec8d19775ff28d7710c536dca8765dd371f2be754",
+    "archive_sha256": "b3eb0523acc3807f73c349bec8d19775ff28d7710c536dca8765dd371f2be754",
+    "bytes": 384654,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/blind-box-20261120/final/assets/e9ec659bc899a468.webp",
+    "archive_path": "artifacts/blind-box/assets/e9ec659bc899a468.webp",
+    "original_sha256": "e438aad79a38f9501a80e899b7a928206cc0755e26d2fb2231ff14e0c259f63c",
+    "archive_sha256": "e438aad79a38f9501a80e899b7a928206cc0755e26d2fb2231ff14e0c259f63c",
+    "bytes": 431690,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/blind-box-20261120/final/assets/01c0c496f193856b.webp",
+    "archive_path": "artifacts/blind-box/assets/01c0c496f193856b.webp",
+    "original_sha256": "732c447b0f88be6c7283a24da60e234c660709e62862e636583ba55df5c2ea60",
+    "archive_sha256": "732c447b0f88be6c7283a24da60e234c660709e62862e636583ba55df5c2ea60",
+    "bytes": 207704,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/blind-box-20261120/final/assets/a861414d885c5575.webp",
+    "archive_path": "artifacts/blind-box/assets/a861414d885c5575.webp",
+    "original_sha256": "28c0c0f6a9a8aec5170bbc1fdaddf76b2370a721e72ec3d582ca037f1c33adc2",
+    "archive_sha256": "28c0c0f6a9a8aec5170bbc1fdaddf76b2370a721e72ec3d582ca037f1c33adc2",
+    "bytes": 270702,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/blind-box-20261120/final/assets/f9d45e3c202db2b1.webp",
+    "archive_path": "artifacts/blind-box/assets/f9d45e3c202db2b1.webp",
+    "original_sha256": "961b9d138c4b21abc6e8c52cca91a78bf9eba2b5b91e249e154bb8eb837b92bf",
+    "archive_sha256": "961b9d138c4b21abc6e8c52cca91a78bf9eba2b5b91e249e154bb8eb837b92bf",
+    "bytes": 375918,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/blind-box-20261120/final/assets/c28926e5b5521308.webp",
+    "archive_path": "artifacts/blind-box/assets/c28926e5b5521308.webp",
+    "original_sha256": "73f43c494ca1aa17117b6bdc7e2f7d1eac84661b04c4cd9b4466126cb4f3ae5f",
+    "archive_sha256": "73f43c494ca1aa17117b6bdc7e2f7d1eac84661b04c4cd9b4466126cb4f3ae5f",
+    "bytes": 235176,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/blind-box-20261120/final/assets/0f0205d66f609577.webp",
+    "archive_path": "artifacts/blind-box/assets/0f0205d66f609577.webp",
+    "original_sha256": "e99c9bdd9a8281211fcbdf5a2f21719eec22759d35961045e387b5749ba5b3c3",
+    "archive_sha256": "e99c9bdd9a8281211fcbdf5a2f21719eec22759d35961045e387b5749ba5b3c3",
+    "bytes": 145314,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/blind-box-20261120/final/assets/abaa5c19081966c6.webp",
+    "archive_path": "artifacts/blind-box/assets/abaa5c19081966c6.webp",
+    "original_sha256": "d05c727221d87399bcd1b576206b334cd527863f674d0d84f49c6f5ab093d41f",
+    "archive_sha256": "d05c727221d87399bcd1b576206b334cd527863f674d0d84f49c6f5ab093d41f",
+    "bytes": 131526,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/blind-box-20261120/final/assets/3466b0e2c412ac2e.webp",
+    "archive_path": "artifacts/blind-box/assets/3466b0e2c412ac2e.webp",
+    "original_sha256": "89baa52249a425fd124e9be41fa625632b35af2b4d8a52d8a6e4f858305c59c6",
+    "archive_sha256": "89baa52249a425fd124e9be41fa625632b35af2b4d8a52d8a6e4f858305c59c6",
+    "bytes": 225164,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/blind-box-20261120/final/assets/cfe7a3755a29bbdd.webp",
+    "archive_path": "artifacts/blind-box/assets/cfe7a3755a29bbdd.webp",
+    "original_sha256": "01b9409d3caf80e7752f523fd9c4c3d18574d98b41abaf43bf1f69be025fb5d8",
+    "archive_sha256": "01b9409d3caf80e7752f523fd9c4c3d18574d98b41abaf43bf1f69be025fb5d8",
+    "bytes": 103966,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "competitor-analysis-setup-20261029-current/tests.log",
+    "archive_path": "evidence/install-tests.log",
+    "original_sha256": "cafb75a4af5c556aa53df14ddaceab56c750cb7a16ec941f9c4e01ba16c0fdc8",
+    "archive_sha256": "5aee9d4d443320e33035231148f2261f899d1d933dcef369eb4f0f0f4c020c84",
+    "bytes": 34289,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "competitor-analysis-setup-20261029-current/browser-verification.json",
+    "archive_path": "evidence/install-browser-verification.json",
+    "original_sha256": "8509f899d8a5a3598939850c727e4597c91601fc9e9c81ff3a25c2b08158e4b2",
+    "archive_sha256": "702c333458036241ff0587ceabd03fc13a4067d0266826e18a074760e93b4bd6",
+    "bytes": 500,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "competitor-analysis-install-check-20261029/new-session-result.md",
+    "archive_path": "evidence/install-new-session.md",
+    "original_sha256": "d185821ba39e4d7b9798ffab62cb5037ba9877ede3dd87454ce75babc21de0e8",
+    "archive_sha256": "d705459985819d04ade5b4da56bba246f1b889f5f71677719100c85d0360f319",
+    "bytes": 1286,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/verification.json",
+    "archive_path": "evidence/T02-verification.json",
+    "original_sha256": "a46045a7b68478524e36837ae6c06196a6cc19468d8e794a70f94084790c8f1d",
+    "archive_sha256": "a46045a7b68478524e36837ae6c06196a6cc19468d8e794a70f94084790c8f1d",
+    "bytes": 469,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-profile-20261029/verification.json",
+    "archive_path": "evidence/T03-verification.json",
+    "original_sha256": "a4bac55f1b508e986827194a37c497fcc45396c1e3c4b22d7dbfc5af0874594e",
+    "archive_sha256": "a4bac55f1b508e986827194a37c497fcc45396c1e3c4b22d7dbfc5af0874594e",
+    "bytes": 719,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-search-20261029/verification.json",
+    "archive_path": "evidence/T04-verification.json",
+    "original_sha256": "218d2ab6d1380af0f58664faf7df95d4375eddaa62d8e7a933036351d20d6d60",
+    "archive_sha256": "218d2ab6d1380af0f58664faf7df95d4375eddaa62d8e7a933036351d20d6d60",
+    "bytes": 516,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/uinotes-20261030/补源说明.md",
+    "archive_path": "evidence/T07-supplement.md",
+    "original_sha256": "586bd13b705708e8f58b046c9b471e8b7776586060285a4fa1053a3c75004d56",
+    "archive_sha256": "586bd13b705708e8f58b046c9b471e8b7776586060285a4fa1053a3c75004d56",
+    "bytes": 1293,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/research/交付核验.md",
+    "archive_path": "evidence/T07-verification.md",
+    "original_sha256": "50ff62427a53de83475fbf53972f7a56b1d1ad0c50412df59a329aadb00dc418",
+    "archive_sha256": "50ff62427a53de83475fbf53972f7a56b1d1ad0c50412df59a329aadb00dc418",
+    "bytes": 1344,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-membership-20261030/research/history-boundaries.json",
+    "archive_path": "evidence/T08-history-boundaries.json",
+    "original_sha256": "c92f4ddd91da940e3941247efa83d50e32df8ce0f2ffe83e0601d9bdee80e33f",
+    "archive_sha256": "c92f4ddd91da940e3941247efa83d50e32df8ce0f2ffe83e0601d9bdee80e33f",
+    "bytes": 842,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/voice-avatar-20261105/README.md",
+    "archive_path": "evidence/T09-notes.md",
+    "original_sha256": "7ca358f631b4f38038e5f48021d4b660a22707786f0af2035be4c7276372e120",
+    "archive_sha256": "8d7d3e2bc93f6af18acfd56ee35831ba5a7a85794c404663de1c1c33f75d433e",
+    "bytes": 1579,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/03_evidence/skill_audit/execution_audit.md",
+    "archive_path": "evidence/T10-skill-execution-audit.md",
+    "original_sha256": "e0b3d194363ee8b48a91c91d1accfb34b97868f37329323b60a017e76bc69c3b",
+    "archive_sha256": "10858d3af4a4b88669fbe27158e78569cd264250e9a272942b29b7370f4e23bf",
+    "bytes": 5611,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/03_evidence/verification.json",
+    "archive_path": "evidence/T10-first-round-verification.json",
+    "original_sha256": "e9f40fc7f9bef1c05ef3c5417954cb4ff172fd2f01cc31099be4b3f45eeff2c1",
+    "archive_sha256": "c45e9d9c8cc6a3d66ef1a6cb16a699cd034b32288e1474b543f63b5b8ca3e3c7",
+    "bytes": 9543,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/verification.json",
+    "archive_path": "evidence/T10-expansion-verification.json",
+    "original_sha256": "49041214bc324c850f9f155ee33ffb31ccdd56da5615d12b132a20226352397b",
+    "archive_sha256": "49041214bc324c850f9f155ee33ffb31ccdd56da5615d12b132a20226352397b",
+    "bytes": 5789,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/reviews/verification.json",
+    "archive_path": "evidence/T10-v2-verification.json",
+    "original_sha256": "6478bc768aea71aec279c6f895a08cc265699f41dfdb191769ac378c6018dd17",
+    "archive_sha256": "6478bc768aea71aec279c6f895a08cc265699f41dfdb191769ac378c6018dd17",
+    "bytes": 831,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/final_research_report.md",
+    "archive_path": "evidence/T10-expanded-report.md",
+    "original_sha256": "718a67d63013ab27a68e5bbae9f92b4e1500e043c7e7ee52817f9e04bf8813c0",
+    "archive_sha256": "718a67d63013ab27a68e5bbae9f92b4e1500e043c7e7ee52817f9e04bf8813c0",
+    "bytes": 22000,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/final_research_report.md",
+    "archive_path": "evidence/T10-paid-v2-report.md",
+    "original_sha256": "1139fe7f8d9718546450d5e12f1b12dfd4ee017587fa694828a8dbacd5a2316f",
+    "archive_sha256": "2683c5c72c68286a09ff4bbf47041a9fe3aed019b03f83ab208e94a860c21262",
+    "bytes": 5494,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/02_mechanism_matrix.csv",
+    "archive_path": "evidence/T10-expanded-matrix.csv",
+    "original_sha256": "8ccaa30ac1e0090fbd549d2b7ab69b3428f0015319d63b463308f9d8f7d988b6",
+    "archive_sha256": "8ccaa30ac1e0090fbd549d2b7ab69b3428f0015319d63b463308f9d8f7d988b6",
+    "bytes": 41710,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/mechanism_matrix.csv",
+    "archive_path": "evidence/T10-paid-v2-matrix.csv",
+    "original_sha256": "92277ed08880a392b0c273f99d064d0f1b7f5ad50bad70999a51ad656e6942eb",
+    "archive_sha256": "92277ed08880a392b0c273f99d064d0f1b7f5ad50bad70999a51ad656e6942eb",
+    "bytes": 12004,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "lan-report-hosting-20261119/README.md",
+    "archive_path": "evidence/T12-hosting-notes.md",
+    "original_sha256": "51949b04954a2a40538fde03d6652e90283aeb9aeabcb03d9df96015da62bd71",
+    "archive_sha256": "7387394f429cf28278138dae5bb692ea117daa1ea65d3663b42655183c032fd7",
+    "bytes": 5805,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "user_supplied_research_brief",
+    "archive_path": "evidence/T10-original-brief.md",
+    "original_sha256": "6c01944882aae036b4d4dbf2814bb25f0b68385636a03fe6bf7cdf86222c2d8d",
+    "archive_sha256": "6c01944882aae036b4d4dbf2814bb25f0b68385636a03fe6bf7cdf86222c2d8d",
+    "bytes": 14210,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/06_pipeline/build_analysis.py",
+    "archive_path": "adapters/incentive-native/build_analysis.py",
+    "original_sha256": "0527f4eb82a0f66612973b01bc904c88dd1e401f5d1bf2e212ecdc9a27aca0b9",
+    "archive_sha256": "0527f4eb82a0f66612973b01bc904c88dd1e401f5d1bf2e212ecdc9a27aca0b9",
+    "bytes": 23726,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/06_pipeline/update_flow_documents.py",
+    "archive_path": "adapters/incentive-native/update_flow_documents.py",
+    "original_sha256": "eb912e68db28b49cd5920d41432cf420b919ab6477099c759f124e0d63d8710e",
+    "archive_sha256": "fa904755a896d38643188d57bd8f45cd249a37426cde948c70aaba732c01922e",
+    "bytes": 7370,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/06_pipeline/flow_report.py",
+    "archive_path": "adapters/incentive-native/flow_report.py",
+    "original_sha256": "ef187e311a5b1418697bc3f4238014fd31ce2e290c0c1e13add860bfddab4fc8",
+    "archive_sha256": "966fadf683db1c61efd132b2cfba5cfe9e36604f4fc4cc56ef76cae195b2406d",
+    "bytes": 28127,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/06_pipeline/build_research_documents.py",
+    "archive_path": "adapters/incentive-native/build_research_documents.py",
+    "original_sha256": "835eef0cc703988c8a40cce793473556e49db246a4224ed185edf2f8ae6c27c6",
+    "archive_sha256": "4d6fec8d765020831b8b64317407e93a652c9a9d4dd5cf90ba7d49064f4d4e51",
+    "bytes": 56664,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/06_pipeline/verify_delivery.py",
+    "archive_path": "adapters/incentive-native/verify_delivery.py",
+    "original_sha256": "a785c32f30de84a22377291d0536733228b76ff06cd472225a2187711e2ffbb2",
+    "archive_sha256": "b2652d92e31920943767358482312813e2f67d5c1359a875be935efb18495a0f",
+    "bytes": 10274,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/06_pipeline/build_research_data.py",
+    "archive_path": "adapters/incentive-native/build_research_data.py",
+    "original_sha256": "4b93f157c5e7cba11af1bef221e83c822667252193d0e1d895b0b0ea6ba693e3",
+    "archive_sha256": "4b93f157c5e7cba11af1bef221e83c822667252193d0e1d895b0b0ea6ba693e3",
+    "bytes": 21395,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/expansion_renderer.py",
+    "archive_path": "adapters/incentive-expanded/expansion_renderer.py",
+    "original_sha256": "fffd24414527a75299d93903dd051bee30b327447d6e55bd533176d27f6d48f4",
+    "archive_sha256": "fffd24414527a75299d93903dd051bee30b327447d6e55bd533176d27f6d48f4",
+    "bytes": 15302,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/prepare_expansion.py",
+    "archive_path": "adapters/incentive-expanded/prepare_expansion.py",
+    "original_sha256": "809196eddfd589abc3d400970687d63413860325a6fcd68ef86b18d7eff5b1b7",
+    "archive_sha256": "a14e010c25798be7dddc2661ac190a68cc58000f7efdb2b4f4b2d9564023ad92",
+    "bytes": 16176,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/case_specs.py",
+    "archive_path": "adapters/incentive-expanded/case_specs.py",
+    "original_sha256": "d3869c50a9c9532dfa80f631ce012b3b1b11fc5cb97f85043be81194489bc788",
+    "archive_sha256": "d3869c50a9c9532dfa80f631ce012b3b1b11fc5cb97f85043be81194489bc788",
+    "bytes": 29198,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/report_toc.py",
+    "archive_path": "adapters/incentive-expanded/report_toc.py",
+    "original_sha256": "e89a6d7c86aa2db394189eee301da50ae8e2deda67ff026b4b6c8a8fd64f12a5",
+    "archive_sha256": "e89a6d7c86aa2db394189eee301da50ae8e2deda67ff026b4b6c8a8fd64f12a5",
+    "bytes": 7628,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/build_expansion.py",
+    "archive_path": "adapters/incentive-expanded/build_expansion.py",
+    "original_sha256": "d0b7ef8a20812cc09d29c6c5e25ae2620b3bd7af005a05116a733a37309511e1",
+    "archive_sha256": "29407c704cec33bed74a491bff77d93f9aecb5d79e4559e73c78861010d19f19",
+    "bytes": 24134,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/editorial.py",
+    "archive_path": "adapters/incentive-expanded/editorial.py",
+    "original_sha256": "37725283f1b14626fbbcc0fa66b147fc7980917d66e45b9ff5d03f6403988988",
+    "archive_sha256": "37725283f1b14626fbbcc0fa66b147fc7980917d66e45b9ff5d03f6403988988",
+    "bytes": 26993,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/contact_sheets.py",
+    "archive_path": "adapters/incentive-expanded/contact_sheets.py",
+    "original_sha256": "21bac5a1a930addd3e166a1c372d8078c08b5650a03d08d4239aa8545d8fd29f",
+    "archive_sha256": "21bac5a1a930addd3e166a1c372d8078c08b5650a03d08d4239aa8545d8fd29f",
+    "bytes": 823,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/verify_expansion.py",
+    "archive_path": "adapters/incentive-expanded/verify_expansion.py",
+    "original_sha256": "d6b75b1d1b8aa15e8dfa6bace94516b9966b5cea5ca6de347d95dd84948fb09f",
+    "archive_sha256": "85a0c3f4cd196b97a4d5021f28b51e28de5c22fa9d3dfeeeddd58a90266892aa",
+    "bytes": 5975,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/pipeline/contact_sheet.py",
+    "archive_path": "adapters/paid-v2/pipeline/contact_sheet.py",
+    "original_sha256": "dce73a810b61e317af433f71cdd262a9cbca2ea6a6861365dace1498a679e2a5",
+    "archive_sha256": "dce73a810b61e317af433f71cdd262a9cbca2ea6a6861365dace1498a679e2a5",
+    "bytes": 951,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/pipeline/build.py",
+    "archive_path": "adapters/paid-v2/pipeline/build.py",
+    "original_sha256": "35855e94e46168f2e49399d23f5ac9cdf0dd01170dba5742e4b74894b4898931",
+    "archive_sha256": "500882a5f5027e0da7c929520f4815c130ba5d3de0507c51e78a2cfbe0da681b",
+    "bytes": 18888,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/pipeline/toc.py",
+    "archive_path": "adapters/paid-v2/pipeline/toc.py",
+    "original_sha256": "409d810895f87bd1d4a8d34809df65a5faecec4e39bb0c6df41a0b8a0bd6505c",
+    "archive_sha256": "409d810895f87bd1d4a8d34809df65a5faecec4e39bb0c6df41a0b8a0bd6505c",
+    "bytes": 7831,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/pipeline/renderer.py",
+    "archive_path": "adapters/paid-v2/pipeline/renderer.py",
+    "original_sha256": "e852aa36bc83d723e28d267ac031d6afba9b20af013b18aa7f3c06acc90702e1",
+    "archive_sha256": "e852aa36bc83d723e28d267ac031d6afba9b20af013b18aa7f3c06acc90702e1",
+    "bytes": 12699,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/pipeline/verify.py",
+    "archive_path": "adapters/paid-v2/pipeline/verify.py",
+    "original_sha256": "1ba6956ab11f3ccc490a9890fe8f460ae270955a172b161ccd55f217e5a356a8",
+    "archive_sha256": "1ba6956ab11f3ccc490a9890fe8f460ae270955a172b161ccd55f217e5a356a8",
+    "bytes": 4190,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/pipeline/case_content.py",
+    "archive_path": "adapters/paid-v2/pipeline/case_content.py",
+    "original_sha256": "1f47c3c17cf52858cb28618cad09cd8aaf5f15abf53fcaa74d2ad8606f98789f",
+    "archive_sha256": "1f47c3c17cf52858cb28618cad09cd8aaf5f15abf53fcaa74d2ad8606f98789f",
+    "bytes": 20566,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/pipeline/prepare.py",
+    "archive_path": "adapters/paid-v2/pipeline/prepare.py",
+    "original_sha256": "5ecffebf50c24057ddda69b839ca529b52d7d982beda33a2fab5cd21bbb8e220",
+    "archive_sha256": "8064fe637a262805edc461d85cea0fe881911a22205c725e849f161928b0744f",
+    "bytes": 16194,
+    "text_sanitized": true
+  },
+  {
+    "original_project_path": "competitor-analysis-setup-20261029-current/smoke-1440.png",
+    "archive_path": "gallery/T01.png",
+    "original_sha256": "f57bfe5135ce93e4c58a62f6657f43d177d7aa18e6d8c2093ad65091cb9f34c6",
+    "archive_sha256": "f57bfe5135ce93e4c58a62f6657f43d177d7aa18e6d8c2093ad65091cb9f34c6",
+    "bytes": 103035,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/huya-my-redesign-20261029/simplified/preview.jpg",
+    "archive_path": "gallery/T02.jpg",
+    "original_sha256": "dab9cb833b7849eeea9709b6f385df15b626613fbdbf84885c3cfa41321993f6",
+    "archive_sha256": "dab9cb833b7849eeea9709b6f385df15b626613fbdbf84885c3cfa41321993f6",
+    "bytes": 74750,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-profile-20261029/截图总览.jpg",
+    "archive_path": "gallery/T03.jpg",
+    "original_sha256": "d55864df93d463739ef3e63954f9228153e1136143bae0329076fe56a87b01d9",
+    "archive_sha256": "d55864df93d463739ef3e63954f9228153e1136143bae0329076fe56a87b01d9",
+    "bytes": 314123,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-search-20261029/final/预览.jpg",
+    "archive_path": "gallery/T04.jpg",
+    "original_sha256": "1d7641cda6e29859b78193b07a08f444b42bd52082e2bcc7d12ed27354a4cb6e",
+    "archive_sha256": "1d7641cda6e29859b78193b07a08f444b42bd52082e2bcc7d12ed27354a4cb6e",
+    "bytes": 337346,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/app-me-20261029/final/preview.png",
+    "archive_path": "gallery/T05.png",
+    "original_sha256": "1251a83e31abec69b325053005ad4d077ceb4cb3ed7fd4364685022382d687a1",
+    "archive_sha256": "1251a83e31abec69b325053005ad4d077ceb4cb3ed7fd4364685022382d687a1",
+    "bytes": 668241,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "search-app-screens-20261029/交付/25张截图总览.jpg",
+    "archive_path": "gallery/T06.jpg",
+    "original_sha256": "34220928e8dfa8f0fb80dbd81b3478db7180d0619779ac50289c0ed022f8bf32",
+    "archive_sha256": "34220928e8dfa8f0fb80dbd81b3478db7180d0619779ac50289c0ed022f8bf32",
+    "bytes": 1236437,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/my-page-20261029/uinotes-20261030/report-preview.jpg",
+    "archive_path": "gallery/T07.jpg",
+    "original_sha256": "bc3952d2d361e56cb3ac34b34b4c5dd5df45a018c5e8698fa3a698994bab8028",
+    "archive_sha256": "bc3952d2d361e56cb3ac34b34b4c5dd5df45a018c5e8698fa3a698994bab8028",
+    "bytes": 103680,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/03_evidence/report-preview-desktop.png",
+    "archive_path": "gallery/T10-before.png",
+    "original_sha256": "5fe05b3c60e2580d86d88bb85fb9f38914c8d8374a7757a780aadf0d9b185311",
+    "archive_sha256": "5fe05b3c60e2580d86d88bb85fb9f38914c8d8374a7757a780aadf0d9b185311",
+    "bytes": 106386,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/03_evidence/report-preview-flow.png",
+    "archive_path": "gallery/T10-flow.png",
+    "original_sha256": "a7db820ed702899418258e572904d02756dd5b40f58d7bf2ed97d8fde768033a",
+    "archive_sha256": "a7db820ed702899418258e572904d02756dd5b40f58d7bf2ed97d8fde768033a",
+    "bytes": 122977,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/incentive-mechanics-research-2026-11/07_expansion/report-sidebar-preview.png",
+    "archive_path": "gallery/T10-thirty.png",
+    "original_sha256": "99b860e42e744a6820762aee2a6de1f84c03d62f56f75ed3b5907718eea83121",
+    "archive_sha256": "99b860e42e744a6820762aee2a6de1f84c03d62f56f75ed3b5907718eea83121",
+    "bytes": 118849,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "reports/paid-play-mechanics-research-v2-2026-11/reviews/final-preview.png",
+    "archive_path": "gallery/T10-paid-v2.png",
+    "original_sha256": "c30fea313245a39c06361c06bdea48a201205428e1df24055e31fa2f95b38062",
+    "archive_sha256": "c30fea313245a39c06361c06bdea48a201205428e1df24055e31fa2f95b38062",
+    "bytes": 189610,
+    "text_sanitized": false
+  },
+  {
+    "original_project_path": "competitor-analysis-setup-20261029-current/integrity.json",
+    "archive_path": "evidence/install-integrity.json",
+    "original_sha256": "23266f5d0f61f07bdf4073d1fc5740f1002418aa3d94b58c7f39f7ce279063a7",
+    "archive_sha256": "23266f5d0f61f07bdf4073d1fc5740f1002418aa3d94b58c7f39f7ce279063a7",
+    "bytes": 8944,
+    "text_sanitized": false
+  }
+]

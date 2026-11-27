@@ -1,0 +1,340 @@
+{
+  "verified_at": "2026-11-12T09:43:21.837325+00:00",
+  "passed": true,
+  "checks": [
+    {
+      "name": "required_files",
+      "passed": true,
+      "detail": [
+        "00_research_brief.md",
+        "02_mechanism_matrix.csv",
+        "03_evidence/source_index.md",
+        "03_evidence/rule_ledger.json",
+        "03_evidence/rule_ledger.csv",
+        "05_visual_report/report.html",
+        "05_visual_report/report_data.json",
+        "final_research_report.md",
+        "01_case_studies/bilibili.md",
+        "01_case_studies/pinduoduo.md",
+        "01_case_studies/alipay.md",
+        "01_case_studies/weread.md"
+      ]
+    },
+    {
+      "name": "screenshot_counts",
+      "passed": true,
+      "detail": {
+        "raw": 93,
+        "valid": 23,
+        "excluded": 70,
+        "by_case": {
+          "bilibili": 8,
+          "pinduoduo": 11,
+          "weread": 4
+        }
+      }
+    },
+    {
+      "name": "original_screenshot_hashes",
+      "passed": true,
+      "detail": {
+        "checked": 93,
+        "failures": []
+      }
+    },
+    {
+      "name": "no_duplicate_accepted_images",
+      "passed": true,
+      "detail": "23 accepted originals have distinct hashes."
+    },
+    {
+      "name": "rule_count",
+      "passed": true,
+      "detail": {
+        "bilibili": 9,
+        "pinduoduo": 5,
+        "alipay": 14,
+        "weread": 7
+      }
+    },
+    {
+      "name": "rule_source_and_image_refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "AIGC_not_used_for_rules",
+      "passed": true,
+      "detail": "AIGC source excluded."
+    },
+    {
+      "name": "formal_v2_generation",
+      "passed": true,
+      "detail": {
+        "mode": "formal",
+        "analysis_status": "provided",
+        "analysis_standard": "v2_agent_self_review",
+        "standard_acceptance": "not_assessed"
+      }
+    },
+    {
+      "name": "all_materials_accepted",
+      "passed": true,
+      "detail": "23/23 triple accepted."
+    },
+    {
+      "name": "localized_assets_match_originals",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "exact_classification_coverage",
+      "passed": true,
+      "detail": {
+        "groups": 3,
+        "assigned": 23
+      }
+    },
+    {
+      "name": "coverage_attempt_refs",
+      "passed": true,
+      "detail": [
+        "alipay-ocr",
+        "alipay-pin"
+      ]
+    },
+    {
+      "name": "coverage_limits_explicit",
+      "passed": true,
+      "detail": {
+        "coverage": "limited",
+        "claims": 34,
+        "independent": false
+      }
+    },
+    {
+      "name": "HTML_assets_local",
+      "passed": true,
+      "detail": [
+        "assets/1b98cfcfcc061505.webp",
+        "assets/adc6bd4acf565387.webp",
+        "assets/1aaabc59e8045c68.webp",
+        "assets/050d49396f46a36d.webp",
+        "assets/2e6285198943a9ee.webp",
+        "assets/68ced6332a670117.webp",
+        "assets/7ee52dadfeec8e14.webp",
+        "assets/1da65888133207bd.webp",
+        "assets/f680d78e16fde09d.webp",
+        "assets/160e5c3d71ec3d74.webp",
+        "assets/55e529553710b51b.webp",
+        "assets/36b5a6d7f22ddc1e.webp",
+        "assets/2d6f0ec653bff520.webp",
+        "assets/286e465e71a8a9bd.webp",
+        "assets/fa826ce732153e4c.webp",
+        "assets/49abbcc912692e67.webp",
+        "assets/dc6d1cd6e4fcf101.webp",
+        "assets/456fc93eb58d562a.webp",
+        "assets/c6540238144cde5c.webp",
+        "assets/7b871b0680291be9.webp",
+        "assets/3593dfd0cac8027e.webp",
+        "assets/37fcee60f2e61eb9.webp",
+        "assets/2e73cba8f033f89f.webp"
+      ]
+    },
+    {
+      "name": "HTML_fragment_links",
+      "passed": true,
+      "detail": {
+        "links": 27,
+        "ids": 68
+      }
+    },
+    {
+      "name": "renderer_state_mapping",
+      "passed": true,
+      "detail": "Stage 3C loaded retained; presentation label loaded_complete."
+    },
+    {
+      "name": "Markdown_links_and_tables",
+      "passed": true,
+      "detail": {
+        "local_links_checked": 86,
+        "failures": []
+      }
+    },
+    {
+      "name": "matrix_four_cases",
+      "passed": true,
+      "detail": {
+        "rows_including_header": 19,
+        "columns": 5
+      }
+    },
+    {
+      "name": "original_Skill_unchanged",
+      "passed": true,
+      "detail": [
+        {
+          "path": "competitor_analysis_skill/task_contract.py",
+          "unchanged": true,
+          "sha256": "ba4b166c224f08e42d485180bbaeb534f81c476b8c11076489fa504a299e51f8"
+        },
+        {
+          "path": "README.md",
+          "unchanged": true,
+          "sha256": "525117a3ef4fb2438a8402818696be49e44732ab200b3aacf8120197027c89a2"
+        },
+        {
+          "path": "SKILL.md",
+          "unchanged": true,
+          "sha256": "d8dfdcafd01e452d398169d8011f6f5850098865cd03b3135e3648334e4eb5c9"
+        },
+        {
+          "path": "competitor_analysis_skill/source_discovery.py",
+          "unchanged": true,
+          "sha256": "ad99b3eeb71e06b09b741551a31b9feacb75db2e5b14f0e634f6837bc377efc7"
+        },
+        {
+          "path": "competitor_analysis_skill/browser_capture.py",
+          "unchanged": true,
+          "sha256": "c17b118ff037489b0d16c79d83d796336378d51e6e165adc917bdae7e9bafe85"
+        },
+        {
+          "path": "competitor_analysis_skill/semantic_review.py",
+          "unchanged": true,
+          "sha256": "cc1df95cb5ad4fcb9aea327f323322ebd8263578225f3a380d1812c66a9642dd"
+        },
+        {
+          "path": "competitor_analysis_skill/classification.py",
+          "unchanged": true,
+          "sha256": "8c01b800eb68b9801f013a4c55bd947f79925d8a818b4662057729e7286d7840"
+        },
+        {
+          "path": "competitor_analysis_skill/analysis.py",
+          "unchanged": true,
+          "sha256": "7e3a5cc1fcea02bc4c10335cbd0c2e18e4a4df4ca1b49df5d93fd019ca272527"
+        },
+        {
+          "path": "competitor_analysis_skill/report.py",
+          "unchanged": true,
+          "sha256": "ca30e73ff63d3e1d89d28c63ac51fb5daf9f2c60885c1da059d88170dffae9e6"
+        },
+        {
+          "path": "docs/REPORT_CONTENT_CONTRACT.md",
+          "unchanged": true,
+          "sha256": "ba0e04a52a1fa9274ea389656e61f34623073f633d843dd4223564406098f3f6"
+        },
+        {
+          "path": "docs/SOURCE_ACCESS_CONTRACT.md",
+          "unchanged": true,
+          "sha256": "5385df189d4ee65127a42c57f9d5cae0f2054d3e465a2bed313b1ab3ff347869"
+        }
+      ]
+    },
+    {
+      "name": "type_case_step_hierarchy",
+      "passed": true,
+      "detail": {
+        "types": 4,
+        "cases": 4
+      }
+    },
+    {
+      "name": "flow_each_image_once",
+      "passed": true,
+      "detail": [
+        "mat-cap-bilibili-1099",
+        "mat-cap-bilibili-1121",
+        "mat-cap-bilibili-1091",
+        "mat-cap-bilibili-1092",
+        "mat-cap-bilibili-1095",
+        "mat-cap-bilibili-1104",
+        "mat-cap-bilibili-1105",
+        "mat-cap-bilibili-1255",
+        "mat-cap-pinduoduo-012",
+        "mat-cap-pinduoduo-283",
+        "mat-cap-pinduoduo-282",
+        "mat-cap-pinduoduo-288",
+        "mat-cap-pinduoduo-290",
+        "mat-cap-pinduoduo-293",
+        "mat-cap-pinduoduo-303",
+        "mat-cap-pinduoduo-304",
+        "mat-cap-pinduoduo-311",
+        "mat-cap-pinduoduo-314",
+        "mat-cap-pinduoduo-317",
+        "mat-cap-weread-065",
+        "mat-cap-weread-127",
+        "mat-cap-weread-128",
+        "mat-cap-weread-133"
+      ]
+    },
+    {
+      "name": "case_boundaries_preserved",
+      "passed": true,
+      "detail": "No competitor images mixed between case flows."
+    },
+    {
+      "name": "adapter_disclosed",
+      "passed": true,
+      "detail": "Original Skill formal validators/localization plus independent renderer supplied before HTML generation."
+    },
+    {
+      "name": "formal_replay_identical_HTML",
+      "passed": true,
+      "detail": {
+        "exit_code": 0,
+        "HTML_sha256": "395b4cdf861c39ac453a3f2c8bb003405c91443f7881c6a95070530a338713fa",
+        "stderr": "",
+        "command": [
+          "${CODEX_HOME}/venvs/competitor-analysis/bin/python",
+          "-B",
+          "${PROJECT_ROOT}/reports/incentive-mechanics-research-2026-11/06_pipeline/flow_report.py",
+          "--output",
+          "<temporary directory>"
+        ]
+      }
+    },
+    {
+      "name": "browser_desktop_mobile",
+      "passed": true,
+      "detail": {
+        "hierarchyVersion": 1,
+        "checkedOn": "2026-11-12",
+        "method": "Actual IAB browser UI and read-only DOM inspection; viewport requests calibrated for existing browser zoom",
+        "desktop": {
+          "allDetailsClosed": true,
+          "cardCount": 23,
+          "caseCount": 4,
+          "documentWidth": 1280,
+          "height": 720,
+          "loadedCardImages": 23,
+          "typeCount": 4,
+          "width": 1280,
+          "wrongLoadingBadge": false
+        },
+        "mobile": {
+          "allDetailsClosed": true,
+          "cardCount": 23,
+          "caseCount": 4,
+          "documentWidth": 390,
+          "flowColumns": "332.589px",
+          "height": 844,
+          "loadedCardImages": 23,
+          "typeCount": 4,
+          "width": 390,
+          "wrongLoadingBadge": false
+        },
+        "zoom": {
+          "height": 2532,
+          "open": true,
+          "width": 1170
+        },
+        "escapeClosed": true,
+        "detailOpened": true,
+        "keyboardCollapsed": true,
+        "viewportReset": true
+      }
+    }
+  ],
+  "scope": "Integrity, formal generation and actual browser QA; not independent semantic review, real participation or proof of current operation."
+}

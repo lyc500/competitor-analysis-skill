@@ -1,0 +1,22 @@
+{
+  "verification_type": "agent_browser_and_local_checks",
+  "checked_at": "2026-10-29",
+  "material_count": 13,
+  "product_count": 8,
+  "domestic_products": 5,
+  "overseas_products": 3,
+  "desktop_viewport": [
+    1440,
+    1000
+  ],
+  "mobile_viewport": [
+    390,
+    844
+  ],
+  "all_images_loaded": true,
+  "no_horizontal_overflow": true,
+  "keyboard_open_close": true,
+  "independent_details_toggle": true,
+  "classification_covers_once": true,
+  "semantic_self_review": "agent_visual_review, not independent"
+}

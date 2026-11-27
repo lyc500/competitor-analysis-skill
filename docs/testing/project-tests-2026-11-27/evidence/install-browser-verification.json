@@ -1,0 +1,16 @@
+{
+  "browser_version": "156.0.8078.4",
+  "executable": "${LOCAL_HOME}/Library/Caches/ms-playwright/chromium-1248/chrome-mac-x64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+  "formal_cli": true,
+  "snapshot_replay": true,
+  "analysis_schema": 2,
+  "synthetic_materials": 1,
+  "images_loaded": true,
+  "details_closed": true,
+  "zoom_escape": true,
+  "no_overflow_widths": [
+    1440,
+    390
+  ],
+  "scope": "upstream synthetic fixtures only; no real website collection"
+}

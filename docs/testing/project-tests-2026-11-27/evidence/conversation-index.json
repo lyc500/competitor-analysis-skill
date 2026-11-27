@@ -1,0 +1,116 @@
+{
+  "collected_on": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "project_name": "测试",
+  "project_id": "ddd581ca-624e-45c0-af4a-1861f2314c0d",
+  "active_thread_summaries_scanned": 61,
+  "archived_thread_summaries_scanned": 1,
+  "scope_rule": "测试项目成员；并补查cwd为测试的归档对话。当前整理对话不计为历史测试；其他项目开发对话不混入。",
+  "included_threads": [
+    {
+      "case_id": "T01",
+      "thread_id": "01a18786-1231-7b70-9cda-2a121e33ab0e",
+      "title": "安装竞品分析 Skill",
+      "kind": "安装与离线验证",
+      "result": "本地验证通过；不代表第三方实站通过",
+      "turn_count": 1
+    },
+    {
+      "case_id": "T02",
+      "thread_id": "01a1878d-989b-73d2-9c5a-4a5de4dfc76b",
+      "title": "搜集我的页改版竞品",
+      "kind": "带现状图的设计目标调研",
+      "result": "6 产品 / 7 张竞品图；现状图另计；后续文案精简",
+      "turn_count": 10
+    },
+    {
+      "case_id": "T03",
+      "thread_id": "01a1878f-703d-7233-89ea-14bc0082a86d",
+      "title": "搜集“我的”页竞品截图",
+      "kind": "开放式单页搜集",
+      "result": "10 产品 / 14 张图；海外与分辨率有限",
+      "turn_count": 6
+    },
+    {
+      "case_id": "T04",
+      "thread_id": "01a1878f-23a1-7d22-8fa3-99ffd6033fe9",
+      "title": "搜集国内外App搜索页截图",
+      "kind": "开放式搜索页面搜集",
+      "result": "8 产品 / 13 张图；发现与结果分别分类",
+      "turn_count": 2
+    },
+    {
+      "case_id": "T05",
+      "thread_id": "01a187c3-42bd-7e20-b5b0-380b3754184f",
+      "title": "搜集我的页竞品截图",
+      "kind": "另一轮开放式单页搜集",
+      "result": "19 产品 / 19 张图；5 组",
+      "turn_count": 3
+    },
+    {
+      "case_id": "T06",
+      "thread_id": "01a187c2-c33b-7c53-ba3b-c852efda2296",
+      "title": "搜集 App 搜索页截图",
+      "kind": "明确数量的搜集",
+      "result": "24 产品 / 25 张图；达到至少 20 张要求",
+      "turn_count": 3
+    },
+    {
+      "case_id": "T07",
+      "thread_id": "01a187c3-7774-7e71-b224-d3ce1c3c0235",
+      "title": "搜集我的页改版竞品",
+      "kind": "另一轮带现状图调研与补源",
+      "result": "7 → 11 产品 / 11 张图；补入 UI Notes 4 张",
+      "turn_count": 4
+    },
+    {
+      "case_id": "T08",
+      "thread_id": "01a18b6d-d709-73a1-99bf-48f9b289bc7a",
+      "title": "搜集20张会员页面截图",
+      "kind": "数量与页面状态双约束",
+      "result": "21 产品 / 23 张图；6 张截图拍摄时明确已开通",
+      "turn_count": 2
+    },
+    {
+      "case_id": "T09",
+      "thread_id": "01a1a981-c158-7b00-a401-757e3f0561d9",
+      "title": "搜集头像声纹动效竞品",
+      "kind": "动效参考与静态边界",
+      "result": "3 产品 / 3 素材；仅 Telegram 有动态片段",
+      "turn_count": 1
+    },
+    {
+      "case_id": "T10",
+      "thread_id": "01a1cecb-884f-71d0-af94-c4deb8eec434",
+      "title": "调研四款 APP 激励玩法",
+      "kind": "规则、成本与多页流程研究",
+      "result": "4 案例 → 30 案例 → 独立付费关联 V2",
+      "turn_count": 6
+    },
+    {
+      "case_id": "T11",
+      "thread_id": "01a1f6ef-9952-7b00-915b-16c91d6845e0",
+      "title": "分析知名 App 抽盲盒玩法",
+      "kind": "抽盲盒界面专项",
+      "result": "13 产品 / 15 张图 / 5 组；历史图与试抽结果",
+      "turn_count": 2
+    },
+    {
+      "case_id": "T12",
+      "thread_id": "01a1f35f-118a-7b30-adf0-b3d323398607",
+      "title": "恢复局域网链接访问",
+      "kind": "成果托管与故障复盘",
+      "result": "服务恢复；长期固定地址仍依赖网络配置",
+      "turn_count": 3
+    },
+    {
+      "case_id": "T13",
+      "thread_id": "01a1f6e5-9ab8-74b2-929b-d9567546efa4",
+      "title": "调研盲盒抽取玩法",
+      "kind": "已归档的失败启动",
+      "result": "模型授权 403；没有报告；不计为 Skill 功能失败",
+      "turn_count": 1
+    }
+  ],
+  "method_limit": "read_thread单次大小受限的T07/T08/T10使用对应本地rollout读取真实用户消息、commentary及task_complete；不将压缩摘要当成实际交付答复。不包含已永久删除或当前列表不可见的聊天。"
+}

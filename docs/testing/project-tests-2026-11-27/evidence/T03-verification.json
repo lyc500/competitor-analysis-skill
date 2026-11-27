@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-10-29T13:05:37.950789+00:00",
+  "screens": 14,
+  "products": 10,
+  "image_files_decode": true,
+  "unique_group_membership": true,
+  "desktop_browser": {
+    "image_loads": 14,
+    "horizontal_overflow": false
+  },
+  "mobile_browser": {
+    "viewport": "390x844",
+    "image_loads": 14,
+    "horizontal_overflow": false
+  },
+  "interaction": {
+    "keyboard_enter_opens_image": true,
+    "escape_closes_image": true,
+    "details_independent_of_zoom": true
+  },
+  "review": "Agent self review; not independent validation",
+  "limitations": [
+    "部分图片为480/488像素公开预览",
+    "淘宝2023和Uber2025历史画面",
+    "海外仅多邻国、Dropbox、Uber，非完整覆盖"
+  ]
+}

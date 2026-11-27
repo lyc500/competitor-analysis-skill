@@ -1,0 +1,24 @@
+{
+  "products": 6,
+  "screens": 7,
+  "groups": [
+    3,
+    2,
+    2
+  ],
+  "candidate_status_counts": {
+    "accepted": 7,
+    "rejected": 2,
+    "not_reviewed": 130
+  },
+  "assets": 8,
+  "desktop_width": 1280,
+  "mobile_width": 390,
+  "horizontal_overflow": false,
+  "keyboard_enter_zoom": true,
+  "escape_close": true,
+  "detail_independent_from_zoom": true,
+  "source_links_verified": true,
+  "coverage": "limited",
+  "review": "agent_self_review_not_independent"
+}

@@ -1,0 +1,27 @@
+{
+  "checked_on": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "check_type": "local_archive_integrity_and_structure",
+  "status": "passed",
+  "counts": {
+    "text_files_scanned": 145,
+    "json_parsed": 66,
+    "images_decoded": 336,
+    "local_html_references_checked": 333,
+    "html_snapshots": 15,
+    "authored_markdown_links_checked": 209,
+    "material_records_checked_across_versions": 316,
+    "snapshot_group_partitions_checked": 15,
+    "source_hashes_checked": 430,
+    "conversation_turns_checked": 44,
+    "conversations_checked": 13
+  },
+  "errors": [],
+  "boundary": [
+    "This is current archive validation, not a rerun of the historical 196-test suite.",
+    "No new third-party browsing, authentication, device capture or business-effect validation.",
+    "Image decode, hashes, paths, statuses and group partitions do not establish semantic correctness.",
+    "Historical browser and semantic self-checks retain their original non-independent status.",
+    "Original evidence notes and conversation excerpts may refer to former local paths or LAN links; they are historical context, not package navigation."
+  ]
+}

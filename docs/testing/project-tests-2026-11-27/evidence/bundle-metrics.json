@@ -1,0 +1,2979 @@
+[
+  {
+    "case_id": "T01",
+    "slug": "install-smoke",
+    "original_report": "competitor-analysis-setup-20261029-current/smoke-report/report.html",
+    "archive_report": "artifacts/install-smoke/report.html",
+    "material_records": 1,
+    "collected": 1,
+    "products_with_ui": 1,
+    "groups": 1,
+    "evidence_statistics": {
+      "sources": {
+        "attempted": 0,
+        "access_status": {
+          "accessible": 0,
+          "blocked": 0,
+          "empty": 0,
+          "error": 0,
+          "login_required": 0,
+          "paywall": 0,
+          "unknown": 0
+        },
+        "unknown_access": 0
+      },
+      "candidates": {
+        "accepted": 0,
+        "rejected": 0,
+        "not_reviewed": 0
+      },
+      "semantic_reviews": {
+        "accepted": 0,
+        "rejected": 0,
+        "not_reviewed": 0
+      },
+      "materials": {
+        "collected": 1,
+        "rejected": 0,
+        "pending": 0,
+        "needs_manual_capture": 0,
+        "unavailable": 0
+      },
+      "fallback": {
+        "resolved": 0,
+        "open": 0
+      },
+      "coverage": {
+        "planned_product_count": 1,
+        "products_with_collected_material": 1,
+        "products_without_collected_material": 0,
+        "pending_candidate_count": 0,
+        "source_access_boundary_count": 0
+      }
+    },
+    "coverage_boundary": {
+      "planned_product_count": 1,
+      "products_with_collected_material": 1,
+      "products_without_collected_material": 0,
+      "pending_candidate_count": 0,
+      "source_access_boundary_count": 0
+    },
+    "coverage_assessment": {
+      "status": "limited",
+      "summary": "当前只有一个独立案例，只能作为方向参考",
+      "research_question": "怎样减少查找层级？",
+      "questions": [
+        {
+          "id": "q-layer",
+          "question": "主要操作与辅助入口如何分层",
+          "material_ids": [
+            "mat-a"
+          ],
+          "comparison_ids": [],
+          "strategies": [
+            "主要操作独立成行"
+          ],
+          "status": "single_case"
+        }
+      ],
+      "gaps": [
+        {
+          "reason": "discovery_insufficient",
+          "detail": "缺少第二个独立案例",
+          "question_ids": [
+            "q-layer"
+          ],
+          "source_attempt_ids": []
+        }
+      ],
+      "user_decision": {
+        "status": "not_required",
+        "research_question": "怎样减少查找层级？",
+        "provenance": "not_required"
+      }
+    },
+    "generation": {
+      "mode": "formal",
+      "analysis_status": "provided",
+      "analysis_standard": "v2_agent_self_review",
+      "standard_acceptance": "not_assessed"
+    }
+  },
+  {
+    "case_id": "T02",
+    "slug": "huya-original",
+    "original_report": "reports/huya-my-redesign-20261029/final/report.html",
+    "archive_report": "artifacts/huya-original/report.html",
+    "material_records": 7,
+    "collected": 7,
+    "products_with_ui": 6,
+    "groups": 3,
+    "evidence_statistics": {
+      "sources": {
+        "attempted": 11,
+        "access_status": {
+          "accessible": 9,
+          "blocked": 0,
+          "empty": 0,
+          "error": 0,
+          "login_required": 1,
+          "paywall": 1,
+          "unknown": 0
+        },
+        "unknown_access": 11
+      },
+      "candidates": {
+        "accepted": 7,
+        "rejected": 2,
+        "not_reviewed": 130
+      },
+      "semantic_reviews": {
+        "accepted": 7,
+        "rejected": 0,
+        "not_reviewed": 0
+      },
+      "materials": {
+        "collected": 7,
+        "rejected": 0,
+        "pending": 0,
+        "needs_manual_capture": 0,
+        "unavailable": 0
+      },
+      "fallback": {
+        "resolved": 6,
+        "open": 46
+      },
+      "coverage": {
+        "planned_product_count": 52,
+        "products_with_collected_material": 6,
+        "products_without_collected_material": 46,
+        "pending_candidate_count": 130,
+        "source_access_boundary_count": 11
+      }
+    },
+    "coverage_boundary": {
+      "planned_product_count": 52,
+      "products_with_collected_material": 6,
+      "products_without_collected_material": 46,
+      "pending_candidate_count": 130,
+      "source_access_boundary_count": 11
+    },
+    "coverage_assessment": {
+      "status": "limited",
+      "summary": "四个核心布局问题均有至少两个独立产品可比较；以小样本方向参考交付，历史版本、页面层级和未验证交互限制结论范围",
+      "research_question": "虎牙“我的”页如何简化布局，同时突出常用功能、会员和任务，并收起其他服务？",
+      "questions": [
+        {
+          "id": "q-common",
+          "question": "如何减少首屏同级功能入口并保留明确的常用层？",
+          "material_ids": [
+            "mat-bili",
+            "mat-zhipu",
+            "mat-zomato"
+          ],
+          "comparison_ids": [
+            "cmp-member"
+          ],
+          "strategies": [
+            "四项快捷入口",
+            "三个快捷入口",
+            "两个快捷入口"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "q-member",
+          "question": "如何强化会员，并给不同会员身份提供下一步？",
+          "material_ids": [
+            "mat-bili",
+            "mat-zhipu",
+            "mat-zomato"
+          ],
+          "comparison_ids": [
+            "cmp-member"
+          ],
+          "strategies": [
+            "开通横条",
+            "非会员＋升级按钮",
+            "已是会员＋可用优惠摘要"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "q-task",
+          "question": "任务入口怎样解释用户现在能做什么？",
+          "material_ids": [
+            "mat-doubao",
+            "mat-zhipu",
+            "mat-douyu-task"
+          ],
+          "comparison_ids": [
+            "cmp-task"
+          ],
+          "strategies": [
+            "签到领金币提示",
+            "每日赚积分提示",
+            "子页区分领取与去完成"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "q-more",
+          "question": "其他服务收起后的目的地怎样组织？",
+          "material_ids": [
+            "mat-douyu-drawer",
+            "mat-netease-drawer"
+          ],
+          "comparison_ids": [
+            "cmp-more"
+          ],
+          "strategies": [
+            "右侧抽屉＋分块网格",
+            "左侧抽屉＋分组列表"
+          ],
+          "status": "comparable"
+        }
+      ],
+      "gaps": [
+        {
+          "reason": "evidence_boundary",
+          "detail": "已展开抽屉无法证明入口可发现性；任务子页不是我的首屏，静态素材无法验证动作后的反馈。",
+          "question_ids": [
+            "q-task",
+            "q-more"
+          ],
+          "source_attempt_ids": [
+            "un-douyu-task",
+            "un-douyu",
+            "un-netease"
+          ]
+        },
+        {
+          "reason": "scope_imbalance",
+          "detail": "直播同类与两张抽屉均为2023–2024历史版本；2026样本主要是AI与学习产品，定稿前需补当前直播真机状态。",
+          "question_ids": [
+            "q-common",
+            "q-member",
+            "q-task",
+            "q-more"
+          ],
+          "source_attempt_ids": [
+            "un-bili",
+            "un-douyu",
+            "un-netease"
+          ]
+        },
+        {
+          "reason": "subscription_restricted",
+          "detail": "Mobbin后续库需订阅，只纳入正常可见并导出的Zomato；不购买或绕过。",
+          "question_ids": [
+            "q-member"
+          ],
+          "source_attempt_ids": [
+            "mobbin-account"
+          ]
+        },
+        {
+          "reason": "pending_review",
+          "detail": "139条发现中只选7条进入报告，其余含2条拒绝及130条未审核；宽泛发现不宣称耗尽。",
+          "question_ids": [
+            "q-common",
+            "q-member",
+            "q-task",
+            "q-more"
+          ],
+          "source_attempt_ids": [
+            "un-my",
+            "un-task-ocr",
+            "mb-related"
+          ]
+        }
+      ],
+      "user_decision": {
+        "status": "not_required",
+        "research_question": "虎牙“我的”页如何简化布局，同时突出常用功能、会员和任务，并收起其他服务？",
+        "provenance": "not_required"
+      }
+    },
+    "generation": {
+      "mode": "replay",
+      "analysis_status": "provided",
+      "analysis_standard": "v2_agent_self_review",
+      "standard_acceptance": "not_assessed"
+    }
+  },
+  {
+    "case_id": "T02",
+    "slug": "huya-simplified",
+    "original_report": "reports/huya-my-redesign-20261029/simplified/report.html",
+    "archive_report": "artifacts/huya-simplified/report.html",
+    "material_records": 7,
+    "collected": 7,
+    "products_with_ui": 6,
+    "groups": 3,
+    "evidence_statistics": {
+      "sources": {
+        "attempted": 11,
+        "access_status": {
+          "accessible": 9,
+          "blocked": 0,
+          "empty": 0,
+          "error": 0,
+          "login_required": 1,
+          "paywall": 1,
+          "unknown": 0
+        },
+        "unknown_access": 11
+      },
+      "candidates": {
+        "accepted": 7,
+        "rejected": 2,
+        "not_reviewed": 130
+      },
+      "semantic_reviews": {
+        "accepted": 7,
+        "rejected": 0,
+        "not_reviewed": 0
+      },
+      "materials": {
+        "collected": 7,
+        "rejected": 0,
+        "pending": 0,
+        "needs_manual_capture": 0,
+        "unavailable": 0
+      },
+      "fallback": {
+        "resolved": 6,
+        "open": 46
+      },
+      "coverage": {
+        "planned_product_count": 52,
+        "products_with_collected_material": 6,
+        "products_without_collected_material": 46,
+        "pending_candidate_count": 130,
+        "source_access_boundary_count": 11
+      }
+    },
+    "coverage_boundary": {
+      "planned_product_count": 52,
+      "products_with_collected_material": 6,
+      "products_without_collected_material": 46,
+      "pending_candidate_count": 130,
+      "source_access_boundary_count": 11
+    },
+    "coverage_assessment": {
+      "status": "limited",
+      "summary": "四个核心布局问题均有至少两个独立产品可比较；以小样本方向参考交付，历史版本、页面层级和未验证交互限制结论范围",
+      "research_question": "虎牙“我的”页如何简化布局，同时突出常用功能、会员和任务，并收起其他服务？",
+      "questions": [
+        {
+          "id": "q-common",
+          "question": "如何减少首屏同级功能入口并保留明确的常用层？",
+          "material_ids": [
+            "mat-bili",
+            "mat-zhipu",
+            "mat-zomato"
+          ],
+          "comparison_ids": [
+            "cmp-member"
+          ],
+          "strategies": [
+            "四项快捷入口",
+            "三个快捷入口",
+            "两个快捷入口"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "q-member",
+          "question": "如何强化会员，并给不同会员身份提供下一步？",
+          "material_ids": [
+            "mat-bili",
+            "mat-zhipu",
+            "mat-zomato"
+          ],
+          "comparison_ids": [
+            "cmp-member"
+          ],
+          "strategies": [
+            "开通横条",
+            "非会员＋升级按钮",
+            "已是会员＋可用优惠摘要"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "q-task",
+          "question": "任务入口怎样解释用户现在能做什么？",
+          "material_ids": [
+            "mat-doubao",
+            "mat-zhipu",
+            "mat-douyu-task"
+          ],
+          "comparison_ids": [
+            "cmp-task"
+          ],
+          "strategies": [
+            "签到领金币提示",
+            "每日赚积分提示",
+            "子页区分领取与去完成"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "q-more",
+          "question": "其他服务收起后的目的地怎样组织？",
+          "material_ids": [
+            "mat-douyu-drawer",
+            "mat-netease-drawer"
+          ],
+          "comparison_ids": [
+            "cmp-more"
+          ],
+          "strategies": [
+            "右侧抽屉＋分块网格",
+            "左侧抽屉＋分组列表"
+          ],
+          "status": "comparable"
+        }
+      ],
+      "gaps": [
+        {
+          "reason": "evidence_boundary",
+          "detail": "已展开抽屉无法证明入口可发现性；任务子页不是我的首屏，静态素材无法验证动作后的反馈。",
+          "question_ids": [
+            "q-task",
+            "q-more"
+          ],
+          "source_attempt_ids": [
+            "un-douyu-task",
+            "un-douyu",
+            "un-netease"
+          ]
+        },
+        {
+          "reason": "scope_imbalance",
+          "detail": "直播同类与两张抽屉均为2023–2024历史版本；2026样本主要是AI与学习产品，定稿前需补当前直播真机状态。",
+          "question_ids": [
+            "q-common",
+            "q-member",
+            "q-task",
+            "q-more"
+          ],
+          "source_attempt_ids": [
+            "un-bili",
+            "un-douyu",
+            "un-netease"
+          ]
+        },
+        {
+          "reason": "subscription_restricted",
+          "detail": "Mobbin后续库需订阅，只纳入正常可见并导出的Zomato；不购买或绕过。",
+          "question_ids": [
+            "q-member"
+          ],
+          "source_attempt_ids": [
+            "mobbin-account"
+          ]
+        },
+        {
+          "reason": "pending_review",
+          "detail": "139条发现中只选7条进入报告，其余含2条拒绝及130条未审核；宽泛发现不宣称耗尽。",
+          "question_ids": [
+            "q-common",
+            "q-member",
+            "q-task",
+            "q-more"
+          ],
+          "source_attempt_ids": [
+            "un-my",
+            "un-task-ocr",
+            "mb-related"
+          ]
+        }
+      ],
+      "user_decision": {
+        "status": "not_required",
+        "research_question": "虎牙“我的”页如何简化布局，同时突出常用功能、会员和任务，并收起其他服务？",
+        "provenance": "not_required"
+      }
+    },
+    "generation": {
+      "mode": "replay",
+      "analysis_status": "provided",
+      "analysis_standard": "v2_agent_self_review",
+      "standard_acceptance": "not_assessed"
+    }
+  },
+  {
+    "case_id": "T03",
+    "slug": "profile-14",
+    "original_report": "reports/app-profile-20261029/report.html",
+    "archive_report": "artifacts/profile-14/report.html",
+    "material_records": 14,
+    "collected": 14,
+    "products_with_ui": 10,
+    "groups": 6,
+    "evidence_statistics": {
+      "sources": {
+        "attempted": 10,
+        "access_status": {
+          "accessible": 3,
+          "blocked": 0,
+          "empty": 2,
+          "error": 0,
+          "login_required": 5,
+          "paywall": 0,
+          "unknown": 0
+        },
+        "unknown_access": 9
+      },
+      "candidates": {
+        "accepted": 14,
+        "rejected": 24,
+        "not_reviewed": 105
+      },
+      "semantic_reviews": {
+        "accepted": 14,
+        "rejected": 0,
+        "not_reviewed": 0
+      },
+      "materials": {
+        "collected": 14,
+        "rejected": 0,
+        "pending": 0,
+        "needs_manual_capture": 0,
+        "unavailable": 0
+      },
+      "fallback": {
+        "resolved": 10,
+        "open": 33
+      },
+      "coverage": {
+        "planned_product_count": 43,
+        "products_with_collected_material": 10,
+        "products_without_collected_material": 33,
+        "pending_candidate_count": 105,
+        "source_access_boundary_count": 9
+      }
+    },
+    "coverage_boundary": {
+      "planned_product_count": 43,
+      "products_with_collected_material": 10,
+      "products_without_collected_material": 33,
+      "pending_candidate_count": 105,
+      "source_access_boundary_count": 9
+    },
+    "coverage_assessment": {
+      "status": "limited",
+      "summary": "可对照个人信息与主体结构、登录前后展示范围及服务入口安排；仅10个产品，海外样本和社交通信覆盖有限，包含预览图和历史版本",
+      "research_question": "国内外App如何组织“我的”页的身份信息、个人内容与服务入口？",
+      "questions": [
+        {
+          "id": "q-layout",
+          "question": "身份区、个人内容与服务入口如何排列？",
+          "material_ids": [
+            "mat-cap-334593707423573702",
+            "mat-cap-993081528122773656",
+            "mat-cap-792439682643464941",
+            "mat-cap-812544277753070629",
+            "mat-cap-812787276873514740",
+            "mat-cap-096876602836684120",
+            "mat-cap-004403109497668392",
+            "mat-cap-341464133306831189",
+            "mat-cap-cand-refero-607ee578-a8f6-4a90-b0b4-834ca7283def",
+            "mat-cap-uber-account"
+          ],
+          "comparison_ids": [
+            "cmp-orders",
+            "cmp-news",
+            "cmp-learning",
+            "cmp-account",
+            "cmp-music"
+          ],
+          "strategies": [
+            "订单状态横排与单一订单入口",
+            "分区网格与单列列表",
+            "成长概览与个人内容列表",
+            "资源状态与服务按钮"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "q-login",
+          "question": "完整访客页与登录页的主体有何差异？",
+          "material_ids": [
+            "mat-cap-812544277753070629",
+            "mat-cap-182035058108177583",
+            "mat-cap-812787276873514740",
+            "mat-cap-849986124615368465",
+            "mat-cap-096876602836684120",
+            "mat-cap-133323406851668822",
+            "mat-cap-341464133306831189",
+            "mat-cap-438158835260733576"
+          ],
+          "comparison_ids": [
+            "cmp-news",
+            "cmp-learning",
+            "cmp-music"
+          ],
+          "strategies": [
+            "替换身份区而保留导航或最近内容",
+            "减少访客入口",
+            "保留入口名并说明需登录"
+          ],
+          "status": "comparable"
+        }
+      ],
+      "gaps": [
+        {
+          "reason": "permission_restricted",
+          "detail": "UI Notes在本轮用户登录后恢复；Mobbin、PTTRNS与Refero仍只完成先前公开范围检查，海外隐藏内容未审核。",
+          "question_ids": [
+            "q-layout"
+          ],
+          "source_attempt_ids": [
+            "mobbin-category-1",
+            "refero-category-1",
+            "pttrns-category-1"
+          ]
+        },
+        {
+          "reason": "pending_review",
+          "detail": "已登记但尚未逐图审核的分类与淘宝内嵌业务候选保留not_reviewed；本轮按首屏相关性和代表性选择交付，未声称来源耗尽。",
+          "question_ids": [
+            "q-layout"
+          ],
+          "source_attempt_ids": [
+            "uinotes-category-unlocked",
+            "uinotes-taobao-filter"
+          ]
+        },
+        {
+          "reason": "scope_imbalance",
+          "detail": "缺少有效微信等社交通信样本，海外仅多邻国、Dropbox、Uber；不代表国内外知名App的完整覆盖。",
+          "question_ids": [
+            "q-layout"
+          ],
+          "source_attempt_ids": [
+            "uinotes-wechat-filter",
+            "uinotes-instagram-app"
+          ]
+        },
+        {
+          "reason": "evidence_boundary",
+          "detail": "除淘宝、拼多多、喜茶与Uber外为可读的480/488像素宽公开预览；多数来源版本未逐个核实，淘宝与Uber为历史画面。",
+          "question_ids": [
+            "q-layout",
+            "q-login"
+          ],
+          "source_attempt_ids": [
+            "uinotes-category-1",
+            "refero-category-1",
+            "uinotes-taobao-filter",
+            "lazyweb-uber-public"
+          ]
+        }
+      ],
+      "user_decision": {
+        "status": "not_required",
+        "research_question": "国内外App如何组织“我的”页的身份信息、个人内容与服务入口？",
+        "provenance": "not_required"
+      }
+    },
+    "generation": {
+      "mode": "formal",
+      "analysis_status": "provided",
+      "analysis_standard": "v2_agent_self_review",
+      "standard_acceptance": "not_assessed"
+    }
+  },
+  {
+    "case_id": "T04",
+    "slug": "search-13",
+    "original_report": "reports/app-search-20261029/final/report.html",
+    "archive_report": "artifacts/search-13/report.html",
+    "material_records": 13,
+    "collected": 13,
+    "products_with_ui": 8,
+    "groups": 5,
+    "evidence_statistics": {
+      "sources": {
+        "attempted": 12,
+        "access_status": {
+          "accessible": 4,
+          "blocked": 1,
+          "empty": 0,
+          "error": 0,
+          "login_required": 5,
+          "paywall": 2,
+          "unknown": 0
+        },
+        "unknown_access": 12
+      },
+      "candidates": {
+        "accepted": 26,
+        "rejected": 12,
+        "not_reviewed": 20
+      },
+      "semantic_reviews": {
+        "accepted": 13,
+        "rejected": 13,
+        "not_reviewed": 0
+      },
+      "materials": {
+        "collected": 13,
+        "rejected": 13,
+        "pending": 0,
+        "needs_manual_capture": 0,
+        "unavailable": 0
+      },
+      "fallback": {
+        "resolved": 8,
+        "open": 5
+      },
+      "coverage": {
+        "planned_product_count": 13,
+        "products_with_collected_material": 8,
+        "products_without_collected_material": 5,
+        "pending_candidate_count": 20,
+        "source_access_boundary_count": 12
+      }
+    },
+    "coverage_boundary": {
+      "planned_product_count": 13,
+      "products_with_collected_material": 8,
+      "products_without_collected_material": 5,
+      "pending_candidate_count": 20,
+      "source_access_boundary_count": 12
+    },
+    "coverage_assessment": {
+      "status": "limited",
+      "research_question": "国内外移动App搜索页在输入前发现和已加载结果两个阶段，有哪些可参考的入口、内容组织与范围表达？",
+      "summary": "输入前与结果页均有多个独立产品可比较；只交付可见结构的小样本方向参考，不能代表2026年最新国内外App趋势",
+      "questions": [
+        {
+          "id": "q-before",
+          "question": "输入前如何给出搜索方向？",
+          "material_ids": [
+            "mat-cap-cn-040111883183137917",
+            "mat-cap-cn-239599899659689297",
+            "mat-cap-cn-325011932937479043",
+            "mat-cap-cn-000639345333241040",
+            "mat-cap-spotify-discovery",
+            "mat-cap-pinterest-discovery"
+          ],
+          "comparison_ids": [
+            "cmp-discovery-text",
+            "cmp-discovery-file",
+            "cmp-discovery-visual"
+          ],
+          "strategies": [
+            "历史和热词",
+            "榜单",
+            "最近操作与文件类型",
+            "封面分类与视觉主题"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "q-results",
+          "question": "已有结果后如何表达范围与后续动作？",
+          "material_ids": [
+            "mat-cap-cn-566060765477449935",
+            "mat-cap-cn-303979190798404008",
+            "mat-cap-spotify-mixed-results",
+            "mat-cap-cn-802166209579519510",
+            "mat-cap-cn-333660062646119993",
+            "mat-cap-spotify-playlist-results",
+            "mat-cap-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936"
+          ],
+          "comparison_ids": [
+            "cmp-results-mixed",
+            "cmp-results-scoped"
+          ],
+          "strategies": [
+            "综合结果按类型分流",
+            "限定类型的封面网格",
+            "素材多选与添加",
+            "文档命中片段与页码"
+          ],
+          "status": "comparable"
+        }
+      ],
+      "gaps": [
+        {
+          "reason": "permission_restricted",
+          "detail": "Mobbin与UI Notes后续批次仍有登录边界；Chrome会话不能直接接入。",
+          "question_ids": [
+            "q-before",
+            "q-results"
+          ],
+          "source_attempt_ids": [
+            "mobbin",
+            "uinotes"
+          ]
+        },
+        {
+          "reason": "subscription_restricted",
+          "detail": "Refero已恢复免费单屏，更多结果仍需Pro；ScreensDesign更多图受Pro限制。",
+          "question_ids": [
+            "q-before",
+            "q-results"
+          ],
+          "source_attempt_ids": [
+            "refero",
+            "screensdesign"
+          ]
+        },
+        {
+          "reason": "evidence_boundary",
+          "detail": "国内为2022—2023历史UI，Spotify约2020；另有官方示例与日期未披露素材。不能作最新版或效果结论。",
+          "question_ids": [
+            "q-before",
+            "q-results"
+          ],
+          "source_attempt_ids": [
+            "uinotes",
+            "spotify-public",
+            "pinterest-public",
+            "refero"
+          ]
+        },
+        {
+          "reason": "scope_imbalance",
+          "detail": "海外只有3款；全站结果主要来自Spotify，Dropbox仅文档内查找；Android无有效样本。",
+          "question_ids": [
+            "q-before",
+            "q-results"
+          ],
+          "source_attempt_ids": [
+            "refero",
+            "spotify-public"
+          ]
+        }
+      ],
+      "user_decision": {
+        "status": "not_required",
+        "research_question": "国内外移动App搜索页在输入前发现和已加载结果两个阶段，有哪些可参考的入口、内容组织与范围表达？",
+        "provenance": "not_required"
+      }
+    },
+    "generation": {
+      "mode": "formal",
+      "analysis_status": "provided",
+      "analysis_standard": "v2_agent_self_review",
+      "standard_acceptance": "not_assessed"
+    }
+  },
+  {
+    "case_id": "T05",
+    "slug": "my-19",
+    "original_report": "reports/app-me-20261029/final/report.html",
+    "archive_report": "artifacts/my-19/report.html",
+    "material_records": 19,
+    "collected": 19,
+    "products_with_ui": 19,
+    "groups": 5,
+    "evidence_statistics": {
+      "sources": {
+        "attempted": 9,
+        "access_status": {
+          "accessible": 5,
+          "blocked": 0,
+          "empty": 0,
+          "error": 2,
+          "login_required": 1,
+          "paywall": 1,
+          "unknown": 0
+        },
+        "unknown_access": 3
+      },
+      "candidates": {
+        "accepted": 33,
+        "rejected": 23,
+        "not_reviewed": 78
+      },
+      "semantic_reviews": {
+        "accepted": 19,
+        "rejected": 14,
+        "not_reviewed": 0
+      },
+      "materials": {
+        "collected": 19,
+        "rejected": 14,
+        "pending": 0,
+        "needs_manual_capture": 0,
+        "unavailable": 0
+      },
+      "fallback": {
+        "resolved": 19,
+        "open": 56
+      },
+      "coverage": {
+        "planned_product_count": 75,
+        "products_with_collected_material": 19,
+        "products_without_collected_material": 56,
+        "pending_candidate_count": 78,
+        "source_access_boundary_count": 3
+      }
+    },
+    "coverage_boundary": {
+      "planned_product_count": 75,
+      "products_with_collected_material": 19,
+      "products_without_collected_material": 56,
+      "pending_candidate_count": 78,
+      "source_access_boundary_count": 3
+    },
+    "coverage_assessment": {
+      "status": "sufficient",
+      "summary": "19个独立产品，国内8个、海外11个，足以完成本次截图搜集与常见结构参考；并非全市场或最新版覆盖。",
+      "research_question": "国内外知名App如何组织自己的“我的”页首屏？",
+      "questions": [
+        {
+          "id": "q-structure",
+          "question": "国内外知名App如何组织自己的“我的”页首屏？",
+          "material_ids": [
+            "mat-cap-ui-812544277753070629",
+            "mat-cap-ui-812787276873514740",
+            "mat-cap-ui-096876602836684120",
+            "mat-cap-ui-004403109497668392",
+            "mat-cap-ui-341464133306831189",
+            "mat-cap-ui-792439682643464941",
+            "mat-cap-ui-918066729310122533",
+            "mat-cap-ui-551540436152132377",
+            "mat-cap-ui-410016528166876701",
+            "mat-cap-mob-5bbf18f3-5f00-41d9-a922-fce9b0e470d3",
+            "mat-cap-mob-8eaec6d9-bb74-448f-b9a1-dc40fb4b60f6",
+            "mat-cap-mob-1acec541-41e4-46e8-b46d-ce8c82448990",
+            "mat-cap-mob-1e23ec61-bb07-49bc-bfa2-167af421c084",
+            "mat-cap-mob-10503cbe-9ad7-4a17-b482-6acd093eeb4b",
+            "mat-cap-mob-b57db12b-70e4-45e7-92b2-cf74bd45771a",
+            "mat-cap-mob-5a95a662-da1b-497c-9f7f-00b858e3d975",
+            "mat-cap-mob-46d1beed-8c57-47a6-9103-d23bca85f1a7",
+            "mat-cap-mob-7920b77b-ce58-4321-b28d-295b54f3c00d",
+            "mat-cap-mob-ba89032f-0a32-4097-93be-e98533edc2ba"
+          ],
+          "comparison_ids": [
+            "cmp-transaction",
+            "cmp-services",
+            "cmp-profile",
+            "cmp-personal-content"
+          ],
+          "strategies": [
+            "订单与资产模块",
+            "账号服务列表",
+            "个人资料与成长",
+            "学习任务与记录",
+            "个人内容库"
+          ],
+          "status": "comparable"
+        }
+      ],
+      "gaps": [
+        {
+          "reason": "permission_restricted",
+          "detail": "Refero仍在登录流程，未使用隐藏内容；PTTRNS已恢复，但首批历史样本没有进入最终图墙。",
+          "question_ids": [
+            "q-structure"
+          ],
+          "source_attempt_ids": [
+            "refer-profile",
+            "pt-profile"
+          ]
+        },
+        {
+          "reason": "subscription_restricted",
+          "detail": "Mobbin分类结果受Pro限制；最终使用正常详情中实际可见的单屏，没有购买订阅或访问锁定内容。",
+          "question_ids": [
+            "q-structure"
+          ],
+          "source_attempt_ids": [
+            "mob-pattern"
+          ]
+        },
+        {
+          "reason": "evidence_boundary",
+          "detail": "除京东v12.2／2023年10月外，最终样本版本日期未核实；微信、淘宝、支付宝等没有获得符合本轮准入要求的已核验首屏。所有采集日期均指本轮收集日期。",
+          "question_ids": [
+            "q-structure"
+          ],
+          "source_attempt_ids": [
+            "ui-category",
+            "mob-similar",
+            "public-web"
+          ]
+        }
+      ],
+      "user_decision": {
+        "status": "not_required",
+        "research_question": "国内外知名App如何组织自己的“我的”页首屏？",
+        "provenance": "not_required"
+      }
+    },
+    "generation": {
+      "mode": "formal",
+      "analysis_status": "provided",
+      "analysis_standard": "v2_agent_self_review",
+      "standard_acceptance": "not_assessed"
+    }
+  },
+  {
+    "case_id": "T06",
+    "slug": "search-25",
+    "original_report": "search-app-screens-20261029/图册/report.html",
+    "archive_report": "artifacts/search-25/report.html",
+    "material_records": 25,
+    "collected": 25,
+    "products_with_ui": 24,
+    "groups": 4,
+    "evidence_statistics": {
+      "sources": {
+        "attempted": 5,
+        "access_status": {
+          "accessible": 3,
+          "blocked": 0,
+          "empty": 0,
+          "error": 0,
+          "login_required": 1,
+          "paywall": 1,
+          "unknown": 0
+        },
+        "unknown_access": 0
+      },
+      "candidates": {
+        "accepted": 25,
+        "rejected": 13,
+        "not_reviewed": 56
+      },
+      "semantic_reviews": {
+        "accepted": 25,
+        "rejected": 0,
+        "not_reviewed": 0
+      },
+      "materials": {
+        "collected": 25,
+        "rejected": 0,
+        "pending": 0,
+        "needs_manual_capture": 0,
+        "unavailable": 0
+      },
+      "fallback": {
+        "resolved": 24,
+        "open": 18
+      },
+      "coverage": {
+        "planned_product_count": 42,
+        "products_with_collected_material": 24,
+        "products_without_collected_material": 18,
+        "pending_candidate_count": 56,
+        "source_access_boundary_count": 0
+      }
+    },
+    "coverage_boundary": {
+      "planned_product_count": 42,
+      "products_with_collected_material": 24,
+      "products_without_collected_material": 18,
+      "pending_candidate_count": 56,
+      "source_access_boundary_count": 0
+    },
+    "coverage_assessment": {
+      "status": "sufficient",
+      "research_question": "国内外App搜索页面有哪些可参考的输入前发现与结果组织方式？",
+      "summary": "超过20张且国内外均有独立产品；各主要组织方式均有至少两个不同产品可比较。覆盖充分仅针对截图搜集与机制参考，不代表最新版或全行业覆盖。",
+      "questions": [
+        {
+          "id": "q-hot",
+          "question": "输入前如何给出热门线索？",
+          "material_ids": [
+            "mat-cap-013349589717943066",
+            "mat-cap-040111883183137917",
+            "mat-cap-239599899659689297",
+            "mat-cap-336133501500443523",
+            "mat-cap-565588688328726090",
+            "mat-cap-790456642575120137",
+            "mat-cap-995390604444917914",
+            "mat-cap-84f0d5dc-e8ec-45ca-b41f-f2e0a4cf54e9"
+          ],
+          "comparison_ids": [
+            "cmp-hot"
+          ],
+          "strategies": [
+            "按热门线索选词或内容。"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "q-tiles",
+          "question": "输入前如何提供内容类别？",
+          "material_ids": [
+            "mat-cap-spotify",
+            "mat-cap-958b2df5-132a-4e7c-b41e-f808a63c3f03",
+            "mat-cap-b3c4c864-2792-4be0-bf81-1add29472958",
+            "mat-cap-eecdef56-54f5-455d-9b6e-35bf663f48fb",
+            "mat-cap-57eb13b8-7584-4989-a5a7-166bab3e57ae",
+            "mat-cap-ef747d00-a2cd-403c-a805-5b045d58bced",
+            "mat-cap-793a394e-7426-4f00-8d8c-2b3f66aa1064",
+            "mat-cap-c6bc5a6d-9caf-4f71-8d4e-ba605b1ddeb2",
+            "mat-cap-06a975ed-0046-4c92-a1e8-454939cf89f2",
+            "mat-cap-e5f2dc9e-71fe-4a97-b915-313a7db21f58",
+            "mat-cap-2440ea8e-1967-4e6c-8243-9dd06069aabc"
+          ],
+          "comparison_ids": [
+            "cmp-tiles"
+          ],
+          "strategies": [
+            "以图片、色块、文字卡片浏览类别。"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "q-structured",
+          "question": "如何先选择检索范围或专业维度？",
+          "material_ids": [
+            "mat-cap-000639345333241040",
+            "mat-cap-175575882599884296",
+            "mat-cap-792732176345244773",
+            "mat-cap-2c2d8dd7-ee84-470a-8f0d-84e6e76a99ea"
+          ],
+          "comparison_ids": [
+            "cmp-structured"
+          ],
+          "strategies": [
+            "用业务属性缩小检索范围。"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "q-results",
+          "question": "已加载结果如何按类型分流？",
+          "material_ids": [
+            "mat-cap-533266064366173055",
+            "mat-cap-44253fe1-ade4-45d9-a4d2-97def24220fb"
+          ],
+          "comparison_ids": [
+            "cmp-results"
+          ],
+          "strategies": [
+            "按结果类型分流，正文给出可判断的结果对象。"
+          ],
+          "status": "comparable"
+        }
+      ],
+      "gaps": [
+        {
+          "reason": "evidence_boundary",
+          "detail": "国内素材为2022—2023年，海外版本日期未知；本次仅iOS。",
+          "question_ids": [
+            "q-hot",
+            "q-tiles",
+            "q-structured",
+            "q-results"
+          ],
+          "source_attempt_ids": [
+            "cn-tag",
+            "cn-web",
+            "mb-related"
+          ]
+        },
+        {
+          "reason": "subscription_restricted",
+          "detail": "Mobbin列表大多数结果需订阅；本次仅用实际公开清晰单屏。",
+          "question_ids": [
+            "q-tiles",
+            "q-results"
+          ],
+          "source_attempt_ids": [
+            "mb-search"
+          ]
+        },
+        {
+          "reason": "permission_restricted",
+          "detail": "Refero登录后搜索跳转未保留会话，详情重新登录拦截；本来源未纳入截图，其他来源已达到搜集目标。",
+          "question_ids": [
+            "q-tiles",
+            "q-results"
+          ],
+          "source_attempt_ids": [
+            "ref-search"
+          ]
+        },
+        {
+          "reason": "pending_review",
+          "detail": "未审核候选在来源登记中保留；已满足数量和主要机制覆盖后主动停止。",
+          "question_ids": [
+            "q-hot",
+            "q-tiles",
+            "q-structured",
+            "q-results"
+          ],
+          "source_attempt_ids": [
+            "cn-tag",
+            "cn-web",
+            "mb-related"
+          ]
+        }
+      ],
+      "user_decision": {
+        "status": "not_required",
+        "research_question": "国内外App搜索页面有哪些可参考的输入前发现与结果组织方式？",
+        "provenance": "not_required"
+      }
+    },
+    "generation": {
+      "mode": "formal",
+      "analysis_status": "provided",
+      "analysis_standard": "v2_agent_self_review",
+      "standard_acceptance": "not_assessed"
+    }
+  },
+  {
+    "case_id": "T07",
+    "slug": "redesign-before-ui-notes",
+    "original_report": "reports/my-page-20261029/final-before-uinotes/report.html",
+    "archive_report": "artifacts/redesign-before-ui-notes/report.html",
+    "material_records": 7,
+    "collected": 7,
+    "products_with_ui": 7,
+    "groups": 3,
+    "evidence_statistics": {
+      "sources": {
+        "attempted": 16,
+        "access_status": {
+          "accessible": 11,
+          "blocked": 0,
+          "empty": 1,
+          "error": 1,
+          "login_required": 2,
+          "paywall": 1,
+          "unknown": 0
+        },
+        "unknown_access": 10
+      },
+      "candidates": {
+        "accepted": 10,
+        "rejected": 12,
+        "not_reviewed": 26
+      },
+      "semantic_reviews": {
+        "accepted": 7,
+        "rejected": 3,
+        "not_reviewed": 0
+      },
+      "materials": {
+        "collected": 7,
+        "rejected": 3,
+        "pending": 0,
+        "needs_manual_capture": 0,
+        "unavailable": 0
+      },
+      "fallback": {
+        "resolved": 7,
+        "open": 38
+      },
+      "coverage": {
+        "planned_product_count": 45,
+        "products_with_collected_material": 7,
+        "products_without_collected_material": 38,
+        "pending_candidate_count": 26,
+        "source_access_boundary_count": 10
+      }
+    },
+    "coverage_boundary": {
+      "planned_product_count": 45,
+      "products_with_collected_material": 7,
+      "products_without_collected_material": 38,
+      "pending_candidate_count": 26,
+      "source_access_boundary_count": 10
+    },
+    "coverage_assessment": {
+      "status": "limited",
+      "summary": "三组机制均有独立产品可比较；国内现版与更多展开后的交互覆盖有限",
+      "research_question": "虎牙我的页如何同时缩短布局、保留常用入口，并让会员和任务更容易理解与操作？",
+      "covered_questions": [
+        "会员如何展示状态和权益",
+        "任务如何表达个人状态与动作",
+        "直达入口与其他服务如何分层"
+      ],
+      "questions": [
+        {
+          "id": "cover-member",
+          "question": "会员如何展示状态、权益与动作？",
+          "material_ids": [
+            "mat-zomato",
+            "mat-badoo"
+          ],
+          "comparison_ids": [
+            "cmp-member"
+          ],
+          "strategies": [
+            "紧凑的已购会员行",
+            "带权益说明的升级卡"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "cover-task",
+          "question": "任务入口如何表达个人状态与下一步？",
+          "material_ids": [
+            "mat-headway",
+            "mat-duo",
+            "mat-douyin"
+          ],
+          "comparison_ids": [
+            "cmp-task"
+          ],
+          "strategies": [
+            "个人中心内单目标摘要",
+            "独立Tab的进度体系",
+            "二级任务清单的奖励与按钮"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "cover-service",
+          "question": "常用直达与其他服务如何分层？",
+          "material_ids": [
+            "mat-youku",
+            "mat-airbnb"
+          ],
+          "comparison_ids": [
+            "cmp-service"
+          ],
+          "strategies": [
+            "独立快捷行和更多入口",
+            "资料入口与账户服务文字列表"
+          ],
+          "status": "comparable"
+        }
+      ],
+      "gaps": [
+        {
+          "reason": "scope_imbalance",
+          "detail": "国内现版直播／内容产品的合格我的页不足；优酷为2020历史例。",
+          "question_ids": [
+            "cover-member",
+            "cover-service"
+          ],
+          "source_attempt_ids": [
+            "uinotes",
+            "video-web"
+          ]
+        },
+        {
+          "reason": "semantic_rejected",
+          "detail": "哔哩哔哩加载态、QQ音乐首页、微信局部裁切未通过准入。",
+          "question_ids": [
+            "cover-service"
+          ],
+          "source_attempt_ids": [
+            "bili-web",
+            "qq-web",
+            "wechat-web"
+          ]
+        },
+        {
+          "reason": "subscription_restricted",
+          "detail": "Mobbin非Pro只能查看局部完整预览，不能推断完整库覆盖。",
+          "question_ids": [
+            "cover-member",
+            "cover-task",
+            "cover-service"
+          ],
+          "source_attempt_ids": [
+            "mob-profile"
+          ]
+        },
+        {
+          "reason": "permission_restricted",
+          "detail": "Refero登录后截图库仍出现限制，不以首页账户状态认定已恢复。",
+          "question_ids": [
+            "cover-member",
+            "cover-task",
+            "cover-service"
+          ],
+          "source_attempt_ids": [
+            "ref-after"
+          ]
+        },
+        {
+          "reason": "evidence_boundary",
+          "detail": "未取得更多内部页及从我的页到任务完成反馈的同产品完整路径。",
+          "question_ids": [
+            "cover-task",
+            "cover-service"
+          ],
+          "source_attempt_ids": [
+            "video-web",
+            "duo-official",
+            "douyin-web"
+          ]
+        }
+      ],
+      "user_decision": {
+        "status": "not_required",
+        "research_question": "虎牙我的页如何同时缩短布局、保留常用入口，并让会员和任务更容易理解与操作？",
+        "provenance": "not_required"
+      }
+    },
+    "generation": {
+      "mode": "formal",
+      "analysis_status": "provided",
+      "analysis_standard": "v2_agent_self_review",
+      "standard_acceptance": "not_assessed"
+    }
+  },
+  {
+    "case_id": "T07",
+    "slug": "redesign-11",
+    "original_report": "reports/my-page-20261029/final/report.html",
+    "archive_report": "artifacts/redesign-11/report.html",
+    "material_records": 11,
+    "collected": 11,
+    "products_with_ui": 11,
+    "groups": 3,
+    "evidence_statistics": {
+      "sources": {
+        "attempted": 20,
+        "access_status": {
+          "accessible": 15,
+          "blocked": 0,
+          "empty": 1,
+          "error": 1,
+          "login_required": 2,
+          "paywall": 1,
+          "unknown": 0
+        },
+        "unknown_access": 10
+      },
+      "candidates": {
+        "accepted": 14,
+        "rejected": 16,
+        "not_reviewed": 140
+      },
+      "semantic_reviews": {
+        "accepted": 11,
+        "rejected": 3,
+        "not_reviewed": 0
+      },
+      "materials": {
+        "collected": 11,
+        "rejected": 3,
+        "pending": 0,
+        "needs_manual_capture": 0,
+        "unavailable": 0
+      },
+      "fallback": {
+        "resolved": 11,
+        "open": 61
+      },
+      "coverage": {
+        "planned_product_count": 72,
+        "products_with_collected_material": 11,
+        "products_without_collected_material": 61,
+        "pending_candidate_count": 140,
+        "source_access_boundary_count": 10
+      }
+    },
+    "coverage_boundary": {
+      "planned_product_count": 72,
+      "products_with_collected_material": 11,
+      "products_without_collected_material": 61,
+      "pending_candidate_count": 140,
+      "source_access_boundary_count": 10
+    },
+    "coverage_assessment": {
+      "status": "limited",
+      "summary": "会员有近期国内案例，任务清单和服务抽屉有直接截图；国内直播现版与完整交互验证仍有限",
+      "research_question": "虎牙我的页如何同时缩短布局、保留常用入口，并让会员和任务更容易理解与操作？",
+      "covered_questions": [
+        "会员如何展示状态和权益",
+        "任务如何表达个人状态与动作",
+        "直达入口与其他服务如何分层"
+      ],
+      "questions": [
+        {
+          "id": "cover-member",
+          "question": "会员如何展示状态、权益与动作？",
+          "material_ids": [
+            "mat-uin-kugou",
+            "mat-uin-quin",
+            "mat-zomato",
+            "mat-badoo"
+          ],
+          "comparison_ids": [
+            "cmp-member"
+          ],
+          "strategies": [
+            "免费权益时间与去使用紧凑行",
+            "权益说明与解锁卡",
+            "已购会员状态与新优惠"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "cover-task",
+          "question": "任务入口如何表达个人状态与下一步？",
+          "material_ids": [
+            "mat-uin-acfun",
+            "mat-headway",
+            "mat-duo",
+            "mat-douyin"
+          ],
+          "comparison_ids": [
+            "cmp-task"
+          ],
+          "strategies": [
+            "个人中心单目标摘要",
+            "二级清单的奖励、进度与已领取状态",
+            "独立任务Tab"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "cover-service",
+          "question": "常用直达与其他服务如何分层？",
+          "material_ids": [
+            "mat-uin-douyu",
+            "mat-youku",
+            "mat-airbnb"
+          ],
+          "comparison_ids": [
+            "cmp-service"
+          ],
+          "strategies": [
+            "分组服务抽屉",
+            "快捷行和更多入口",
+            "账户服务文字列表"
+          ],
+          "status": "comparable"
+        }
+      ],
+      "gaps": [
+        {
+          "reason": "scope_imbalance",
+          "detail": "新增近期国内权益卡；国内直播服务抽屉和内容任务列表仍为2024历史，不能称当前行业通行方案。",
+          "question_ids": [
+            "cover-member",
+            "cover-service"
+          ],
+          "source_attempt_ids": [
+            "uin-douyu-new",
+            "uin-task-new"
+          ]
+        },
+        {
+          "reason": "semantic_rejected",
+          "detail": "哔哩哔哩加载态、QQ音乐首页、微信局部裁切未通过准入。",
+          "question_ids": [
+            "cover-service"
+          ],
+          "source_attempt_ids": [
+            "bili-web",
+            "qq-web",
+            "wechat-web"
+          ]
+        },
+        {
+          "reason": "subscription_restricted",
+          "detail": "Mobbin非Pro只能查看局部完整预览，不能推断完整库覆盖。",
+          "question_ids": [
+            "cover-member",
+            "cover-task",
+            "cover-service"
+          ],
+          "source_attempt_ids": [
+            "mob-profile"
+          ]
+        },
+        {
+          "reason": "permission_restricted",
+          "detail": "Refero登录后截图库仍出现限制，不以首页账户状态认定已恢复。",
+          "question_ids": [
+            "cover-member",
+            "cover-task",
+            "cover-service"
+          ],
+          "source_attempt_ids": [
+            "ref-after"
+          ]
+        },
+        {
+          "reason": "evidence_boundary",
+          "detail": "已有打开后的服务抽屉和已领取状态截图；尚无实测开关、入口查找、任务领取全过程。",
+          "question_ids": [
+            "cover-task",
+            "cover-service"
+          ],
+          "source_attempt_ids": [
+            "video-web",
+            "duo-official",
+            "douyin-web"
+          ]
+        }
+      ],
+      "user_decision": {
+        "status": "not_required",
+        "research_question": "虎牙我的页如何同时缩短布局、保留常用入口，并让会员和任务更容易理解与操作？",
+        "provenance": "not_required"
+      }
+    },
+    "generation": {
+      "mode": "formal",
+      "analysis_status": "provided",
+      "analysis_standard": "v2_agent_self_review",
+      "standard_acceptance": "not_assessed"
+    }
+  },
+  {
+    "case_id": "T08",
+    "slug": "membership-23",
+    "original_report": "reports/app-membership-20261030/report.html",
+    "archive_report": "artifacts/membership-23/report.html",
+    "material_records": 23,
+    "collected": 23,
+    "products_with_ui": 21,
+    "groups": 4,
+    "evidence_statistics": {
+      "sources": {
+        "attempted": 10,
+        "access_status": {
+          "accessible": 6,
+          "blocked": 0,
+          "empty": 2,
+          "error": 0,
+          "login_required": 0,
+          "paywall": 2,
+          "unknown": 0
+        },
+        "unknown_access": 10
+      },
+      "candidates": {
+        "accepted": 23,
+        "rejected": 42,
+        "not_reviewed": 279
+      },
+      "semantic_reviews": {
+        "accepted": 23,
+        "rejected": 0,
+        "not_reviewed": 0
+      },
+      "materials": {
+        "collected": 23,
+        "rejected": 0,
+        "pending": 0,
+        "needs_manual_capture": 0,
+        "unavailable": 0
+      },
+      "fallback": {
+        "resolved": 21,
+        "open": 74
+      },
+      "coverage": {
+        "planned_product_count": 95,
+        "products_with_collected_material": 21,
+        "products_without_collected_material": 74,
+        "pending_candidate_count": 279,
+        "source_access_boundary_count": 10
+      }
+    },
+    "coverage_boundary": {
+      "planned_product_count": 95,
+      "products_with_collected_material": 21,
+      "products_without_collected_material": 74,
+      "pending_candidate_count": 279,
+      "source_access_boundary_count": 10
+    },
+    "coverage_assessment": {
+      "status": "sufficient",
+      "research_question": "搜集国内外App会员页面，优先有已开通状态卡片，并提供至少21张可查看的真实截图。",
+      "summary": "已接受23张、21个App，其中6张明确已开通；当前状态、到期续费、权益表达与套餐试用均有不同产品可比较。满足截图数量与国内外来源要求，海外已开通卡仍未获得。",
+      "questions": [
+        {
+          "id": "q-current",
+          "question": "已开通身份卡如何呈现状态、有效期、续费和权益？",
+          "material_ids": [
+            "mat-cap-578921361371688919",
+            "mat-cap-040854381400563723",
+            "mat-cap-566977600231927280",
+            "mat-cap-040365834092619662",
+            "mat-cap-370300535498245991",
+            "mat-cap-942073452659481649"
+          ],
+          "comparison_ids": [
+            "cmp-current"
+          ],
+          "strategies": [
+            "卡内续费",
+            "卡下续费",
+            "身份后接套餐或权益"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "q-renew",
+          "question": "到期后如何连接续费选择与付费价值？",
+          "material_ids": [
+            "mat-cap-788469536634025074",
+            "mat-cap-042194361234932874",
+            "mat-cap-972949550063194704",
+            "mat-cap-873441457423585314"
+          ],
+          "comparison_ids": [
+            "cmp-renew"
+          ],
+          "strategies": [
+            "过期卡连接内容",
+            "阅读记录连接续费",
+            "档位直接选择"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "q-open",
+          "question": "国内外App如何解释会员权益并展示套餐或试用？",
+          "material_ids": [
+            "mat-cap-287114310273746695",
+            "mat-cap-996305452283885245",
+            "mat-cap-590479239619655937",
+            "mat-cap-899099915703120197",
+            "mat-cap-347509350211350322",
+            "mat-cap-680114288427454538",
+            "mat-cap-044656912077430598",
+            "mat-cap-025661990549928905",
+            "mat-cap-836109930147753079",
+            "mat-cap-604630465613913446",
+            "mat-cap-580663546341769059",
+            "mat-cap-230810886661787996",
+            "mat-cap-target"
+          ],
+          "comparison_ids": [
+            "cmp-benefits",
+            "cmp-plans"
+          ],
+          "strategies": [
+            "权益图标与对照",
+            "具体券包",
+            "周期和买断",
+            "个人家庭共享",
+            "试用独立选择"
+          ],
+          "status": "comparable"
+        }
+      ],
+      "gaps": [
+        {
+          "reason": "scope_imbalance",
+          "detail": "明确已开通卡均为国内App；海外为Target、多邻国和喝水羊驼的开通或试用页面，不能据此比较海外已开通卡。",
+          "question_ids": [
+            "q-current"
+          ],
+          "source_attempt_ids": [
+            "ref-sub",
+            "mobbin-sub",
+            "ui-member"
+          ]
+        },
+        {
+          "reason": "subscription_restricted",
+          "detail": "Refero和Mobbin登录后仍存在订阅范围，只采用正常开放且完整清晰的Target原图。",
+          "question_ids": [
+            "q-open"
+          ],
+          "source_attempt_ids": [
+            "ref-sub",
+            "mobbin-sub"
+          ]
+        },
+        {
+          "reason": "evidence_boundary",
+          "detail": "部分较早访问检查和滚动列表未完整持久化，版本为图库历史存档；没有将这些缺口补写成完整审计。",
+          "question_ids": [
+            "q-current",
+            "q-renew",
+            "q-open"
+          ],
+          "source_attempt_ids": [
+            "ui-member",
+            "ui-app-member"
+          ]
+        }
+      ],
+      "user_decision": {
+        "status": "not_required",
+        "research_question": "搜集国内外App会员页面，优先有已开通状态卡片，并提供至少21张可查看的真实截图。",
+        "provenance": "not_required"
+      }
+    },
+    "generation": {
+      "mode": "formal",
+      "analysis_status": "provided",
+      "analysis_standard": "v2_agent_self_review",
+      "standard_acceptance": "not_assessed"
+    }
+  },
+  {
+    "case_id": "T09",
+    "slug": "voice-avatar",
+    "original_report": "reports/voice-avatar-20261105/final/report.html",
+    "archive_report": "artifacts/voice-avatar/report.html",
+    "material_records": 3,
+    "collected": 3,
+    "products_with_ui": 3,
+    "groups": 3,
+    "evidence_statistics": {
+      "sources": {
+        "attempted": 14,
+        "access_status": {
+          "accessible": 11,
+          "blocked": 0,
+          "empty": 0,
+          "error": 0,
+          "login_required": 1,
+          "paywall": 2,
+          "unknown": 0
+        },
+        "unknown_access": 6
+      },
+      "candidates": {
+        "accepted": 3,
+        "rejected": 12,
+        "not_reviewed": 27
+      },
+      "semantic_reviews": {
+        "accepted": 3,
+        "rejected": 0,
+        "not_reviewed": 0
+      },
+      "materials": {
+        "collected": 3,
+        "rejected": 0,
+        "pending": 0,
+        "needs_manual_capture": 0,
+        "unavailable": 0
+      },
+      "fallback": {
+        "resolved": 3,
+        "open": 28
+      },
+      "coverage": {
+        "planned_product_count": 31,
+        "products_with_collected_material": 3,
+        "products_without_collected_material": 28,
+        "pending_candidate_count": 27,
+        "source_access_boundary_count": 6
+      }
+    },
+    "coverage_boundary": {
+      "planned_product_count": 31,
+      "products_with_collected_material": 3,
+      "products_without_collected_material": 28,
+      "pending_candidate_count": 27,
+      "source_access_boundary_count": 6
+    },
+    "coverage_assessment": {
+      "status": "limited",
+      "summary": "3个独立产品，只有Telegram含可观察的动态片段，其余为历史静态外观；可比较位置与表现形式，不能总结行业趋势、当前版本或精确动效规范",
+      "research_question": "通话中声音反馈如何与头像结合，哪种形式适合当前单人大头像界面？",
+      "questions": [
+        {
+          "id": "q-perimeter",
+          "question": "头像外沿有哪些可比较的声音状态表现？",
+          "material_ids": [
+            "mat-tg-active",
+            "mat-fb-active"
+          ],
+          "comparison_ids": [
+            "cmp-perimeter"
+          ],
+          "strategies": [
+            "半透明有机轮廓",
+            "高对比渐变光环"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "q-placement",
+          "question": "反馈应依附头像还是放在头像旁？",
+          "material_ids": [
+            "mat-tg-active",
+            "mat-wa-active",
+            "mat-fb-active"
+          ],
+          "comparison_ids": [
+            "cmp-placement"
+          ],
+          "strategies": [
+            "头像外沿反馈",
+            "卡片内头像旁独立声波"
+          ],
+          "status": "comparable"
+        }
+      ],
+      "gaps": [
+        {
+          "reason": "evidence_boundary",
+          "detail": "三例均为历史版本；仅Telegram视频可见形变，不能从现有素材确认声画同步、精确速度、音量映射与完整状态切换。",
+          "question_ids": [
+            "q-perimeter",
+            "q-placement"
+          ],
+          "source_attempt_ids": [
+            "tg-official",
+            "wa-beta",
+            "fb-official"
+          ]
+        },
+        {
+          "reason": "subscription_restricted",
+          "detail": "Mobbin分类及OCR检索可用，但公开详情有限，更多完整原图受Pro限制；没有购买或绕过订阅。",
+          "question_ids": [
+            "q-perimeter",
+            "q-placement"
+          ],
+          "source_attempt_ids": [
+            "mobbin-call",
+            "mobbin-ocr"
+          ]
+        },
+        {
+          "reason": "permission_restricted",
+          "detail": "Refero公开部分可见，更多结果显示登录/Pro要求；已查看Telegram详情但非目标声纹。",
+          "question_ids": [
+            "q-placement"
+          ],
+          "source_attempt_ids": [
+            "refero-voice"
+          ]
+        },
+        {
+          "reason": "semantic_rejected",
+          "detail": "Discord已下载完整通话图未出现清楚的目标声纹，上游服务器页面不匹配；X图源404。",
+          "question_ids": [
+            "q-perimeter"
+          ],
+          "source_attempt_ids": [
+            "discord-guide",
+            "discord-overlay",
+            "spaces-blog"
+          ]
+        },
+        {
+          "reason": "quality_rejected",
+          "detail": "Clubhouse历史图尺寸小且人脸文字模糊，发言环不可可靠辨识；仅保留文字线索。",
+          "question_ids": [
+            "q-perimeter"
+          ],
+          "source_attempt_ids": [
+            "club-article"
+          ]
+        },
+        {
+          "reason": "scope_imbalance",
+          "detail": "微信、Soul等国内候选未取得可核验目标声纹完整图；本轮不足以代表国内产品。",
+          "question_ids": [
+            "q-perimeter",
+            "q-placement"
+          ],
+          "source_attempt_ids": [
+            "wechat-guide"
+          ]
+        }
+      ],
+      "user_decision": {
+        "status": "not_required",
+        "research_question": "通话中声音反馈如何与头像结合，哪种形式适合当前单人大头像界面？",
+        "provenance": "not_required"
+      }
+    },
+    "generation": {
+      "mode": "formal",
+      "analysis_status": "provided",
+      "analysis_standard": "v2_agent_self_review",
+      "standard_acceptance": "not_assessed"
+    }
+  },
+  {
+    "case_id": "T10",
+    "slug": "incentive-four",
+    "original_report": "reports/incentive-mechanics-research-2026-11/07_expansion/phase1_archive/report.html",
+    "archive_report": "artifacts/incentive-four/report.html",
+    "material_records": 23,
+    "collected": 23,
+    "products_with_ui": 3,
+    "groups": 3,
+    "evidence_statistics": {
+      "sources": {
+        "attempted": 7,
+        "access_status": {
+          "accessible": 3,
+          "blocked": 0,
+          "empty": 4,
+          "error": 0,
+          "login_required": 0,
+          "paywall": 0,
+          "unknown": 0
+        },
+        "unknown_access": 7
+      },
+      "candidates": {
+        "accepted": 23,
+        "rejected": 70,
+        "not_reviewed": 0
+      },
+      "semantic_reviews": {
+        "accepted": 23,
+        "rejected": 0,
+        "not_reviewed": 0
+      },
+      "materials": {
+        "collected": 23,
+        "rejected": 0,
+        "pending": 0,
+        "needs_manual_capture": 0,
+        "unavailable": 0
+      },
+      "fallback": {
+        "resolved": 3,
+        "open": 1
+      },
+      "coverage": {
+        "planned_product_count": 4,
+        "products_with_collected_material": 3,
+        "products_without_collected_material": 1,
+        "pending_candidate_count": 0,
+        "source_access_boundary_count": 7
+      }
+    },
+    "coverage_boundary": {
+      "planned_product_count": 4,
+      "products_with_collected_material": 3,
+      "products_without_collected_material": 1,
+      "pending_candidate_count": 0,
+      "source_access_boundary_count": 7
+    },
+    "coverage_assessment": {
+      "status": "limited",
+      "summary": "可以比较投入、进度和兑现表达；支付宝缺少App画面，三产品也未覆盖真实付款后的完整领奖链路。结论作为机制与原型方向参考",
+      "research_question": "四种激励机制如何让用户理解投入、持续参与和奖励兑现，并可为直播平台增长提供哪些设计参考？",
+      "user_decision": {
+        "status": "not_required",
+        "research_question": "四种激励机制如何让用户理解投入、持续参与和奖励兑现，并可为直播平台增长提供哪些设计参考？",
+        "provenance": "not_required"
+      },
+      "questions": [
+        {
+          "id": "cov-entry",
+          "question": "入口如何表达奖励与开始动作？",
+          "material_ids": [
+            "mat-cap-bilibili-1099",
+            "mat-cap-pinduoduo-012",
+            "mat-cap-pinduoduo-283",
+            "mat-cap-weread-065"
+          ],
+          "comparison_ids": [
+            "cmp-entry"
+          ],
+          "strategies": [
+            "收藏入口",
+            "收益入口",
+            "权益入口"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "cov-cost",
+          "question": "用户能否估算付出和回报？",
+          "material_ids": [
+            "mat-cap-bilibili-1091",
+            "mat-cap-bilibili-1105",
+            "mat-cap-weread-128"
+          ],
+          "comparison_ids": [
+            "cmp-commit"
+          ],
+          "strategies": [
+            "单次付费与资源折抵",
+            "付费加双目标承诺"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "cov-progress",
+          "question": "过程反馈如何促成下一步？",
+          "material_ids": [
+            "mat-cap-bilibili-1095",
+            "mat-cap-pinduoduo-288",
+            "mat-cap-pinduoduo-293",
+            "mat-cap-pinduoduo-303",
+            "mat-cap-weread-133"
+          ],
+          "comparison_ids": [
+            "cmp-feedback"
+          ],
+          "strategies": [
+            "试玩转付费",
+            "差额与倒计时",
+            "双目标进度（免费档上下文）"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "cov-social",
+          "question": "尾段助力和兑换的真实剩余成本？",
+          "material_ids": [
+            "mat-cap-pinduoduo-304",
+            "mat-cap-pinduoduo-311",
+            "mat-cap-pinduoduo-314",
+            "mat-cap-pinduoduo-317"
+          ],
+          "comparison_ids": [
+            "cmp-remaining"
+          ],
+          "strategies": [
+            "金马转换",
+            "分享换抽奖"
+          ],
+          "status": "single_case"
+        },
+        {
+          "id": "cov-boundary",
+          "question": "怎样表达奖励兑现边界？",
+          "material_ids": [
+            "mat-cap-bilibili-1121",
+            "mat-cap-bilibili-1255",
+            "mat-cap-pinduoduo-282"
+          ],
+          "comparison_ids": [
+            "cmp-fulfilment"
+          ],
+          "strategies": [
+            "仓库发货教程",
+            "历史售后规则",
+            "待提现条件"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "cov-alipay",
+          "question": "碰碰街区实际成长、资源和兑换UI是什么？",
+          "material_ids": [],
+          "comparison_ids": [],
+          "strategies": [],
+          "status": "missing"
+        },
+        {
+          "id": "cov-result",
+          "question": "四案例真实付费后、成功/失败和奖励领取结果是什么？",
+          "material_ids": [],
+          "comparison_ids": [],
+          "strategies": [],
+          "status": "missing"
+        }
+      ],
+      "gaps": [
+        {
+          "reason": "discovery_insufficient",
+          "detail": "UI Notes 碰碰街区标签/OCR零目标结果；身价扩展结果均非目标；公开搜索多为同名线下街区。官方规则页可访问，当前App开放状态未核实。",
+          "question_ids": [
+            "cov-alipay"
+          ],
+          "source_attempt_ids": [
+            "alipay-ocr",
+            "alipay-pin"
+          ]
+        },
+        {
+          "reason": "evidence_boundary",
+          "detail": "未进行付款、邀请、提现或真机体验。试玩与免费档不冒充付费结果；未采到三产品完整成功/失败及履约链路。",
+          "question_ids": [
+            "cov-result",
+            "cov-boundary"
+          ],
+          "source_attempt_ids": []
+        },
+        {
+          "reason": "scope_imbalance",
+          "detail": "23张有效图分布8/11/0/4；微信读书仅1张明确付费档详情，不能以免费档补足付费进度。",
+          "question_ids": [
+            "cov-progress",
+            "cov-alipay",
+            "cov-result"
+          ],
+          "source_attempt_ids": []
+        }
+      ]
+    },
+    "generation": {
+      "mode": "formal",
+      "analysis_status": "provided",
+      "analysis_standard": "v2_agent_self_review",
+      "standard_acceptance": "not_assessed"
+    }
+  },
+  {
+    "case_id": "T10",
+    "slug": "incentive-thirty",
+    "original_report": "reports/incentive-mechanics-research-2026-11/05_visual_report/report.html",
+    "archive_report": "artifacts/incentive-thirty/report.html",
+    "material_records": 103,
+    "collected": 103,
+    "products_with_ui": 13,
+    "groups": 21,
+    "evidence_statistics": {
+      "retained_round": {
+        "sources": {
+          "attempted": 7,
+          "access_status": {
+            "accessible": 3,
+            "blocked": 0,
+            "empty": 4,
+            "error": 0,
+            "login_required": 0,
+            "paywall": 0,
+            "unknown": 0
+          },
+          "unknown_access": 7
+        },
+        "candidates": {
+          "accepted": 23,
+          "rejected": 70,
+          "not_reviewed": 0
+        },
+        "semantic_reviews": {
+          "accepted": 23,
+          "rejected": 0,
+          "not_reviewed": 0
+        },
+        "materials": {
+          "collected": 23,
+          "rejected": 0,
+          "pending": 0,
+          "needs_manual_capture": 0,
+          "unavailable": 0
+        },
+        "fallback": {
+          "resolved": 3,
+          "open": 1
+        },
+        "coverage": {
+          "planned_product_count": 4,
+          "products_with_collected_material": 3,
+          "products_without_collected_material": 1,
+          "pending_candidate_count": 0,
+          "source_access_boundary_count": 7
+        }
+      },
+      "expansion": {
+        "cases": 30,
+        "types": 8,
+        "apps": 15,
+        "cases_with_ui": 21,
+        "text_only_cases": 9,
+        "valid_materials": 103,
+        "retained_materials": 23,
+        "new_valid_materials": 80,
+        "deep_cases": 10,
+        "apps_with_ui": 13,
+        "apps_without_ui": 2,
+        "discovered_unique_urls": 882,
+        "discovery_status": {
+          "not_reviewed": 802,
+          "accepted": 80
+        },
+        "raw_expansion_captures": 240,
+        "formal_batches": [
+          45,
+          35
+        ],
+        "expansion_source_access": {
+          "accessible": 48,
+          "empty": 11
+        }
+      },
+      "fallback": {
+        "resolved": 13,
+        "open": 2
+      }
+    },
+    "coverage_boundary": "小样本方向参考：核心问题可跨App比较；30是具体玩法目录数，不是30条完整实测闭环。公益与直播类缺有效单屏，最终兑现证据普遍不足。",
+    "coverage_assessment": {
+      "status": "limited",
+      "summary": "小样本方向参考：核心问题可跨App比较；30是具体玩法目录数，不是30条完整实测闭环。公益与直播类缺有效单屏，最终兑现证据普遍不足。",
+      "research_question": "主流App如何用目标、资源和反馈组织持续参与，用户投入与奖励兑现有什么差距，哪些机制可迁移到直播内容平台？",
+      "questions": [
+        {
+          "id": "coverage-cmp-cost",
+          "question": "付费承诺与随机回报",
+          "material_ids": [
+            "mat-cap-bilibili-1099",
+            "mat-cap-bilibili-1121",
+            "mat-cap-bilibili-1091",
+            "mat-cap-bilibili-1092",
+            "mat-cap-bilibili-1095",
+            "mat-cap-bilibili-1104",
+            "mat-cap-bilibili-1105",
+            "mat-cap-bilibili-1255",
+            "mat-cap-weread-065",
+            "mat-cap-weread-127",
+            "mat-cap-weread-128",
+            "mat-cap-weread-133",
+            "mat-cap-e-725846299791652468",
+            "mat-cap-e-172067556476438113",
+            "mat-cap-e-799631990485948157",
+            "mat-cap-e-011387169108563051",
+            "mat-cap-e-214305107204778164",
+            "mat-cap-e-223724022809837214"
+          ],
+          "comparison_ids": [
+            "cmp-cost"
+          ],
+          "strategies": [
+            "魔力赏按次买随机商品；微信读书先付费再达成双目标；Keep购买套餐后还需完赛。",
+            "付款、过程达标、奖励可用是不同节点，三者不可互相替代。"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "coverage-cmp-cash",
+          "question": "活动余额与外部到账",
+          "material_ids": [
+            "mat-cap-pinduoduo-012",
+            "mat-cap-pinduoduo-283",
+            "mat-cap-pinduoduo-282",
+            "mat-cap-pinduoduo-288",
+            "mat-cap-pinduoduo-290",
+            "mat-cap-pinduoduo-293",
+            "mat-cap-pinduoduo-303",
+            "mat-cap-pinduoduo-304",
+            "mat-cap-pinduoduo-311",
+            "mat-cap-pinduoduo-314",
+            "mat-cap-pinduoduo-317",
+            "mat-cap-e-393624643266803877",
+            "mat-cap-e-485922382759773739",
+            "mat-cap-e-765303842177524813",
+            "mat-cap-e-328130549440124788",
+            "mat-cap-e-426225806695030533",
+            "mat-cap-e-278351942289568742",
+            "mat-cap-e-684209780081001437",
+            "mat-cap-e-197286440014189463",
+            "mat-cap-e-585873682508711961",
+            "mat-cap-e-774894738880607818",
+            "mat-cap-e-342277596354107833",
+            "mat-cap-e-769622466769302177"
+          ],
+          "comparison_ids": [
+            "cmp-cash"
+          ],
+          "strategies": [
+            "现金大转盘尾段换资源单位；每日抽提现包含实付满3元条件。",
+            "快手快乐豆与抵用金分开，云贝兑换仍需额外付款。"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "coverage-cmp-growth",
+          "question": "养成主线与资源支线",
+          "material_ids": [
+            "mat-cap-e-630317431513634990",
+            "mat-cap-e-800927863272391162",
+            "mat-cap-e-754833152442314048",
+            "mat-cap-e-456451137962294096",
+            "mat-cap-e-346465352148139566",
+            "mat-cap-e-733157345801263629",
+            "mat-cap-e-791975894458521360",
+            "mat-cap-e-395561410067827628",
+            "mat-cap-e-283007931189188214",
+            "mat-cap-e-070177501266757180",
+            "mat-cap-e-467195471276464806",
+            "mat-cap-e-151000843762744610",
+            "mat-cap-e-057553133598993774",
+            "mat-cap-e-622180888899656285",
+            "mat-cap-e-736768417622191834",
+            "mat-cap-e-724253759496169324",
+            "mat-cap-e-161349539884467274",
+            "mat-cap-e-296275309055096140",
+            "mat-cap-e-908930267668929090",
+            "mat-cap-e-397207813272160563",
+            "mat-cap-e-089122147851518805",
+            "mat-cap-e-583436064649454327",
+            "mat-cap-e-489654179240041306",
+            "mat-cap-e-331185048613811355",
+            "mat-cap-e-088262221261398071",
+            "mat-cap-e-136893498420048329",
+            "mat-cap-e-682983459395622981",
+            "mat-cap-e-631330655348754550",
+            "mat-cap-e-683618950827062875",
+            "mat-cap-e-408610969179115137",
+            "mat-cap-e-767464658460425524",
+            "mat-cap-e-078558975538199570"
+          ],
+          "comparison_ids": [
+            "cmp-growth"
+          ],
+          "strategies": [
+            "京东与美团有成长和资源回补；饿了么通过背包区分道具和兑换券。",
+            "淘宝目前仅目标分配和教程，多多果园仅兑换段，不能拿它们补齐其他App的全程。",
+            "团团赚用共同货币连接多个活动，带来第二层成本解释。"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "coverage-cmp-commit",
+          "question": "连续目标、短目标与恢复",
+          "material_ids": [
+            "mat-cap-e-983914499389551776",
+            "mat-cap-e-070413364668104182",
+            "mat-cap-e-750550673642524074",
+            "mat-cap-e-088891422866881936",
+            "mat-cap-e-990280411255226204",
+            "mat-cap-e-580703085781996575",
+            "mat-cap-e-957948714756741919",
+            "mat-cap-e-321320501321817827",
+            "mat-cap-e-460577101672550253",
+            "mat-cap-e-166925106692886568",
+            "mat-cap-weread-065",
+            "mat-cap-weread-127",
+            "mat-cap-weread-128",
+            "mat-cap-weread-133"
+          ],
+          "comparison_ids": [
+            "cmp-commit"
+          ],
+          "strategies": [
+            "多邻国多日连胜自选周期并有冻结；每日特别任务按单元量完成。",
+            "番茄回归挑战明确每日15分钟×7；微信读书同时约束有效日和总时长。"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "coverage-cmp-points",
+          "question": "任务资源与使用出口",
+          "material_ids": [
+            "mat-cap-e-275369473192736604",
+            "mat-cap-e-124871798419503983",
+            "mat-cap-e-446663150538955272",
+            "mat-cap-e-507030551027552566",
+            "mat-cap-e-505426740584032166",
+            "mat-cap-e-027950558806081107",
+            "mat-cap-e-197286440014189463",
+            "mat-cap-e-585873682508711961",
+            "mat-cap-e-774894738880607818",
+            "mat-cap-e-342277596354107833",
+            "mat-cap-e-769622466769302177",
+            "mat-cap-e-305162391674252427",
+            "mat-cap-e-161893592917148779",
+            "mat-cap-e-793059803768377302",
+            "mat-cap-e-426225806695030533",
+            "mat-cap-e-278351942289568742",
+            "mat-cap-e-684209780081001437",
+            "mat-cap-e-682983459395622981",
+            "mat-cap-e-631330655348754550",
+            "mat-cap-e-683618950827062875",
+            "mat-cap-e-408610969179115137",
+            "mat-cap-e-767464658460425524",
+            "mat-cap-e-078558975538199570"
+          ],
+          "comparison_ids": [
+            "cmp-points"
+          ],
+          "strategies": [
+            "淘金币将孵化角色与购物抵扣相连；云贝和小团币有具体兑换入口。",
+            "QQ音乐把收藏关注、累计目标和补签组合；快手有定时开箱。"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "coverage-cmp-identity",
+          "question": "身份展示与可用权益",
+          "material_ids": [
+            "mat-cap-e-317044316013883374",
+            "mat-cap-e-426272514191566494",
+            "mat-cap-e-043099642595752426",
+            "mat-cap-e-114795803585260993",
+            "mat-cap-e-191420574276798952",
+            "mat-cap-e-559486009198334489",
+            "mat-cap-e-226669442194422887",
+            "mat-cap-e-511063038697214871",
+            "mat-cap-e-075001292398949795",
+            "mat-cap-e-589559949577603691",
+            "mat-cap-e-488890440575690092"
+          ],
+          "comparison_ids": [
+            "cmp-identity"
+          ],
+          "strategies": [
+            "淘宝把长期里程碑与好友排行相连；QQ音乐把S4身份放到分享卡片。",
+            "快手展示当前成长值和未来权益；未来档位不等于已获得。"
+          ],
+          "status": "comparable"
+        }
+      ],
+      "gaps": [
+        {
+          "reason": "evidence_boundary",
+          "detail": "所有页面按研究重建顺序，不是连续实测；没有研究者本人付款、到账、发货或收货。",
+          "question_ids": [
+            "coverage-cmp-cost",
+            "coverage-cmp-cash",
+            "coverage-cmp-growth",
+            "coverage-cmp-commit",
+            "coverage-cmp-points",
+            "coverage-cmp-identity"
+          ],
+          "source_attempt_ids": []
+        },
+        {
+          "reason": "discovery_insufficient",
+          "detail": "支付宝公益、2025五福、碰碰街区、两类直播抽奖、淘宝历史抽装扮和京东历史种豆共9案无合格App单屏；有的只能读取官方搜索索引。",
+          "question_ids": [
+            "coverage-cmp-growth",
+            "coverage-cmp-cash"
+          ],
+          "source_attempt_ids": []
+        },
+        {
+          "reason": "pending_review",
+          "detail": "扩展发现882个唯一来源URL，正式分批审核80个选定单屏；其余未完成统一准入，不计有效材料。不是来源耗尽。",
+          "question_ids": [
+            "coverage-cmp-growth",
+            "coverage-cmp-points"
+          ],
+          "source_attempt_ids": []
+        }
+      ],
+      "user_decision": {
+        "status": "not_required",
+        "research_question": "主流App如何用目标、资源和反馈组织持续参与，用户投入与奖励兑现有什么差距，哪些机制可迁移到直播内容平台？",
+        "provenance": "not_required"
+      }
+    },
+    "generation": {
+      "mode": "formal",
+      "analysis_status": "provided",
+      "analysis_standard": "v2_agent_self_review",
+      "standard_acceptance": "not_assessed"
+    }
+  },
+  {
+    "case_id": "T10",
+    "slug": "paid-play-v2",
+    "original_report": "reports/paid-play-mechanics-research-v2-2026-11/report/report.html",
+    "archive_report": "artifacts/paid-play-v2/report.html",
+    "material_records": 45,
+    "collected": 45,
+    "products_with_ui": 11,
+    "groups": 12,
+    "evidence_statistics": {
+      "paid_v2": {
+        "cases": 12,
+        "gameplay_cases": 11,
+        "reference_cases": 1,
+        "types": 8,
+        "apps": 11,
+        "materials": 45,
+        "new": {
+          "downloaded": 67,
+          "formal_review": 35,
+          "semantic_accepted": 22,
+          "semantic_rejected": 13,
+          "not_formally_reviewed": 32,
+          "discovery": {
+            "not_reviewed": 435,
+            "rejected": 13,
+            "accepted": 22
+          }
+        },
+        "retained": 23,
+        "source_attempts": 29,
+        "source_access": {
+          "accessible": 24,
+          "empty": 5
+        }
+      }
+    },
+    "coverage_boundary": null,
+    "coverage_assessment": {
+      "status": "limited",
+      "summary": "小样本方向参考：跨产品可比较参与成本与付费关系；免费进度战令只有一个产品，且所有案例欠缺当前实测和实际履约。",
+      "research_question": "类似魔力赏的玩法参与人数少时，哪些付费关联机制可以降低首次参与负担，付费与回报的关系应如何解释？",
+      "questions": [
+        {
+          "id": "coverage-cmp-start",
+          "question": "先参与再付费，需要真实进度和可用回报",
+          "material_ids": [
+            "mat-cap-v2-hok-179",
+            "mat-cap-v2-hok-173",
+            "mat-cap-weread-065",
+            "mat-cap-weread-127",
+            "mat-cap-weread-128",
+            "mat-cap-weread-133",
+            "mat-cap-e-725846299791652468",
+            "mat-cap-e-172067556476438113",
+            "mat-cap-e-799631990485948157",
+            "mat-cap-e-011387169108563051",
+            "mat-cap-e-214305107204778164",
+            "mat-cap-e-223724022809837214",
+            "mat-cap-e-197286440014189463",
+            "mat-cap-e-585873682508711961",
+            "mat-cap-e-774894738880607818",
+            "mat-cap-e-342277596354107833",
+            "mat-cap-e-769622466769302177",
+            "mat-cap-bilibili-1099",
+            "mat-cap-bilibili-1121",
+            "mat-cap-bilibili-1091",
+            "mat-cap-bilibili-1092",
+            "mat-cap-bilibili-1095",
+            "mat-cap-bilibili-1104",
+            "mat-cap-bilibili-1105",
+            "mat-cap-bilibili-1255"
+          ],
+          "comparison_ids": [
+            "cmp-start"
+          ],
+          "strategies": [
+            "战令以免费精英任务和阶段奖励建立进度，付费进阶继承既有等级；现有两图只支持任务与奖励，进阶规则由官方正文补充。",
+            "微信读书把免费21天与5元30天档并列，但付费档还要29有效日与30小时；Keep39/69元套餐还需一次完成1.999km。低标价不等于低任务成本。",
+            "网易云音乐先做内容任务攒云贝，但29云贝只抵10元，仍需59元；魔力赏免费试玩结果只是模拟，没有真实奖励资格。"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "coverage-cmp-value",
+          "question": "固定回报先解释总成本，再安排后续参与",
+          "material_ids": [
+            "mat-cap-v2-886339833292974972",
+            "mat-cap-v2-337808448577266085",
+            "mat-cap-v2-751456392092438650",
+            "mat-cap-v2-644186236914783165",
+            "mat-cap-v2-606224753861993936",
+            "mat-cap-v2-904512080117126311",
+            "mat-cap-v2-359360131470905766",
+            "mat-cap-v2-637320987635051381"
+          ],
+          "comparison_ids": [
+            "cmp-value"
+          ],
+          "strategies": [
+            "拼多多月卡将价格、周期券包和每日/每月权益并置，日后仍需领取与满足使用条件；退出弹窗的福利未使用不表示权益已授予。",
+            "商品拼单提供已有团和直接拼成，减少先找人的步骤；两图缺成团结果，不能证实拼单成功或无需等待。",
+            "QQ音乐3元数字专辑直接说明永久播放下载与充值门槛。这是普通购买对照，没有证据支持集卡、抽奖或等级。"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "coverage-cmp-qualification",
+          "question": "成长、身份和奖池透明度服务不同人群",
+          "material_ids": [
+            "mat-cap-v2-827459166228381351",
+            "mat-cap-v2-188422453819431970",
+            "mat-cap-v2-786662072870337125",
+            "mat-cap-v2-258538699301821050",
+            "mat-cap-v2-364168617451619714",
+            "mat-cap-v2-928681913505175919",
+            "mat-cap-v2-419498924255357842",
+            "mat-cap-v2-566132439265397235",
+            "mat-cap-v2-896307616906977976",
+            "mat-cap-v2-263274647792728885",
+            "mat-cap-v2-553999304288883728",
+            "mat-cap-v2-015779806746175430"
+          ],
+          "comparison_ids": [
+            "cmp-qualification"
+          ],
+          "strategies": [
+            "饿了么消费4单升级的提示和权益预览把已有消费连接到等级；免单页是未解锁的资格说明。淘宝历史1000分门槛解锁低价购买88VIP，仍需支付。",
+            "斗鱼先展示家园与留言，再确认送办卡6鱼翅成为粉丝；价值依赖内容关系，6鱼翅的最低实际充值支出未知。",
+            "千岛将剩余奖品数量、比例和多档价格置于购买前，同时还有6件包邮条件；透明奖池可以帮助理解，不能证明更多人愿意开始。"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "coverage-cmp-random",
+          "question": "魔力赏与千岛都需要把尝试价格和履约条件连起来",
+          "material_ids": [
+            "mat-cap-bilibili-1099",
+            "mat-cap-bilibili-1121",
+            "mat-cap-bilibili-1091",
+            "mat-cap-bilibili-1092",
+            "mat-cap-bilibili-1095",
+            "mat-cap-bilibili-1104",
+            "mat-cap-bilibili-1105",
+            "mat-cap-bilibili-1255",
+            "mat-cap-v2-263274647792728885",
+            "mat-cap-v2-553999304288883728",
+            "mat-cap-v2-015779806746175430"
+          ],
+          "comparison_ids": [
+            "cmp-random"
+          ],
+          "strategies": [
+            "魔力赏20元单发与100元五发属于一个奖池；3元新人确认属于另一个10元池，并有27魔晶抵7元，不能合成统一首抽价。",
+            "千岛示例9.9元单抽、112/115剩余奖品与6件包邮同时构成决策条件；低单抽价不等于最低履约总成本。",
+            "两案均没有实际付款、抽取、仓库与收货闭环；不知道当前用户对概率、主题或发货哪一项犹豫。"
+          ],
+          "status": "comparable"
+        }
+      ],
+      "gaps": [
+        {
+          "reason": "evidence_boundary",
+          "detail": "战令双轨支付UI、所有案例实际付款和履约缺失；用户现状无截图和漏斗。结论仅用于选择实验方向。",
+          "question_ids": [
+            "coverage-cmp-start",
+            "coverage-cmp-value",
+            "coverage-cmp-qualification",
+            "coverage-cmp-random"
+          ],
+          "source_attempt_ids": []
+        },
+        {
+          "reason": "pending_review",
+          "detail": "广泛发现中大部分未做正式准入；按增量收敛，不表示网站耗尽。",
+          "question_ids": [
+            "coverage-cmp-start",
+            "coverage-cmp-value"
+          ],
+          "source_attempt_ids": []
+        }
+      ],
+      "user_decision": {
+        "status": "not_required",
+        "research_question": "类似魔力赏的玩法参与人数少时，哪些付费关联机制可以降低首次参与负担，付费与回报的关系应如何解释？",
+        "provenance": "not_required"
+      }
+    },
+    "generation": {
+      "mode": "formal",
+      "analysis_status": "provided",
+      "analysis_standard": "v2_agent_self_review",
+      "standard_acceptance": "not_assessed"
+    }
+  },
+  {
+    "case_id": "T11",
+    "slug": "blind-box",
+    "original_report": "reports/blind-box-20261120/final/report.html",
+    "archive_report": "artifacts/blind-box/report.html",
+    "material_records": 15,
+    "collected": 15,
+    "products_with_ui": 13,
+    "groups": 5,
+    "evidence_statistics": {
+      "sources": {
+        "attempted": 13,
+        "access_status": {
+          "accessible": 11,
+          "blocked": 0,
+          "empty": 2,
+          "error": 0,
+          "login_required": 0,
+          "paywall": 0,
+          "unknown": 0
+        },
+        "unknown_access": 13
+      },
+      "candidates": {
+        "accepted": 30,
+        "rejected": 0,
+        "not_reviewed": 260
+      },
+      "semantic_reviews": {
+        "accepted": 15,
+        "rejected": 15,
+        "not_reviewed": 0
+      },
+      "materials": {
+        "collected": 15,
+        "rejected": 15,
+        "pending": 0,
+        "needs_manual_capture": 0,
+        "unavailable": 0
+      },
+      "fallback": {
+        "resolved": 13,
+        "open": 43
+      },
+      "coverage": {
+        "planned_product_count": 56,
+        "products_with_collected_material": 13,
+        "products_without_collected_material": 43,
+        "pending_candidate_count": 260,
+        "source_access_boundary_count": 13
+      }
+    },
+    "coverage_boundary": {
+      "planned_product_count": 56,
+      "products_with_collected_material": 13,
+      "products_without_collected_material": 43,
+      "pending_candidate_count": 260,
+      "source_access_boundary_count": 13
+    },
+    "coverage_assessment": {
+      "status": "limited",
+      "summary": "核心界面决策可作横向比较，但全部采用历史图，揭晓只覆盖试玩；作为设计方向参考",
+      "research_question": "抽盲盒界面如何组织参与资源、奖池、开盒动作与试玩结果，分别有哪些可借鉴的做法？",
+      "questions": [
+        {
+          "id": "q-eligibility",
+          "question": "参与门槛与开盒资源如何设计？",
+          "material_ids": [
+            "mat-cap-596038497196870149",
+            "mat-cap-609035090938714917",
+            "mat-cap-350055171981080933"
+          ],
+          "comparison_ids": [
+            "cmp-eligibility"
+          ],
+          "strategies": [
+            "天猫把任务换钥匙放在九盒阵列下；好好住明确显示积分与今日次数；奶酪单词将每日领券放入售货机场景。",
+            "三者共同呈现抽取资源，但资源获取路径和单次成本的明确程度不同。"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "q-pool",
+          "question": "奖池、稀有度与抽取次数如何设计？",
+          "material_ids": [
+            "mat-cap-483371909270398931",
+            "mat-cap-563027853368495605",
+            "mat-cap-739532935993928825",
+            "mat-cap-341461039796695170"
+          ],
+          "comparison_ids": [
+            "cmp-pool"
+          ],
+          "strategies": [
+            "哔哩哔哩、网易云音乐强调奖品卡片稀有度和单抽/连抽；赛博赏额外用文字区分类别与单品概率；Soul奖励为虚拟礼物，显示Soul币。",
+            "连抽“不重”、稀有度标签、概率数值分别回答不同问题，不能互相替代。"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "q-action",
+          "question": "开盒主操作与场景包装如何设计？",
+          "material_ids": [
+            "mat-cap-021457829662807742",
+            "mat-cap-672093234706703714",
+            "mat-cap-021261584158716863"
+          ],
+          "comparison_ids": [
+            "cmp-action"
+          ],
+          "strategies": [
+            "酷狗音乐用单个立体盒和摇一摇提示；盯潮用盒型栏切换主题；叮当魔盒用礼盒台和大按钮承接当前盒型。",
+            "酷狗和盯潮能看到奖池相关入口；叮当魔盒用较多装饰和辅助入口竞争注意力。"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "q-confirm",
+          "question": "选盒与拆盒确认如何设计？",
+          "material_ids": [
+            "mat-cap-684704686144702575",
+            "mat-cap-799404747503035698",
+            "mat-cap-222774806755619274"
+          ],
+          "comparison_ids": [
+            "cmp-confirm"
+          ],
+          "strategies": [
+            "微店先提供编号盒，再在购买弹层复现盒图；京东金融是单盒拆开弹层，不展示重新挑选。",
+            "微店两图来自不同主题，可比较同一App的选盒与确认模板，但不能据此还原一次连续操作；京东金融只支持拆开层比较。"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "q-trial",
+          "question": "试抽揭晓与下一步如何设计？",
+          "material_ids": [
+            "mat-cap-469696594149400115",
+            "mat-cap-216667064129365208"
+          ],
+          "comparison_ids": [
+            "cmp-trial"
+          ],
+          "strategies": [
+            "得物直接写明试玩结果仅供展示，并提供两档正式抽取价格；网易云通过玩把真的29元暗示当前为试玩。",
+            "两者都让具体奖品成为中心，但试玩身份的显式程度不同。"
+          ],
+          "status": "comparable"
+        }
+      ],
+      "gaps": [
+        {
+          "reason": "evidence_boundary",
+          "detail": "所有纳入画面为2022—2024年历史版本；只能比较可见设计，不能认定当前仍在线。",
+          "question_ids": [
+            "q-eligibility",
+            "q-pool",
+            "q-action",
+            "q-confirm",
+            "q-trial"
+          ],
+          "source_attempt_ids": [
+            "uin-ai-1",
+            "uin-ai-2",
+            "uin-ai-3",
+            "uin-ai-4",
+            "uin-ai-5",
+            "uin-ai-6"
+          ]
+        },
+        {
+          "reason": "evidence_boundary",
+          "detail": "结果仅为试玩；未验证实际奖励和履约，也未验证动效和真实概率。",
+          "question_ids": [
+            "q-trial",
+            "q-action",
+            "q-pool"
+          ],
+          "source_attempt_ids": [
+            "uin-ai-6"
+          ]
+        },
+        {
+          "reason": "pending_review",
+          "detail": "290条发现记录中260条未进入本轮原图审核；没有把未审核候选当作有效覆盖。",
+          "question_ids": [
+            "q-eligibility",
+            "q-pool",
+            "q-action",
+            "q-confirm",
+            "q-trial"
+          ],
+          "source_attempt_ids": [
+            "uin-ocr-1",
+            "uin-ocr-2",
+            "uin-ocr-3",
+            "uin-ocr-4",
+            "uin-pop-ai-1"
+          ]
+        },
+        {
+          "reason": "discovery_insufficient",
+          "detail": "泡泡玛特自身App未取得合格单屏；App检索0，其他App中的品牌商品予以排除。",
+          "question_ids": [
+            "q-action",
+            "q-confirm"
+          ],
+          "source_attempt_ids": [
+            "uin-pop-app-empty",
+            "uin-pop-ai-1"
+          ]
+        }
+      ],
+      "user_decision": {
+        "status": "not_required",
+        "provenance": "not_required",
+        "research_question": "抽盲盒界面如何组织参与资源、奖池、开盒动作与试玩结果，分别有哪些可借鉴的做法？"
+      }
+    },
+    "generation": {
+      "mode": "formal",
+      "analysis_status": "provided",
+      "analysis_standard": "v2_agent_self_review",
+      "standard_acceptance": "not_assessed"
+    }
+  }
+]
