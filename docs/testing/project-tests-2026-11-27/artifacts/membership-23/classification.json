@@ -1,0 +1,492 @@
+{
+  "classification_status": "ready",
+  "classification_dimension": "用户在会员页的主要任务",
+  "classification_reason": "先按截图可见会员状态区分已开通、到期与开通，再区分解释权益和选择方案；同一截图只入一组。",
+  "groups": [
+    {
+      "id": "current",
+      "name": "已开通会员与权益",
+      "reason": "可见会员身份和有效期，图库拍摄月份与有效期可支持当时已开通；保留兼有续费套餐的完整会员页。",
+      "material_ids": [
+        "mat-cap-578921361371688919",
+        "mat-cap-040854381400563723",
+        "mat-cap-566977600231927280",
+        "mat-cap-040365834092619662",
+        "mat-cap-370300535498245991",
+        "mat-cap-942073452659481649"
+      ],
+      "asset_ids": [
+        "mat-cap-578921361371688919",
+        "mat-cap-040854381400563723",
+        "mat-cap-566977600231927280",
+        "mat-cap-040365834092619662",
+        "mat-cap-370300535498245991",
+        "mat-cap-942073452659481649"
+      ],
+      "audit": {
+        "inclusion_criteria": "可见会员身份和有效期，图库拍摄月份与有效期可支持当时已开通；保留兼有续费套餐的完整会员页。",
+        "shared_mechanism": "用当前身份或有效期卡连接续费、权益与服务入口。",
+        "adjacent_difference": "本组有已开通证据；明确已过期或仅显示无法判断的到期日进入到期与续费组。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-578921361371688919",
+            "reason": "PLUS年卡、2024-10-25到期、累计已省3.79元和立即续费同处首屏；下接十项权益入口。"
+          },
+          {
+            "material_id": "mat-cap-040854381400563723",
+            "reason": "顶部显示会员到期日2023.11.07；会员卡可横向切换；下方分为特权上新、优惠专区、黑胶VIP曲库。"
+          },
+          {
+            "material_id": "mat-cap-566977600231927280",
+            "reason": "顶部豪华绿钻卡显示2022/11/24到期；连续包月、季、年三档平排；底部显示已省3元与立即续费。"
+          },
+          {
+            "material_id": "mat-cap-040365834092619662",
+            "reason": "YOUKU VIP大卡显示2023-02-01到期；续费入口在卡下；卡券包、积分、联盟会员与四项视频特权分区显示。"
+          },
+          {
+            "material_id": "mat-cap-370300535498245991",
+            "reason": "头像下显示会员有效期2023-08-08；三档套餐包含首月1元、首季18元与首年88元；兑换入口与装扮权益继续下排。"
+          },
+          {
+            "material_id": "mat-cap-942073452659481649",
+            "reason": "蓝色VIP卡显示昵称、VIP标识和2022-10-27有效期；立即续费内嵌卡片；下方用七项图标与权益说明展示服务。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "renew",
+      "name": "到期信息与续费",
+      "reason": "明确已过期，或以到期日和续费动作为主要参考点；日期无法判断者独立标注状态待确认。",
+      "material_ids": [
+        "mat-cap-788469536634025074",
+        "mat-cap-042194361234932874",
+        "mat-cap-972949550063194704",
+        "mat-cap-873441457423585314"
+      ],
+      "asset_ids": [
+        "mat-cap-788469536634025074",
+        "mat-cap-042194361234932874",
+        "mat-cap-972949550063194704",
+        "mat-cap-873441457423585314"
+      ],
+      "audit": {
+        "inclusion_criteria": "明确已过期，或以到期日和续费动作为主要参考点；日期无法判断者独立标注状态待确认。",
+        "shared_mechanism": "到期信息与续费动作相邻，继续用内容、统计或券包说明付费价值。",
+        "adjacent_difference": "与已开通组的区别是已过期或状态不能确认；与开通介绍组相比保留历史身份或到期线索。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-788469536634025074",
+            "reason": "FUN会员卡明确写已过期并提供立即续费；其下有每日书卡、电影券礼包与会员专享内容。"
+          },
+          {
+            "material_id": "mat-cap-042194361234932874",
+            "reason": "顶部电子书VIP卡明确标注已过期，列出阅读统计；连续包年、包月、月度会员三档价格；底部提供续费管理。"
+          },
+          {
+            "material_id": "mat-cap-972949550063194704",
+            "reason": "账号区明确写大会员已过期；大会员与超级大会员可切换；包年、包季、包月平排；确认支付按钮下有协议勾选。"
+          },
+          {
+            "material_id": "mat-cap-873441457423585314",
+            "reason": "顶部宝宝树会员卡显示2024-01-25到期与立即续费，累计已省0元；下方是1分购、每月通用券与品牌券。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "benefits",
+      "name": "权益介绍与开通",
+      "reason": "未开通且主体以能力、权益差异、券包或会员中心权益为主；套餐面板保留背景会员权益。",
+      "material_ids": [
+        "mat-cap-287114310273746695",
+        "mat-cap-996305452283885245",
+        "mat-cap-590479239619655937",
+        "mat-cap-899099915703120197",
+        "mat-cap-347509350211350322"
+      ],
+      "asset_ids": [
+        "mat-cap-287114310273746695",
+        "mat-cap-996305452283885245",
+        "mat-cap-590479239619655937",
+        "mat-cap-899099915703120197",
+        "mat-cap-347509350211350322"
+      ],
+      "audit": {
+        "inclusion_criteria": "未开通且主体以能力、权益差异、券包或会员中心权益为主；套餐面板保留背景会员权益。",
+        "shared_mechanism": "先解释付费后能得到什么，再连接开通或选择套餐。",
+        "adjacent_difference": "本组重点是权益价值的表达；下一组重点比较周期、共享范围、试用和买断选择。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-287114310273746695",
+            "reason": "顶部写您还不是文库会员；紧接会员尊享20+权益、十二亿文档与AI创作等图标；按钮文案为立即续费会员。"
+          },
+          {
+            "material_id": "mat-cap-996305452283885245",
+            "reason": "标题为开通30天会员赚钱快人一步；四项权益用会员与非会员列对比；底部固定199元立即开通。"
+          },
+          {
+            "material_id": "mat-cap-590479239619655937",
+            "reason": "黑金卡显示账号与立即开通；视频解析、试卷考点分析、经典好课等图标在卡内；卡下列1月、2月、3月价格。"
+          },
+          {
+            "material_id": "mat-cap-899099915703120197",
+            "reason": "会员中心背景列七项权益与预计省1025元；会员套餐底部面板列连续包年、连续包月和年卡；绿色按钮确认开通。"
+          },
+          {
+            "material_id": "mat-cap-347509350211350322",
+            "reason": "小象省钱卡顶部写最高省75元；多张券按门槛与品类排列；35元立即开通位于券区之后，下接常见问题。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plans",
+      "name": "套餐选择与试用",
+      "reason": "主体为周期、买断、共享人数或试用入口；完整试用邀请页作为选择前一步单独标注。",
+      "material_ids": [
+        "mat-cap-680114288427454538",
+        "mat-cap-044656912077430598",
+        "mat-cap-025661990549928905",
+        "mat-cap-836109930147753079",
+        "mat-cap-604630465613913446",
+        "mat-cap-580663546341769059",
+        "mat-cap-230810886661787996",
+        "mat-cap-target"
+      ],
+      "asset_ids": [
+        "mat-cap-680114288427454538",
+        "mat-cap-044656912077430598",
+        "mat-cap-025661990549928905",
+        "mat-cap-836109930147753079",
+        "mat-cap-604630465613913446",
+        "mat-cap-580663546341769059",
+        "mat-cap-230810886661787996",
+        "mat-cap-target"
+      ],
+      "audit": {
+        "inclusion_criteria": "主体为周期、买断、共享人数或试用入口；完整试用邀请页作为选择前一步单独标注。",
+        "shared_mechanism": "通过方案卡、价格、适用范围和试用条件形成开通前决策。",
+        "adjacent_difference": "与权益介绍组相比，本组以方案间差异或进入试用为主要动作；试用邀请不是试用中状态。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-680114288427454538",
+            "reason": "阿里巴巴会员店上弹出两列月卡与年卡对比；专享红包、PLUS价与运费券逐行列出；底部99元开通一年。"
+          },
+          {
+            "material_id": "mat-cap-044656912077430598",
+            "reason": "米花VIP显示预计省120元每月；优惠券金额与可用店铺置前；月卡和季卡选择位于中段；下方继续展示VIP可用店家。"
+          },
+          {
+            "material_id": "mat-cap-025661990549928905",
+            "reason": "OffScreen Pro展示时间轴、数据与每日洞察；月度6元、前7天免费后每年30元、终身68元三档平排；底部继续按钮。"
+          },
+          {
+            "material_id": "mat-cap-836109930147753079",
+            "reason": "StressWatch顶部插画与专业版标题；终身168元与年度98元卡片并排；下方有推荐背书、立即解锁与恢复购买。"
+          },
+          {
+            "material_id": "mat-cap-604630465613913446",
+            "reason": "喝水羊驼展示健康挑战插画；一次付费终身88元和按年3天免费后68元两个选择；继续按钮下保留媒体与设计奖背书。"
+          },
+          {
+            "material_id": "mat-cap-580663546341769059",
+            "reason": "多邻国订购页顶部为渐变猫头鹰与可选套餐；推荐个人套餐列无限能量、无限视频通话和免广告，按钮为¥0.00领取体验；家庭套餐包含个人福利，可与其他5人分享，每月加付¥18。"
+          },
+          {
+            "material_id": "mat-cap-230810886661787996",
+            "reason": "多邻国Super页写练习无上限，以奖杯与吉祥物为主视觉，底部按钮免费体验1周。"
+          },
+          {
+            "material_id": "mat-cap-target",
+            "reason": "Target Circle360已选年费$99（折合$8.25/月）；年卡内立即开始会员与14天免费试用分别为单选项；下方另有$10.99/月方案，底部为Maybe later与Subscribe。"
+          }
+        ]
+      }
+    }
+  ],
+  "material_labels": [
+    {
+      "material_id": "mat-cap-578921361371688919",
+      "labels": {
+        "page_role": "会员中心",
+        "path_stage": "membership_center",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "membership_status": "已开通",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-040854381400563723",
+      "labels": {
+        "page_role": "会员中心",
+        "path_stage": "membership_center",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "membership_status": "已开通",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-566977600231927280",
+      "labels": {
+        "page_role": "会员续费",
+        "path_stage": "membership_center",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "membership_status": "已开通",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-040365834092619662",
+      "labels": {
+        "page_role": "会员中心",
+        "path_stage": "membership_center",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "membership_status": "已开通",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-370300535498245991",
+      "labels": {
+        "page_role": "会员中心",
+        "path_stage": "membership_center",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "membership_status": "已开通",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-942073452659481649",
+      "labels": {
+        "page_role": "我的会员",
+        "path_stage": "membership_center",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "membership_status": "已开通",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-788469536634025074",
+      "labels": {
+        "page_role": "会员内容中心",
+        "path_stage": "membership_renewal",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "membership_status": "已过期",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-042194361234932874",
+      "labels": {
+        "page_role": "电子书会员",
+        "path_stage": "membership_renewal",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "membership_status": "已过期",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-972949550063194704",
+      "labels": {
+        "page_role": "大会员续费",
+        "path_stage": "membership_renewal",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "membership_status": "已过期",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-873441457423585314",
+      "labels": {
+        "page_role": "会员中心",
+        "path_stage": "membership_renewal",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "membership_status": "状态待确认",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-287114310273746695",
+      "labels": {
+        "page_role": "会员中心",
+        "path_stage": "membership_benefits",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "membership_status": "未开通",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-996305452283885245",
+      "labels": {
+        "page_role": "会员权益介绍",
+        "path_stage": "membership_benefits",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "membership_status": "未开通",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-590479239619655937",
+      "labels": {
+        "page_role": "教师会员开通",
+        "path_stage": "membership_benefits",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "membership_status": "未开通",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-899099915703120197",
+      "labels": {
+        "page_role": "会员开通面板",
+        "path_stage": "membership_benefits",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "membership_status": "未开通",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-347509350211350322",
+      "labels": {
+        "page_role": "省钱卡开通",
+        "path_stage": "membership_benefits",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "membership_status": "未开通",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-680114288427454538",
+      "labels": {
+        "page_role": "PLUS开通面板",
+        "path_stage": "subscription_selection",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "membership_status": "未开通",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-044656912077430598",
+      "labels": {
+        "page_role": "米花VIP开通",
+        "path_stage": "subscription_selection",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "membership_status": "未开通",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-025661990549928905",
+      "labels": {
+        "page_role": "Pro订阅",
+        "path_stage": "subscription_selection",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "membership_status": "未开通",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-836109930147753079",
+      "labels": {
+        "page_role": "专业版订阅",
+        "path_stage": "subscription_selection",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "membership_status": "未开通",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-604630465613913446",
+      "labels": {
+        "page_role": "高级功能订阅",
+        "path_stage": "subscription_selection",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "membership_status": "未开通",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-580663546341769059",
+      "labels": {
+        "page_role": "订购套餐",
+        "path_stage": "subscription_selection",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "membership_status": "未开通",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-230810886661787996",
+      "labels": {
+        "page_role": "Super试用邀请",
+        "path_stage": "subscription_selection",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "membership_status": "未开通",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-target",
+      "labels": {
+        "page_role": "Circle360订阅",
+        "path_stage": "subscription_selection",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "membership_status": "未开通"
+      }
+    }
+  ],
+  "schema_version": 2,
+  "comparison_basis": {
+    "primary_dimension": "用户在会员页的主要任务",
+    "rationale": "原需求以截图搜集为主，先看已开通卡，再看续费及开通的不同表现。",
+    "scope": "23张审核通过的移动App完整单屏，涵盖会员中心、续费、权益介绍与订阅方案；不含只有入口的个人中心。"
+  }
+}

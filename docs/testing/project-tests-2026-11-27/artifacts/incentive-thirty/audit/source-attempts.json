@@ -1,0 +1,1595 @@
+[
+  {
+    "id": "attempt-01-farm",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E5%86%9C%E5%9C%BA&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "农场"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "农场",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见60条；查询结果可能分批加载。见discovery/01-farm.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-02-pdd-fruit",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E5%A4%9A%E5%A4%9A%E6%9E%9C%E5%9B%AD&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "多多果园"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "多多果园",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见12条；查询结果可能分批加载。见discovery/02-pdd-fruit.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-03-ant-forest",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E8%9A%82%E8%9A%81%E6%A3%AE%E6%9E%97&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "蚂蚁森林"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "蚂蚁森林",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见14条；查询结果可能分批加载。见discovery/03-ant-forest.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-04-lottery",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E6%8A%BD%E5%A5%96&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "抽奖"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "抽奖",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见20条；查询结果可能分批加载。见discovery/04-lottery.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-05-jd-farm",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E4%B8%9C%E4%B8%9C%E5%86%9C%E5%9C%BA&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "东东农场"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "东东农场",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见18条；查询结果可能分批加载。见discovery/05-jd-farm.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-06-taobao-farm",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E8%8A%AD%E8%8A%AD%E5%86%9C%E5%9C%BA&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "芭芭农场"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "芭芭农场",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见20条；查询结果可能分批加载。见discovery/06-taobao-farm.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-07-jd-beans",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E7%A7%8D%E8%B1%86%E5%BE%97%E8%B1%86&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "种豆得豆"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "种豆得豆",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见1条；查询结果可能分批加载。见discovery/07-jd-beans.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-08-jd-pet",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E5%AE%A0%E6%B1%AA%E6%B1%AA&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "宠汪汪"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "宠汪汪",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见5条；查询结果可能分批加载。见discovery/08-jd-pet.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-09-meituan-farm",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E5%B0%8F%E7%BE%8E%E6%9E%9C%E5%9B%AD&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "小美果园"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "小美果园",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见6条；查询结果可能分批加载。见discovery/09-meituan-farm.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-10-taobao-life",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E6%B7%98%E5%AE%9D%E4%BA%BA%E7%94%9F&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "淘宝人生"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "淘宝人生",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见40条；查询结果可能分批加载。见discovery/10-taobao-life.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-11-taobao-coins",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E6%B7%98%E9%87%91%E5%B8%81&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "淘金币"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "淘金币",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见20条；查询结果可能分批加载。见discovery/11-taobao-coins.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-12-live-lucky",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E7%A6%8F%E8%A2%8B&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "福袋"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "福袋",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见60条；查询结果可能分批加载。见discovery/12-live-lucky.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-13-bili-lottery",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E5%A4%A9%E9%80%89%E6%97%B6%E5%88%BB&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "天选时刻"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "天选时刻",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": false,
+    "access_status": "empty",
+    "observed_scope": "已保存DOM所见0条；查询结果可能分批加载。见discovery/13-bili-lottery.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-14-live-participation",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E5%8F%82%E4%B8%8E%E7%A6%8F%E8%A2%8B&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "参与福袋"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "参与福袋",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": false,
+    "access_status": "empty",
+    "observed_scope": "已保存DOM所见0条；查询结果可能分批加载。见discovery/14-live-participation.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-15-streak",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E8%BF%9E%E8%83%9C&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "连胜"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "连胜",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见20条；查询结果可能分批加载。见discovery/15-streak.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-16-fan-club",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E7%B2%89%E4%B8%9D%E5%9B%A2&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "粉丝团"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "粉丝团",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见20条；查询结果可能分批加载。见discovery/16-fan-club.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-17-music-points",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E4%BA%91%E8%B4%9D&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "云贝"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "云贝",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见40条；查询结果可能分批加载。见discovery/17-music-points.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-18-keep-medals",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E5%A5%96%E7%89%8C&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "奖牌"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "奖牌",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见20条；查询结果可能分批加载。见discovery/18-keep-medals.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-19-live-lucky-specific",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E7%9B%B4%E6%92%AD%E7%A6%8F%E8%A2%8B&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "直播福袋"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "直播福袋",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": false,
+    "access_status": "empty",
+    "observed_scope": "已保存DOM所见0条；查询结果可能分批加载。见discovery/19-live-lucky-specific.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-20-live-redpacket",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E6%83%8A%E5%96%9C%E7%BA%A2%E5%8C%85&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "惊喜红包"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "惊喜红包",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见20条；查询结果可能分批加载。见discovery/20-live-redpacket.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-23-kuaishou-redpacket",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/598624570925112081",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "红包"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "红包",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见26条；查询结果可能分批加载。见discovery/23-kuaishou-redpacket.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-24-taobao-orchard",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/092709546629555999",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "芭芭"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "芭芭",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见39条；查询结果可能分批加载。见discovery/24-taobao-orchard.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-25-pdd-water",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/013020041511051719",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "水滴"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "水滴",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": false,
+    "access_status": "empty",
+    "observed_scope": "已保存DOM所见0条；查询结果可能分批加载。见discovery/25-pdd-water.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-30-tomato-coins",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/703562712496823995",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "金币"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "金币",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见40条；查询结果可能分批加载。见discovery/30-tomato-coins.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-31-qqmusic-coins",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/161699921530835992",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "音乐币"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "音乐币",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": false,
+    "access_status": "empty",
+    "observed_scope": "已保存DOM所见0条；查询结果可能分批加载。见discovery/31-qqmusic-coins.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-32-eleme-orchard",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/203958258095876332",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "果园"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "果园",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见40条；查询结果可能分批加载。见discovery/32-eleme-orchard.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-33-tomato-welfare",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/703562712496823995",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "福利"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "福利",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见40条；查询结果可能分批加载。见discovery/33-tomato-welfare.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-34-qqmusic-points",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/161699921530835992",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "积分"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "积分",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见11条；查询结果可能分批加载。见discovery/34-qqmusic-points.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-35-jd-pet-food",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/510863308400525697",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "狗粮"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "狗粮",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见5条；查询结果可能分批加载。见discovery/35-jd-pet-food.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-36-meituan-watering",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/300038404825696576",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "浇水"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "浇水",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见11条；查询结果可能分批加载。见discovery/36-meituan-watering.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-37-taobao-avatar",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/092709546629555999",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "装扮"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "装扮",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见12条；查询结果可能分批加载。见discovery/37-taobao-avatar.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-38-taobao-coins",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/092709546629555999",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "淘金币"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "淘金币",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见40条；查询结果可能分批加载。见discovery/38-taobao-coins.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-39-duo-league",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/008706640389956782",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "联赛"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "联赛",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": false,
+    "access_status": "empty",
+    "observed_scope": "已保存DOM所见0条；查询结果可能分批加载。见discovery/39-duo-league.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-40-duo-quest",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/008706640389956782",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "任务"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "任务",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见7条；查询结果可能分批加载。见discovery/40-duo-quest.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-41-taobao-wish",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/092709546629555999",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "心愿"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "心愿",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见40条；查询结果可能分批加载。见discovery/41-taobao-wish.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-42-jd-beans",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/510863308400525697",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "种豆"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "种豆",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见3条；查询结果可能分批加载。见discovery/42-jd-beans.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-43-pdd-games",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/013020041511051719",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "多多"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "多多",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见40条；查询结果可能分批加载。见discovery/43-pdd-games.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-44-kuaishou-beans",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/598624570925112081",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "快乐豆"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "快乐豆",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见3条；查询结果可能分批加载。见discovery/44-kuaishou-beans.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-46-keep-medals",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/071488636986268132",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "奖牌"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "奖牌",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见40条；查询结果可能分批加载。见discovery/46-keep-medals.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-47-pdd-cashsign",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/013020041511051719",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "现金签到"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "现金签到",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": false,
+    "access_status": "empty",
+    "observed_scope": "已保存DOM所见0条；查询结果可能分批加载。见discovery/47-pdd-cashsign.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-48-pdd-cash",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/013020041511051719",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "现金"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "现金",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见40条；查询结果可能分批加载。见discovery/48-pdd-cash.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-49-duo-leaderboard",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/008706640389956782",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "排行榜"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "排行榜",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见2条；查询结果可能分批加载。见discovery/49-duo-leaderboard.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-50-qqmusic-lottery",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/161699921530835992",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "抽奖"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "抽奖",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见3条；查询结果可能分批加载。见discovery/50-qqmusic-lottery.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-51-taobao-lottery",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/092709546629555999",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "夺宝"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "夺宝",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见14条；查询结果可能分批加载。见discovery/51-taobao-lottery.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-52-jd-feeding",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/510863308400525697",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "喂养"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "喂养",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见6条；查询结果可能分批加载。见discovery/52-jd-feeding.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-53-tb-wishmachine",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/092709546629555999",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "心愿机"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "心愿机",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": false,
+    "access_status": "empty",
+    "observed_scope": "已保存DOM所见0条；查询结果可能分批加载。见discovery/53-tb-wishmachine.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-54-keep-enroll",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/071488636986268132",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "报名"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "报名",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见40条；查询结果可能分批加载。见discovery/54-keep-enroll.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-55-pdd-withdraw",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/013020041511051719",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "提现"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "提现",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见40条；查询结果可能分批加载。见discovery/55-pdd-withdraw.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-56-tb-buttons",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/092709546629555999",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "纽扣"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "纽扣",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见40条；查询结果可能分批加载。见discovery/56-tb-buttons.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-57-qq-level",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/161699921530835992",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "音响力"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "音响力",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见3条；查询结果可能分批加载。见discovery/57-qq-level.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-58-pdd-dailydraw",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/013020041511051719",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "每日抽"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "每日抽",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见9条；查询结果可能分批加载。见discovery/58-pdd-dailydraw.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-59-mt-coins",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/300038404825696576",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "小团币"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "小团币",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见13条；查询结果可能分批加载。见discovery/59-mt-coins.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-60-tb-match3",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/092709546629555999",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "消消"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "消消",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见40条；查询结果可能分批加载。见discovery/60-tb-match3.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-61-tb-levelgame",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/092709546629555999",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "闯关"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "闯关",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见15条；查询结果可能分批加载。见discovery/61-tb-levelgame.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-62-tb-sportcoin",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/092709546629555999",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "卡币"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "卡币",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见11条；查询结果可能分批加载。见discovery/62-tb-sportcoin.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-63-douyin-fan",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/761924085433031155",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "亲密"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "亲密",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": false,
+    "access_status": "empty",
+    "observed_scope": "已保存DOM所见0条；查询结果可能分批加载。见discovery/63-douyin-fan.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-64-tb-costume",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/092709546629555999",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "抽套装"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "抽套装",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": false,
+    "access_status": "empty",
+    "observed_scope": "已保存DOM所见0条；查询结果可能分批加载。见discovery/64-tb-costume.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-65-tb-realgame",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/092709546629555999",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "消消乐"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "消消乐",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "已保存DOM所见4条；查询结果可能分批加载。见discovery/65-tb-realgame.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-66-jd-realbean",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/510863308400525697",
+    "query_mapping": {
+      "raw_page_intent": "激励玩法参与全流程（入口、规则、参与、进度、结果、领取及失败状态）",
+      "mapped_terms": [
+        "豆苗"
+      ],
+      "source_taxonomy_terms": [
+        "App库",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "豆苗",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": false,
+    "access_status": "empty",
+    "observed_scope": "已保存DOM所见0条；查询结果可能分批加载。见discovery/66-jd-realbean.json。除明确空结果外，不宣称完整耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  }
+]

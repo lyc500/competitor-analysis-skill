@@ -1,0 +1,769 @@
+{
+  "retained_rule_count": 35,
+  "new_text_records": 26,
+  "count_boundary": "仅为规则/资料摘记，不把逐图观察混入已核官方规则数。新记录的官方/第三方/索引支持强度分别标明。",
+  "rules": [
+    {
+      "id": "B01",
+      "case": "bilibili",
+      "category": "历史UI规则条目",
+      "statement": "所示一个奖池单发20元、五发100元。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "U-bilibili-1091"
+      ],
+      "screenshot_ids": [
+        "bilibili-1091"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "只核实截图所属历史版本显示；不等同当日全用户规则。"
+    },
+    {
+      "id": "B02",
+      "case": "bilibili",
+      "category": "历史UI规则条目",
+      "statement": "另一个奖池标价10元，所示新人优惠应付3元。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "U-bilibili-1104",
+        "U-bilibili-1105"
+      ],
+      "screenshot_ids": [
+        "bilibili-1104",
+        "bilibili-1105"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "不同奖池、账户与优惠状态；不能与20元池拼成通用价格。"
+    },
+    {
+      "id": "B03",
+      "case": "bilibili",
+      "category": "历史UI规则条目",
+      "statement": "订单27魔晶抵7元，首单现金最低需3元，页面标3.78魔晶约抵1元。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "U-bilibili-1105"
+      ],
+      "screenshot_ids": [
+        "bilibili-1105"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "只为该订单折抵口径；魔晶获取成本和其他池可用性未知。"
+    },
+    {
+      "id": "B04",
+      "case": "bilibili",
+      "category": "历史UI规则条目",
+      "statement": "该订单需提供收货地址，并提示含预售商品。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "U-bilibili-1105"
+      ],
+      "screenshot_ids": [
+        "bilibili-1105"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "尚未下单；不证明具体发货日期、运费或已履约。"
+    },
+    {
+      "id": "B05",
+      "case": "bilibili",
+      "category": "历史UI规则条目",
+      "statement": "免费试赏结果仅供参考，需要另行选择付费参与。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "U-bilibili-1095"
+      ],
+      "screenshot_ids": [
+        "bilibili-1095"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "不是付费抽中或真实奖励；试玩后的12.06元不视为所有奖池单价。"
+    },
+    {
+      "id": "B06",
+      "case": "bilibili",
+      "category": "历史UI规则条目",
+      "statement": "理性消费说明宣称概率公布后固定。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "U-bilibili-1121"
+      ],
+      "screenshot_ids": [
+        "bilibili-1121"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "核实的是历史UI声明，没有得到任何本期具体概率表，不保证所有时期规则相同。"
+    },
+    {
+      "id": "B07",
+      "case": "bilibili",
+      "category": "历史UI规则条目",
+      "statement": "教程将参与路径写为了解商品→试玩→获得商品→仓库发货。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "U-bilibili-1121"
+      ],
+      "screenshot_ids": [
+        "bilibili-1121"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "教程说明不等于实物实际收到；没有真实入库或发货结果。"
+    },
+    {
+      "id": "B08",
+      "case": "bilibili",
+      "category": "官方2026生效协议",
+      "statement": "魔力赏不支持七天无理由退货。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "S-B-2026"
+      ],
+      "screenshot_ids": [
+        "bilibili-1105",
+        "bilibili-1255"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "附件一具体细则四；其他售后权依商品类型及证据判断，不解读为任何问题都不能售后。"
+    },
+    {
+      "id": "B09",
+      "case": "bilibili",
+      "category": "历史UI规则条目",
+      "statement": "历史帮助页写明仅退款申请通过后1–7工作日原路退回。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "U-bilibili-1255"
+      ],
+      "screenshot_ids": [
+        "bilibili-1255"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "有条件且是2023帮助口径；不表示魔力赏任意订单均可退款，也不替代2026协议。"
+    },
+    {
+      "id": "P01",
+      "case": "pinduoduo",
+      "category": "历史UI规则条目",
+      "statement": "所示活动待提现需累计达到50元。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "U-pinduoduo-282",
+        "U-pinduoduo-288"
+      ],
+      "screenshot_ids": [
+        "pinduoduo-282",
+        "pinduoduo-288"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "50元只限2026-09来源所示账户活动；25元和49.99元均非已到账。"
+    },
+    {
+      "id": "P02",
+      "case": "pinduoduo",
+      "category": "历史UI规则条目",
+      "statement": "所示活动有约24小时现金失效倒计时。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "U-pinduoduo-288"
+      ],
+      "screenshot_ids": [
+        "pinduoduo-288"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "截图是某个时间点；完整延期、清零和退出规则未取得。"
+    },
+    {
+      "id": "P03",
+      "case": "pinduoduo",
+      "category": "历史UI规则条目",
+      "statement": "所示分享任务为任意1位好友分享后获得1次抽奖。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "U-pinduoduo-314"
+      ],
+      "screenshot_ids": [
+        "pinduoduo-314"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "没有实际发送或验证是否需好友额外操作；1次机会不等于1次必得固定金额。"
+    },
+    {
+      "id": "P04",
+      "case": "pinduoduo",
+      "category": "历史UI规则条目",
+      "statement": "20个金马加兑换凭证后，还需完成兑换流程，才能兑换0.01元。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "U-pinduoduo-304"
+      ],
+      "screenshot_ids": [
+        "pinduoduo-304"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "不是20金马自动到账0.01元；凭证和全流程的完整条件未知。"
+    },
+    {
+      "id": "P05",
+      "case": "pinduoduo",
+      "category": "历史UI规则条目",
+      "statement": "所示尾段提示金马集齐后还存在5步兑换流程。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "U-pinduoduo-311"
+      ],
+      "screenshot_ids": [
+        "pinduoduo-311"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "五步具体内容和完整提现条件未知，未外推必需好友数。"
+    },
+    {
+      "id": "A01",
+      "case": "alipay",
+      "category": "官方规则条目",
+      "statement": "基础体力每日刷新到3，不累计。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "S-A-RULE"
+      ],
+      "screenshot_ids": [],
+      "verified_on": "2026-11-12",
+      "boundary": "官方网页读取于2026-11-12；条款主题：体力与刷新。App当前开放、库存与具体商品门槛未实测。"
+    },
+    {
+      "id": "A02",
+      "case": "alipay",
+      "category": "官方规则条目",
+      "statement": "普通体力任务每日最多完成1次。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "S-A-RULE"
+      ],
+      "screenshot_ids": [],
+      "verified_on": "2026-11-12",
+      "boundary": "官方网页读取于2026-11-12；条款主题：体力任务。App当前开放、库存与具体商品门槛未实测。"
+    },
+    {
+      "id": "A03",
+      "case": "alipay",
+      "category": "官方规则条目",
+      "statement": "邀请好友类任务每日最多完成5次。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "S-A-RULE"
+      ],
+      "screenshot_ids": [],
+      "verified_on": "2026-11-12",
+      "boundary": "官方网页读取于2026-11-12；条款主题：邀请任务。App当前开放、库存与具体商品门槛未实测。"
+    },
+    {
+      "id": "A04",
+      "case": "alipay",
+      "category": "官方规则条目",
+      "statement": "收藏或订阅类任务活动期间终身仅可完成1次。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "S-A-RULE"
+      ],
+      "screenshot_ids": [],
+      "verified_on": "2026-11-12",
+      "boundary": "官方网页读取于2026-11-12；条款主题：一次性任务。App当前开放、库存与具体商品门槛未实测。"
+    },
+    {
+      "id": "A05",
+      "case": "alipay",
+      "category": "官方规则条目",
+      "statement": "参与需实名、绑定手机号且符合被邀请资格；同一身份、电话、账户或设备等按同一用户处理。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "S-A-RULE"
+      ],
+      "screenshot_ids": [],
+      "verified_on": "2026-11-12",
+      "boundary": "官方网页读取于2026-11-12；条款主题：参与资格。App当前开放、库存与具体商品门槛未实测。"
+    },
+    {
+      "id": "A06",
+      "case": "alipay",
+      "category": "官方规则条目",
+      "statement": "消耗体力参加游戏，按游戏得分获取身价。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "S-A-RULE"
+      ],
+      "screenshot_ids": [],
+      "verified_on": "2026-11-12",
+      "boundary": "官方网页读取于2026-11-12；条款主题：资源转换。App当前开放、库存与具体商品门槛未实测。"
+    },
+    {
+      "id": "A07",
+      "case": "alipay",
+      "category": "官方规则条目",
+      "statement": "身价可兑换虚拟、实物或红包类奖品，需满足具体奖品资格且受库存限制。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "S-A-RULE"
+      ],
+      "screenshot_ids": [],
+      "verified_on": "2026-11-12",
+      "boundary": "官方网页读取于2026-11-12；条款主题：兑换资格。App当前开放、库存与具体商品门槛未实测。"
+    },
+    {
+      "id": "A08",
+      "case": "alipay",
+      "category": "官方规则条目",
+      "statement": "兑换所扣身价不予退还，再次兑换需重新积累。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "S-A-RULE"
+      ],
+      "screenshot_ids": [],
+      "verified_on": "2026-11-12",
+      "boundary": "官方网页读取于2026-11-12；条款主题：退出与重复兑换。App当前开放、库存与具体商品门槛未实测。"
+    },
+    {
+      "id": "A09",
+      "case": "alipay",
+      "category": "官方规则条目",
+      "statement": "每位用户每个自然月最多兑换5个奖品。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "S-A-RULE"
+      ],
+      "screenshot_ids": [],
+      "verified_on": "2026-11-12",
+      "boundary": "官方网页读取于2026-11-12；条款主题：兑换上限。App当前开放、库存与具体商品门槛未实测。"
+    },
+    {
+      "id": "A10",
+      "case": "alipay",
+      "category": "官方规则条目",
+      "statement": "奖品库存按月更新。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "S-A-RULE"
+      ],
+      "screenshot_ids": [],
+      "verified_on": "2026-11-12",
+      "boundary": "官方网页读取于2026-11-12；条款主题：库存周期。App当前开放、库存与具体商品门槛未实测。"
+    },
+    {
+      "id": "A11",
+      "case": "alipay",
+      "category": "官方规则条目",
+      "statement": "红包不可提现，仅适用于中国大陆线下支付宝碰一下支付，其他支付方式不可使用。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "S-A-RULE"
+      ],
+      "screenshot_ids": [],
+      "verified_on": "2026-11-12",
+      "boundary": "官方网页读取于2026-11-12；条款主题：红包兑现限制。App当前开放、库存与具体商品门槛未实测。"
+    },
+    {
+      "id": "A12",
+      "case": "alipay",
+      "category": "官方规则条目",
+      "statement": "身价有效期为365天。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "S-A-RULE"
+      ],
+      "screenshot_ids": [],
+      "verified_on": "2026-11-12",
+      "boundary": "官方网页读取于2026-11-12；条款主题：资源有效期。App当前开放、库存与具体商品门槛未实测。"
+    },
+    {
+      "id": "A13",
+      "case": "alipay",
+      "category": "官方规则条目",
+      "statement": "券需到商家小程序使用，券和红包有效期以实际到账卡包说明为准。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "S-A-RULE"
+      ],
+      "screenshot_ids": [],
+      "verified_on": "2026-11-12",
+      "boundary": "官方网页读取于2026-11-12；条款主题：权益使用与期限。App当前开放、库存与具体商品门槛未实测。"
+    },
+    {
+      "id": "A14",
+      "case": "alipay",
+      "category": "官方规则条目",
+      "statement": "实物奖品需填写收货地址方可安排发货。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "S-A-RULE"
+      ],
+      "screenshot_ids": [],
+      "verified_on": "2026-11-12",
+      "boundary": "官方网页读取于2026-11-12；条款主题：实物履约。App当前开放、库存与具体商品门槛未实测。"
+    },
+    {
+      "id": "W01",
+      "case": "weread",
+      "category": "历史UI规则条目",
+      "statement": "30天阅读挑战赛所示报名费为5元。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "U-weread-128"
+      ],
+      "screenshot_ids": [
+        "weread-128"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "名称核实为“阅读挑战赛”，本轮以30天付费档为主，不称可退押金。"
+    },
+    {
+      "id": "W02",
+      "case": "weread",
+      "category": "历史UI规则条目",
+      "statement": "30天档需同时完成29个阅读日和30小时阅读。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "U-weread-128"
+      ],
+      "screenshot_ids": [
+        "weread-128"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "不是每天1分钟即可达标，也不擅自改为连续29天；11月规则未真机确认。"
+    },
+    {
+      "id": "W03",
+      "case": "weread",
+      "category": "历史UI规则条目",
+      "statement": "当日阅读超过1分钟才计有效阅读日。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "U-weread-128"
+      ],
+      "screenshot_ids": [
+        "weread-128"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "截图为2026-07；2026-08二手攻略出现5分钟冲突，只确认本截图口径。"
+    },
+    {
+      "id": "W04",
+      "case": "weread",
+      "category": "历史UI规则条目",
+      "statement": "挑战开启后已付费用不可退。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "U-weread-128"
+      ],
+      "screenshot_ids": [
+        "weread-128"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "不可称押金返还；未达标后的页面和其他权益保留规则未知。"
+    },
+    {
+      "id": "W05",
+      "case": "weread",
+      "category": "历史UI规则条目",
+      "statement": "开启30天付费档即时获得2天付费卡。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "U-weread-128"
+      ],
+      "screenshot_ids": [
+        "weread-128"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "这是规则显示的权益，未实际购买或验证到账、激活时点。"
+    },
+    {
+      "id": "W06",
+      "case": "weread",
+      "category": "历史UI规则条目",
+      "statement": "30天档达标奖励为30天付费卡和30书币。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "U-weread-128"
+      ],
+      "screenshot_ids": [
+        "weread-128"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "条件满足才享奖励，非现金；实际到账、有效期和使用限制未实测。"
+    },
+    {
+      "id": "W07",
+      "case": "weread",
+      "category": "历史UI规则条目",
+      "statement": "同一挑战赛的21天免费档要求21阅读日且10小时，奖励为勋章。",
+      "verification_status": "verified_source_clause",
+      "source_ids": [
+        "U-weread-127"
+      ],
+      "screenshot_ids": [
+        "weread-127"
+      ],
+      "verified_on": "2026-11-12",
+      "boundary": "免费档仅用于档位对照，不作为付费挑战进行中或付费领奖证据。"
+    },
+    {
+      "id": "E-antforest-1",
+      "case_id": "antforest",
+      "statement": "官方须知说明特定低碳服务产生可收取的绿色能量。",
+      "evidence_kind": "官方须知全文",
+      "source_url": "https://render.alipay.com/p/f/antforest/license.html",
+      "access_boundary": "没有可审核的App单屏；当前树种库存和能量门槛。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-antforest-2",
+      "case_id": "antforest",
+      "statement": "好友可浇水、互收和合种，具体比例以活动页面为准。",
+      "evidence_kind": "官方须知全文",
+      "source_url": "https://render.alipay.com/p/f/antforest/license.html",
+      "access_boundary": "没有可审核的App单屏；当前树种库存和能量门槛。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-antforest-3",
+      "case_id": "antforest",
+      "statement": "达到目标后申请植树，满足相应标准可查看植树证书。",
+      "evidence_kind": "官方须知全文",
+      "source_url": "https://render.alipay.com/p/f/antforest/license.html",
+      "access_boundary": "没有可审核的App单屏；当前树种库存和能量门槛。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-alipay-manor-1",
+      "case_id": "alipay-manor",
+      "statement": "中国红基会图解说明问答等互动可赚饲料。",
+      "evidence_kind": "公益合作方图文说明",
+      "source_url": "https://www.crcf.org.cn/mob/article.thtml?cid=19085&classFlag=rdjs_xinwenzhongxin",
+      "access_boundary": "原图多为裁切或带标注教程，未冒充完整手机截图；当前喂养规则未实测。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-alipay-manor-2",
+      "case_id": "alipay-manor",
+      "statement": "合作方在2025年活动说明中介绍喂养和获得爱心蛋。",
+      "evidence_kind": "公益合作方图文说明",
+      "source_url": "https://www.crcf.org.cn/mob/article.thtml?cid=19085&classFlag=rdjs_xinwenzhongxin",
+      "access_boundary": "原图多为裁切或带标注教程，未冒充完整手机截图；当前喂养规则未实测。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-alipay-manor-3",
+      "case_id": "alipay-manor",
+      "statement": "图解展示选择项目、确认捐蛋，并收到公益反馈。",
+      "evidence_kind": "公益合作方图文说明",
+      "source_url": "https://www.crcf.org.cn/mob/article.thtml?cid=19085&classFlag=rdjs_xinwenzhongxin",
+      "access_boundary": "原图多为裁切或带标注教程，未冒充完整手机截图；当前喂养规则未实测。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-alipay-manor-4",
+      "case_id": "alipay-manor",
+      "statement": "年度回忆将过去投入对应到项目进展，强化参与意义。",
+      "evidence_kind": "公益合作方图文说明",
+      "source_url": "https://www.crcf.org.cn/mob/article.thtml?cid=19085&classFlag=rdjs_xinwenzhongxin",
+      "access_boundary": "原图多为裁切或带标注教程，未冒充完整手机截图；当前喂养规则未实测。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-alipay-walk-1",
+      "case_id": "alipay-walk",
+      "statement": "合作方说明从支付宝公益进入行走捐，授权步数后记录行动。",
+      "evidence_kind": "公益合作方图文说明",
+      "source_url": "https://www.crcf.org.cn/mob/article.thtml?cid=19085&classFlag=rdjs_xinwenzhongxin",
+      "access_boundary": "公开图解不是完整连续手机流程；翻倍详细倍数与当前规则未知。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-alipay-walk-2",
+      "case_id": "alipay-walk",
+      "statement": "2025年活动说明写每日达到条件可兑换公益金，额度有限。",
+      "evidence_kind": "公益合作方图文说明",
+      "source_url": "https://www.crcf.org.cn/mob/article.thtml?cid=19085&classFlag=rdjs_xinwenzhongxin",
+      "access_boundary": "公开图解不是完整连续手机流程；翻倍详细倍数与当前规则未知。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-alipay-walk-3",
+      "case_id": "alipay-walk",
+      "statement": "历史图解显示连续7天目标和受助项目、累计公益金。",
+      "evidence_kind": "公益合作方图文说明",
+      "source_url": "https://www.crcf.org.cn/mob/article.thtml?cid=19085&classFlag=rdjs_xinwenzhongxin",
+      "access_boundary": "公开图解不是完整连续手机流程；翻倍详细倍数与当前规则未知。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-douyin-lucky-1",
+      "case_id": "douyin-lucky",
+      "statement": "官方规则搜索索引说明：电商创作者可在直播间购物车展示抽奖。",
+      "evidence_kind": "官方搜索索引·正文未取得",
+      "source_url": "https://school.jinritemai.com/doudian/web/articlev0/aHRzTA4g6UqU?from_school=1&should_full_screen=1&should_hide_bottom_nav=1",
+      "access_boundary": "当前2022年UI库无福袋有效屏；官网正文动态加载，主要事实仅到搜索索引。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-douyin-lucky-2",
+      "case_id": "douyin-lucky",
+      "statement": "符合创作者所设条件的消费者可参与；本次未核验任何具体直播间条件。",
+      "evidence_kind": "官方搜索索引·正文未取得",
+      "source_url": "https://school.jinritemai.com/doudian/web/articlev0/aHRzTA4g6UqU?from_school=1&should_full_screen=1&should_hide_bottom_nav=1",
+      "access_boundary": "当前2022年UI库无福袋有效屏；官网正文动态加载，主要事实仅到搜索索引。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-douyin-lucky-3",
+      "case_id": "douyin-lucky",
+      "statement": "中奖名单、领取期限、发货和争议细则未完整取得，不推断固定中奖率。",
+      "evidence_kind": "官方搜索索引·正文未取得",
+      "source_url": "https://school.jinritemai.com/doudian/web/articlev0/aHRzTA4g6UqU?from_school=1&should_full_screen=1&should_hide_bottom_nav=1",
+      "access_boundary": "当前2022年UI库无福袋有效屏；官网正文动态加载，主要事实仅到搜索索引。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-bili-tianxuan-1",
+      "case_id": "bili-tianxuan",
+      "statement": "2025国创发布会规则索引要求以直播间弹窗的时间、奖品及开奖信息为准。",
+      "evidence_kind": "官方活动搜索索引·正文未取得",
+      "source_url": "https://www.bilibili.com/blackboard/era/FPUBgLIpll4qjY3x.html",
+      "access_boundary": "完整App弹窗、等待、开奖结果和领奖；搜索索引与当前正文分开。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-bili-tianxuan-2",
+      "case_id": "bili-tianxuan",
+      "statement": "官方索引明确只有弹窗一键参与发送弹幕及/或关注才计资格。",
+      "evidence_kind": "官方活动搜索索引·正文未取得",
+      "source_url": "https://www.bilibili.com/blackboard/era/FPUBgLIpll4qjY3x.html",
+      "access_boundary": "完整App弹窗、等待、开奖结果和领奖；搜索索引与当前正文分开。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-bili-tianxuan-3",
+      "case_id": "bili-tianxuan",
+      "statement": "没有中奖或领取画面，不把关注或发送弹幕写成获奖。",
+      "evidence_kind": "官方活动搜索索引·正文未取得",
+      "source_url": "https://www.bilibili.com/blackboard/era/FPUBgLIpll4qjY3x.html",
+      "access_boundary": "完整App弹窗、等待、开奖结果和领奖；搜索索引与当前正文分开。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-alipay-fu-1",
+      "case_id": "alipay-fu",
+      "statement": "官方规则规定先选主题，通过扫福、任务等方式获得卡片。",
+      "evidence_kind": "官方历史规则全文",
+      "source_url": "https://render.alipay.com/p/c/180020570000115006/index.html?caprMode=sync",
+      "access_boundary": "2025活动已结束；没有本次App单屏及实际到账。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-alipay-fu-2",
+      "case_id": "alipay-fu",
+      "statement": "集齐同主题5类卡后才可合成；稀有卡赠送受限。",
+      "evidence_kind": "官方历史规则全文",
+      "source_url": "https://render.alipay.com/p/c/180020570000115006/index.html?caprMode=sync",
+      "access_boundary": "2025活动已结束；没有本次App单屏及实际到账。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-alipay-fu-3",
+      "case_id": "alipay-fu",
+      "statement": "合成后开启本关红包与盲盒机会，再进入下一关，最多五关。",
+      "evidence_kind": "官方历史规则全文",
+      "source_url": "https://render.alipay.com/p/c/180020570000115006/index.html?caprMode=sync",
+      "access_boundary": "2025活动已结束；没有本次App单屏及实际到账。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-alipay-fu-4",
+      "case_id": "alipay-fu",
+      "statement": "规则将现金红包记录指向支付宝余额；获得盲盒机会不等于抽中实物。",
+      "evidence_kind": "官方历史规则全文",
+      "source_url": "https://render.alipay.com/p/c/180020570000115006/index.html?caprMode=sync",
+      "access_boundary": "2025活动已结束；没有本次App单屏及实际到账。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-taobao-costume-1",
+      "case_id": "taobao-costume",
+      "statement": "第三方2021教程描述从个人页进入淘宝人生。",
+      "evidence_kind": "第三方历史教程·原图未加载",
+      "source_url": "https://jingyan.baidu.com/article/e8cdb32b533f9676052badb4.html",
+      "access_boundary": "图片在浏览器未加载为可审原图，保留文字流程；当前运营未知。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-taobao-costume-2",
+      "case_id": "taobao-costume",
+      "statement": "教程描述心愿礼盒单抽和十抽，属于历史用户经验而非官方概率规则。",
+      "evidence_kind": "第三方历史教程·原图未加载",
+      "source_url": "https://jingyan.baidu.com/article/e8cdb32b533f9676052badb4.html",
+      "access_boundary": "图片在浏览器未加载为可审原图，保留文字流程；当前运营未知。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-taobao-costume-3",
+      "case_id": "taobao-costume",
+      "statement": "教程描述收下抽取结果、集齐后试穿；未核当前可用性。",
+      "evidence_kind": "第三方历史教程·原图未加载",
+      "source_url": "https://jingyan.baidu.com/article/e8cdb32b533f9676052badb4.html",
+      "access_boundary": "图片在浏览器未加载为可审原图，保留文字流程；当前运营未知。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-jd-beans-1",
+      "case_id": "jd-beans",
+      "statement": "本次截图只核到活动入口和消息；不能当成核心养成页。",
+      "evidence_kind": "第三方2019历史经验索引",
+      "source_url": "https://post.smzdm.com/p/awxqx23p/",
+      "access_boundary": "UI库只有入口和通知，未纳入有效种植屏；当前玩法、分配公式和到账未知。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-jd-beans-2",
+      "case_id": "jd-beans",
+      "statement": "第三方2019指南描述任务、营养液与阶段培育，版本须限定。",
+      "evidence_kind": "第三方2019历史经验索引",
+      "source_url": "https://post.smzdm.com/p/awxqx23p/",
+      "access_boundary": "UI库只有入口和通知，未纳入有效种植屏；当前玩法、分配公式和到账未知。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    },
+    {
+      "id": "E-jd-beans-3",
+      "case_id": "jd-beans",
+      "statement": "历史指南描述一期结束按成长分京豆；金额与当前规则不外推。",
+      "evidence_kind": "第三方2019历史经验索引",
+      "source_url": "https://post.smzdm.com/p/awxqx23p/",
+      "access_boundary": "UI库只有入口和通知，未纳入有效种植屏；当前玩法、分配公式和到账未知。",
+      "checked_on": "2026-11-13",
+      "current_app_verified": false
+    }
+  ]
+}

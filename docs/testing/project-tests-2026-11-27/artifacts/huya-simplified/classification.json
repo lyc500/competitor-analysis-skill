@@ -1,0 +1,201 @@
+{
+  "classification_status": "ready",
+  "classification_dimension": "本次改版的三个布局决策",
+  "classification_reason": "依据实际截图中可观察的共同做法分组；首屏、任务子页、展开抽屉均独立标注，各素材只归一组。",
+  "groups": [
+    {
+      "id": "group-member",
+      "name": "会员与常用入口",
+      "reason": "自身账户首页中，会员信息和快捷功能各自有独立区域，适合比较首屏取舍。",
+      "material_ids": [
+        "mat-bili",
+        "mat-zhipu",
+        "mat-zomato"
+      ],
+      "asset_ids": [
+        "mat-bili",
+        "mat-zhipu",
+        "mat-zomato"
+      ],
+      "audit": {
+        "inclusion_criteria": "完整自身账户首页，会员入口与至少一组快捷功能同时可见。",
+        "shared_mechanism": "用独立会员信息区与少量快捷入口分配注意力。",
+        "adjacent_difference": "任务组重点是用户现在做什么；本组只比较会员和快捷入口的分层。",
+        "member_reasons": [
+          {
+            "material_id": "mat-bili",
+            "reason": "个人头像和动态/关注/粉丝下有“成为大会员／立即开通”横条；其下单列离线缓存、历史记录、我的收藏、稍后再看四项；创作中心另成分组，任务中心属于创作者工具。"
+          },
+          {
+            "material_id": "mat-zhipu",
+            "reason": "头像昵称和编辑资料下仅设作品、智能体、消息三个快捷入口；“非会员／升级”及积分、订单、任务中心合在同一白卡；任务行写“每日赚积分”。"
+          },
+          {
+            "material_id": "mat-zomato",
+            "reason": "黑金资料卡底部显示Gold member与1 new offer；下方仅两个并排入口Favourites和Money；更新、资料完成度与评分用纵向行，订单另成组。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "group-task",
+      "name": "任务入口与下一步",
+      "reason": "对比首屏任务入口的行动提示和任务子页的状态按钮，分清入口与目的地。",
+      "material_ids": [
+        "mat-doubao",
+        "mat-douyu-task"
+      ],
+      "asset_ids": [
+        "mat-doubao",
+        "mat-douyu-task"
+      ],
+      "audit": {
+        "inclusion_criteria": "自身任务入口或必要的任务子页，必须看得到任务动作、奖励或状态。",
+        "shared_mechanism": "让任务与可理解的动作、奖励或状态相连。",
+        "adjacent_difference": "子页不视为首屏方案；与会员组区别在于任务动作，与服务组区别在于不将任务埋入通用工具。",
+        "member_reasons": [
+          {
+            "material_id": "mat-doubao",
+            "reason": "个人头像昵称下并排金币商城（3金币）与任务中心（立刻签到领金币）；下方只显示学习记录、消息、帮助与反馈、设置四个纵向入口。"
+          },
+          {
+            "material_id": "mat-douyu-task",
+            "reason": "标题是我的等级；上方Lv.2、37/40和差3经验升级；下方每日任务列出任务名、经验奖励，并将绑定手机/登录斗鱼的“领取”与实名认证/观看直播5分钟的“去完成”区分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "group-more",
+      "name": "其他服务如何收纳",
+      "reason": "两个已展开的服务抽屉展示工具如何分块，帮助决定收起后的组织方式。",
+      "material_ids": [
+        "mat-douyu-drawer",
+        "mat-netease-drawer"
+      ],
+      "asset_ids": [
+        "mat-douyu-drawer",
+        "mat-netease-drawer"
+      ],
+      "audit": {
+        "inclusion_criteria": "个人账户相关服务抽屉已展开，工具分组和背景层次可读。",
+        "shared_mechanism": "把通用服务集中到单独层，并在内部继续分组。",
+        "adjacent_difference": "本组都是已展开抽屉，不等同于个人中心首屏，也不能从图中证明入口是否容易被找到。",
+        "member_reasons": [
+          {
+            "material_id": "mat-douyu-drawer",
+            "reason": "右侧抽屉遮住部分账户背景；贵族/粉丝身份、浏览记录/收藏/缓存、开播/上传按块组织；任务中心在下方服务网格；底部设置、私信、换皮肤独立。"
+          },
+          {
+            "material_id": "mat-netease-drawer",
+            "reason": "左侧抽屉上方是畅听会员卡及会员中心；其下消息中心、云贝中心、创作者中心同组，音乐服务另组逐行展示免费听歌、商城等；右侧保留变暗的背景。"
+          }
+        ]
+      }
+    }
+  ],
+  "material_labels": [
+    {
+      "material_id": "mat-bili",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_screen",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "page_path": "我的首屏",
+        "version": "v7.54 · 2023年11月",
+        "annotation_status": "source_watermark",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-zhipu",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_screen",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "page_path": "我的首屏",
+        "version": "v3.7 · 2026年9月",
+        "annotation_status": "source_watermark"
+      }
+    },
+    {
+      "material_id": "mat-zomato",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_screen",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "page_path": "Profile首屏",
+        "version": "上传日期2023年11月1日；App版本未知",
+        "annotation_status": "source_watermark",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-doubao",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_screen",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "page_path": "我的首屏",
+        "version": "v5.5 · 2026年10月",
+        "annotation_status": "source_watermark"
+      }
+    },
+    {
+      "material_id": "mat-douyu-task",
+      "labels": {
+        "page_role": "task_center_subpage",
+        "path_stage": "subpage",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "page_path": "我的等级 → 每日任务子页",
+        "version": "v7.690 · 2024年2月",
+        "annotation_status": "source_watermark",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-douyu-drawer",
+      "labels": {
+        "page_role": "account_services_drawer",
+        "path_stage": "drawer",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "page_path": "我的 → 右侧服务抽屉（已展开）",
+        "version": "v7.690 · 2024年2月",
+        "annotation_status": "source_watermark",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-netease-drawer",
+      "labels": {
+        "page_role": "account_services_drawer",
+        "path_stage": "drawer",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "page_path": "侧边菜单 → 服务抽屉（已展开）",
+        "version": "v8.10 · 2023年10月",
+        "annotation_status": "source_watermark",
+        "version_status": "historical_version"
+      }
+    }
+  ],
+  "schema_version": 2,
+  "comparison_basis": {
+    "primary_dimension": "会员与常用入口、任务动作、其他服务收纳",
+    "rationale": "用户已给出改版目标，按需要作出的布局决策组织，避免按产品或行业堆图。",
+    "scope": "7张已审核移动App单屏；包含4张自身账户首页、1张等级任务子页、2张服务抽屉。"
+  }
+}

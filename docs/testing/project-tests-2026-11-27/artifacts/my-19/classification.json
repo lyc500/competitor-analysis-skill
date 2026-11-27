@@ -1,0 +1,438 @@
+{
+  "classification_status": "ready",
+  "classification_dimension": "“我的”页首屏的主要内容与信息组织方式",
+  "classification_reason": "根据已审核的实际页面区分交易入口、账号服务清单、个人身份成长、学习记录和内容库；不按国内外强行套版，也不把设置子页混入。",
+  "groups": [
+    {
+      "id": "group-transaction",
+      "name": "订单与资产入口",
+      "reason": "身份下方出现可直接识别的订单、资产或会员快捷模块。",
+      "material_ids": [
+        "mat-cap-ui-551540436152132377",
+        "mat-cap-ui-410016528166876701",
+        "mat-cap-ui-918066729310122533",
+        "mat-cap-ui-792439682643464941",
+        "mat-cap-mob-1acec541-41e4-46e8-b46d-ce8c82448990"
+      ],
+      "asset_ids": [
+        "mat-cap-ui-551540436152132377",
+        "mat-cap-ui-410016528166876701",
+        "mat-cap-ui-918066729310122533",
+        "mat-cap-ui-792439682643464941",
+        "mat-cap-mob-1acec541-41e4-46e8-b46d-ce8c82448990"
+      ],
+      "audit": {
+        "inclusion_criteria": "身份下方出现可直接识别的订单、资产或会员快捷模块。",
+        "shared_mechanism": "把交易状态或资产摘要放在服务列表之前。",
+        "adjacent_difference": "资料表达与成长统计为主的页面归入个人资料组。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-ui-551540436152132377",
+            "reason": "订单状态与钱包等快捷入口在上半屏，下半屏继续展示促销商品。"
+          },
+          {
+            "material_id": "mat-cap-ui-410016528166876701",
+            "reason": "红色身份区连接PLUS会员卡，下方分别展示订单、钱包与工具箱。"
+          },
+          {
+            "material_id": "mat-cap-ui-918066729310122533",
+            "reason": "VIP成长条下方放订单状态，设备、领券、优惠券、积分分卡呈现。"
+          },
+          {
+            "material_id": "mat-cap-ui-792439682643464941",
+            "reason": "券、卡、余额位于身份下方，订单、客服与积分商城排成短列表。"
+          },
+          {
+            "material_id": "mat-cap-mob-1acec541-41e4-46e8-b46d-ce8c82448990",
+            "reason": "黑金会员卡下放收藏与Money双卡，资料完整度和Food Orders继续分区。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "group-services",
+      "name": "账号与服务列表",
+      "reason": "自己的身份区连接多个账号／业务服务类别，主要采用纵向列表。",
+      "material_ids": [
+        "mat-cap-mob-8eaec6d9-bb74-448f-b9a1-dc40fb4b60f6",
+        "mat-cap-mob-46d1beed-8c57-47a6-9103-d23bca85f1a7",
+        "mat-cap-mob-b57db12b-70e4-45e7-92b2-cf74bd45771a",
+        "mat-cap-mob-5a95a662-da1b-497c-9f7f-00b858e3d975",
+        "mat-cap-mob-10503cbe-9ad7-4a17-b482-6acd093eeb4b",
+        "mat-cap-mob-ba89032f-0a32-4097-93be-e98533edc2ba",
+        "mat-cap-mob-1e23ec61-bb07-49bc-bfa2-167af421c084",
+        "mat-cap-mob-7920b77b-ce58-4321-b28d-295b54f3c00d"
+      ],
+      "asset_ids": [
+        "mat-cap-mob-8eaec6d9-bb74-448f-b9a1-dc40fb4b60f6",
+        "mat-cap-mob-46d1beed-8c57-47a6-9103-d23bca85f1a7",
+        "mat-cap-mob-b57db12b-70e4-45e7-92b2-cf74bd45771a",
+        "mat-cap-mob-5a95a662-da1b-497c-9f7f-00b858e3d975",
+        "mat-cap-mob-10503cbe-9ad7-4a17-b482-6acd093eeb4b",
+        "mat-cap-mob-ba89032f-0a32-4097-93be-e98533edc2ba",
+        "mat-cap-mob-1e23ec61-bb07-49bc-bfa2-167af421c084",
+        "mat-cap-mob-7920b77b-ce58-4321-b28d-295b54f3c00d"
+      ],
+      "audit": {
+        "inclusion_criteria": "自己的身份区连接多个账号／业务服务类别，主要采用纵向列表。",
+        "shared_mechanism": "以稳定行结构及留白区分不同管理任务。",
+        "adjacent_difference": "资料编辑、安全设置等单一操作子页不纳入本组。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-mob-8eaec6d9-bb74-448f-b9a1-dc40fb4b60f6",
+            "reason": "Profile身份行下展示房东招募卡，账号、收付款与安全入口组成列表。"
+          },
+          {
+            "material_id": "mat-cap-mob-46d1beed-8c57-47a6-9103-d23bca85f1a7",
+            "reason": "姓名与Green Member等级在上方，个人资料、会员、交易记录和支付逐行展开。"
+          },
+          {
+            "material_id": "mat-cap-mob-b57db12b-70e4-45e7-92b2-cf74bd45771a",
+            "reason": "Your profile下将个人设置、隐私、奖励、支付和通讯分成独立行。"
+          },
+          {
+            "material_id": "mat-cap-mob-5a95a662-da1b-497c-9f7f-00b858e3d975",
+            "reason": "My Profile汇总订单、订阅、促销、支付、帮助与地址等服务。"
+          },
+          {
+            "material_id": "mat-cap-mob-10503cbe-9ad7-4a17-b482-6acd093eeb4b",
+            "reason": "头像与账户名下先放邀请奖励按钮，再列个人、安全、通知、文件和帮助。"
+          },
+          {
+            "material_id": "mat-cap-mob-ba89032f-0a32-4097-93be-e98533edc2ba",
+            "reason": "Account身份区包含View full profile按钮，预订、消息与Support分区排列。"
+          },
+          {
+            "material_id": "mat-cap-mob-1e23ec61-bb07-49bc-bfa2-167af421c084",
+            "reason": "Account下按消息、商务、预订偏好和App设置分区，支付与Railcards归入预订。"
+          },
+          {
+            "material_id": "mat-cap-mob-7920b77b-ce58-4321-b28d-295b54f3c00d",
+            "reason": "Profile以连续列表容纳收藏、钱包、订单、个性化与休假模式。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "group-profile",
+      "name": "个人资料与成长",
+      "reason": "头像、自己的关系数据、成就或资料进度构成上部主要内容。",
+      "material_ids": [
+        "mat-cap-ui-812544277753070629",
+        "mat-cap-ui-812787276873514740",
+        "mat-cap-ui-004403109497668392",
+        "mat-cap-mob-5bbf18f3-5f00-41d9-a922-fce9b0e470d3"
+      ],
+      "asset_ids": [
+        "mat-cap-ui-812544277753070629",
+        "mat-cap-ui-812787276873514740",
+        "mat-cap-ui-004403109497668392",
+        "mat-cap-mob-5bbf18f3-5f00-41d9-a922-fce9b0e470d3"
+      ],
+      "audit": {
+        "inclusion_criteria": "头像、自己的关系数据、成就或资料进度构成上部主要内容。",
+        "shared_mechanism": "用个人积累与进度承接身份表达。",
+        "adjacent_difference": "仅展示资产与订单数的页面按交易入口比较。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-ui-812544277753070629",
+            "reason": "头像下排列关注、收藏、浏览数据，常用功能采用九宫格。"
+          },
+          {
+            "material_id": "mat-cap-ui-812787276873514740",
+            "reason": "头像及互动数据占据上部，创作者中心、订阅、订单和钱包采用列表。"
+          },
+          {
+            "material_id": "mat-cap-ui-004403109497668392",
+            "reason": "大头像下呈现课程、关注、经验与友谊连胜入口。"
+          },
+          {
+            "material_id": "mat-cap-mob-5bbf18f3-5f00-41d9-a922-fce9b0e470d3",
+            "reason": "头像显示60%完整度，下方排列活跃度、积分与Premium升级卡。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "group-study",
+      "name": "学习任务与记录",
+      "reason": "学习工具的我的页，金币任务与学习记录为主要入口。",
+      "material_ids": [
+        "mat-cap-ui-096876602836684120"
+      ],
+      "asset_ids": [
+        "mat-cap-ui-096876602836684120"
+      ],
+      "audit": {
+        "inclusion_criteria": "学习工具的我的页，金币任务与学习记录为主要入口。",
+        "shared_mechanism": "将激励双卡与学习服务短列表分层。",
+        "adjacent_difference": "不是以社交关系或公开资料为主的Profile。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-ui-096876602836684120",
+            "reason": "金币商城与任务中心并排，学习记录、消息和帮助采用短列表。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "group-library",
+      "name": "个人内容库",
+      "reason": "自己的喜欢、下载、最近记录及内容播放构成页面主体。",
+      "material_ids": [
+        "mat-cap-ui-341464133306831189"
+      ],
+      "asset_ids": [
+        "mat-cap-ui-341464133306831189"
+      ],
+      "audit": {
+        "inclusion_criteria": "自己的喜欢、下载、最近记录及内容播放构成页面主体。",
+        "shared_mechanism": "让内容恢复入口与播放操作直接可见。",
+        "adjacent_difference": "纯账号服务清单不归入个人内容库。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-ui-341464133306831189",
+            "reason": "我喜欢、已下载与最近播放直接展示在“我的”中，并保留底部播放器。"
+          }
+        ]
+      }
+    }
+  ],
+  "material_labels": [
+    {
+      "material_id": "mat-cap-ui-551540436152132377",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_viewport",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_date": "来源版本日期未核实",
+        "capture_context": "公开UI数据库单屏原图；保留原水印"
+      }
+    },
+    {
+      "material_id": "mat-cap-ui-410016528166876701",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_viewport",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_date": "v12.2 · 2023年10月",
+        "capture_context": "公开UI数据库单屏原图；保留原水印",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-ui-918066729310122533",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_viewport",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_date": "来源版本日期未核实",
+        "capture_context": "公开UI数据库单屏原图；保留原水印"
+      }
+    },
+    {
+      "material_id": "mat-cap-ui-792439682643464941",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_viewport",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_date": "来源版本日期未核实",
+        "capture_context": "公开UI数据库单屏原图；保留原水印"
+      }
+    },
+    {
+      "material_id": "mat-cap-mob-1acec541-41e4-46e8-b46d-ce8c82448990",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_viewport",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_date": "来源版本日期未核实",
+        "capture_context": "公开UI数据库单屏原图；保留原水印"
+      }
+    },
+    {
+      "material_id": "mat-cap-mob-8eaec6d9-bb74-448f-b9a1-dc40fb4b60f6",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_viewport",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_date": "来源版本日期未核实",
+        "capture_context": "公开UI数据库单屏原图；保留原水印"
+      }
+    },
+    {
+      "material_id": "mat-cap-mob-46d1beed-8c57-47a6-9103-d23bca85f1a7",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_viewport",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_date": "来源版本日期未核实",
+        "capture_context": "公开UI数据库单屏原图；保留原水印"
+      }
+    },
+    {
+      "material_id": "mat-cap-mob-b57db12b-70e4-45e7-92b2-cf74bd45771a",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_viewport",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_date": "来源版本日期未核实",
+        "capture_context": "公开UI数据库单屏原图；保留原水印"
+      }
+    },
+    {
+      "material_id": "mat-cap-mob-5a95a662-da1b-497c-9f7f-00b858e3d975",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_viewport",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_date": "来源版本日期未核实",
+        "capture_context": "公开UI数据库单屏原图；保留原水印"
+      }
+    },
+    {
+      "material_id": "mat-cap-mob-10503cbe-9ad7-4a17-b482-6acd093eeb4b",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_viewport",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_date": "来源版本日期未核实",
+        "capture_context": "公开UI数据库单屏原图；保留原水印"
+      }
+    },
+    {
+      "material_id": "mat-cap-mob-ba89032f-0a32-4097-93be-e98533edc2ba",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_viewport",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_date": "来源版本日期未核实",
+        "capture_context": "公开UI数据库单屏原图；保留原水印"
+      }
+    },
+    {
+      "material_id": "mat-cap-mob-1e23ec61-bb07-49bc-bfa2-167af421c084",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_viewport",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_date": "来源版本日期未核实",
+        "capture_context": "公开UI数据库单屏原图；保留原水印"
+      }
+    },
+    {
+      "material_id": "mat-cap-mob-7920b77b-ce58-4321-b28d-295b54f3c00d",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_viewport",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_date": "来源版本日期未核实",
+        "capture_context": "公开UI数据库单屏原图；保留原水印"
+      }
+    },
+    {
+      "material_id": "mat-cap-ui-812544277753070629",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_viewport",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_date": "来源版本日期未核实",
+        "capture_context": "公开UI数据库单屏原图；保留原水印"
+      }
+    },
+    {
+      "material_id": "mat-cap-ui-812787276873514740",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_viewport",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_date": "来源版本日期未核实",
+        "capture_context": "公开UI数据库单屏原图；保留原水印"
+      }
+    },
+    {
+      "material_id": "mat-cap-ui-004403109497668392",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_viewport",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_date": "来源版本日期未核实",
+        "capture_context": "公开UI数据库单屏原图；保留原水印"
+      }
+    },
+    {
+      "material_id": "mat-cap-mob-5bbf18f3-5f00-41d9-a922-fce9b0e470d3",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_viewport",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_date": "来源版本日期未核实",
+        "capture_context": "公开UI数据库单屏原图；保留原水印"
+      }
+    },
+    {
+      "material_id": "mat-cap-ui-096876602836684120",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_viewport",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_date": "来源版本日期未核实",
+        "capture_context": "公开UI数据库单屏原图；保留原水印"
+      }
+    },
+    {
+      "material_id": "mat-cap-ui-341464133306831189",
+      "labels": {
+        "page_role": "own_account_hub",
+        "path_stage": "first_viewport",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_date": "来源版本日期未核实",
+        "capture_context": "公开UI数据库单屏原图；保留原水印"
+      }
+    }
+  ],
+  "schema_version": 2,
+  "comparison_basis": {
+    "primary_dimension": "首屏主要任务及其信息层级",
+    "rationale": "用户要搜集截图，分组服务于图墙横向参考；地区与版本保留为比较条件。",
+    "scope": "19个独立产品的完整设备视口，不代表当前最新版或全市场覆盖。"
+  }
+}

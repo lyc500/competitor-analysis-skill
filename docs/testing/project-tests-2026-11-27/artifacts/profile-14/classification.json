@@ -1,0 +1,393 @@
+{
+  "classification_status": "ready",
+  "classification_dimension": "个人中心中的主要业务任务",
+  "classification_reason": "本次是截图参考搜集，按页面服务的任务浏览；相同任务内比较布局和登录状态，不作国内外优劣排名。",
+  "groups": [
+    {
+      "id": "group-orders",
+      "name": "购物与消费管理",
+      "reason": "以本人订单与消费凭证为主任务，比较订单入口、账户凭证和服务的摆放；喜茶是餐饮消费的低密度例外。",
+      "material_ids": [
+        "mat-cap-334593707423573702",
+        "mat-cap-993081528122773656",
+        "mat-cap-792439682643464941"
+      ],
+      "asset_ids": [
+        "mat-cap-334593707423573702",
+        "mat-cap-993081528122773656",
+        "mat-cap-792439682643464941"
+      ],
+      "audit": {
+        "inclusion_criteria": "自己的订单入口、消费券卡或交易记录与个人身份同屏。",
+        "shared_mechanism": "从本人身份进入已有消费关系中的订单和凭证。",
+        "adjacent_difference": "内容收藏和学习进度不属于交易记录；云容量与出行安全不以订单管理为首要结构。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-334593707423573702",
+            "reason": "顶部个人身份、客服与设置；会员条在收藏、关注店铺、足迹、作品四项入口上方。 收藏、订单状态和权益分别成区，适合参考购物记录如何组织。"
+          },
+          {
+            "material_id": "mat-cap-993081528122773656",
+            "reason": "顶部昵称、收货地址、设置及省钱月卡横条。 订单状态和个人工具各占一排，下方接活动与商品推荐。"
+          },
+          {
+            "material_id": "mat-cap-792439682643464941",
+            "reason": "昵称茶茶下，以大留白呈现喜茶券、喜卡、喜钱包三个值。 券、卡、钱包先汇总，订单与客服等入口用疏朗的文字列表。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "group-news",
+      "name": "资讯个人入口",
+      "reason": "同属资讯业务的本人中心，比较个人内容、创作入口与账户服务的组织；同产品访客状态紧邻对照。",
+      "material_ids": [
+        "mat-cap-812544277753070629",
+        "mat-cap-182035058108177583",
+        "mat-cap-812787276873514740",
+        "mat-cap-849986124615368465"
+      ],
+      "asset_ids": [
+        "mat-cap-812544277753070629",
+        "mat-cap-182035058108177583",
+        "mat-cap-812787276873514740",
+        "mat-cap-849986124615368465"
+      ],
+      "audit": {
+        "inclusion_criteria": "资讯App的本人中心首屏，含个人内容或个人服务入口。",
+        "shared_mechanism": "用身份摘要连接资讯内容的个人功能导航。",
+        "adjacent_difference": "音乐组直接展示媒体列表，学习组强调记录或成长；本组以资讯个人功能入口为主体。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-812544277753070629",
+            "reason": "头像、昵称与编辑图标在顶部，关注、收藏、浏览三项计数在下。 身份统计下分常用功能和平台服务，适合比较多入口的分区方式。"
+          },
+          {
+            "material_id": "mat-cap-182035058108177583",
+            "reason": "登录/注册按钮占据身份区；关注、收藏、浏览计数和常用功能、平台服务仍展示。 未登录仍保留功能网格和浏览计数，可对照身份区如何替换。"
+          },
+          {
+            "material_id": "mat-cap-812787276873514740",
+            "reason": "昵称MX Design与关注、评论、收藏、标记四项统计位于顶部。 个人内容、创作和服务均用单列入口，与36氪网格形成密度对照。"
+          },
+          {
+            "material_id": "mat-cap-849986124615368465",
+            "reason": "顶部为默认头像和登录/注册。 访客页只保留三项服务，可比较登录前后入口范围的变化。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "group-learning",
+      "name": "学习记录与成长",
+      "reason": "同属学习业务但主任务有差别：豆包爱学偏个人工具导航，多邻国偏成长和好友；保留这个例外作为结构选择。",
+      "material_ids": [
+        "mat-cap-096876602836684120",
+        "mat-cap-133323406851668822",
+        "mat-cap-004403109497668392"
+      ],
+      "asset_ids": [
+        "mat-cap-096876602836684120",
+        "mat-cap-133323406851668822",
+        "mat-cap-004403109497668392"
+      ],
+      "audit": {
+        "inclusion_criteria": "学习产品的本人中心，能看到学习记录、学习身份或成长数据。",
+        "shared_mechanism": "将个人身份与学习经历或下一步学习支持连接。",
+        "adjacent_difference": "币和任务卡只按学习场景比较，不因出现奖励而归入交易订单；多邻国不是课程详情或他人主页。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-096876602836684120",
+            "reason": "昵称设计师mx下显示初一；金币商城显示3金币。 金币与任务并排成卡，学习记录等个人工具另用列表。"
+          },
+          {
+            "material_id": "mat-cap-133323406851668822",
+            "reason": "立即登录及登录体验更多功能位于身份区。 保留功能名称，并在金币与任务卡上说明登录后查看。"
+          },
+          {
+            "material_id": "mat-cap-004403109497668392",
+            "reason": "大幅个人头像配装扮和设置图标；昵称、用户名及加入年份可见。 大头像、学习概览与添加好友共同突出学习身份和成长。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "group-music",
+      "name": "音乐收藏与最近",
+      "reason": "同一酷狗畅听版的登录前后对照，展示自己的音乐入口及已有最近记录；不是两个独立竞品。",
+      "material_ids": [
+        "mat-cap-341464133306831189",
+        "mat-cap-438158835260733576"
+      ],
+      "asset_ids": [
+        "mat-cap-341464133306831189",
+        "mat-cap-438158835260733576"
+      ],
+      "audit": {
+        "inclusion_criteria": "完整音乐我的首屏，收藏、下载或最近内容已呈现。",
+        "shared_mechanism": "个人内容可直接浏览，同时保持播放上下文。",
+        "adjacent_difference": "只含同产品状态对照；不能推广为音乐行业共性，也不同于以功能入口为主的资讯中心。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-341464133306831189",
+            "reason": "昵称旁有SVIP标识，下方有乐龄和试听/权益横条。 收藏、下载和最近歌曲直接出现在个人页，底部持续显示播放器。"
+          },
+          {
+            "material_id": "mat-cap-438158835260733576",
+            "reason": "身份区显示立即登录；我喜欢与已下载入口仍保留。 未登录仍显示最近歌曲，可对照个人内容与账号状态的关系。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "group-storage",
+      "name": "云存储账户",
+      "reason": "单独保留云容量、设备和备份管理的业务任务；不因含套餐就与订单或出行服务混为一组。",
+      "material_ids": [
+        "mat-cap-cand-refero-607ee578-a8f6-4a90-b0b4-834ca7283def"
+      ],
+      "asset_ids": [
+        "mat-cap-cand-refero-607ee578-a8f6-4a90-b0b4-834ca7283def"
+      ],
+      "audit": {
+        "inclusion_criteria": "本人账户中心可见存储用量和资源管理入口。",
+        "shared_mechanism": "身份、套餐与资源使用状态相连。",
+        "adjacent_difference": "Uber展示出行安全与服务，并无云存储资源模型；本组只有一个独立案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-cand-refero-607ee578-a8f6-4a90-b0b4-834ca7283def",
+            "reason": "Account标题、John Doe、Edit profile及邮箱共同确认本人账户。 套餐、空间用量和设备信息独立成区，把资源状态接到管理入口。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "group-mobility",
+      "name": "出行账户",
+      "reason": "单独保留帮助、安全、支付与出行服务并置的账户模型，历史画面只作结构参考。",
+      "material_ids": [
+        "mat-cap-uber-account"
+      ],
+      "asset_ids": [
+        "mat-cap-uber-account"
+      ],
+      "audit": {
+        "inclusion_criteria": "本人Account首屏显示出行帮助、安全、支付及服务。",
+        "shared_mechanism": "将账户身份与出行后的保障、支付和服务连接。",
+        "adjacent_difference": "有钱包不等同于电商订单或云资源管理；本组只有一个历史案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-uber-account",
+            "reason": "Account底栏选中，顶部显示本人姓名、4.91评分、Verified与Personal切换入口。 帮助、钱包、安全和消息先集中成四个按钮，再展示出行服务卡片。"
+          }
+        ]
+      }
+    }
+  ],
+  "material_labels": [
+    {
+      "material_id": "mat-cap-812544277753070629",
+      "labels": {
+        "page_role": "own_profile_center",
+        "path_stage": "personal_center_first_screen",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "semantic_login_state": "logged_in",
+        "asset_origin": "数据库单屏图片导出；不是本次真机实拍",
+        "version_date": "来源未核实，不视为当前最新版",
+        "asset_resolution": "公开预览，480/488像素宽"
+      }
+    },
+    {
+      "material_id": "mat-cap-182035058108177583",
+      "labels": {
+        "page_role": "own_profile_center",
+        "path_stage": "personal_center_first_screen",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_out",
+        "semantic_login_state": "logged_out_complete",
+        "asset_origin": "数据库单屏图片导出；不是本次真机实拍",
+        "version_date": "来源未核实，不视为当前最新版",
+        "asset_resolution": "公开预览，480/488像素宽"
+      }
+    },
+    {
+      "material_id": "mat-cap-812787276873514740",
+      "labels": {
+        "page_role": "own_profile_center",
+        "path_stage": "personal_center_first_screen",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "semantic_login_state": "logged_in",
+        "asset_origin": "数据库单屏图片导出；不是本次真机实拍",
+        "version_date": "来源未核实，不视为当前最新版",
+        "asset_resolution": "公开预览，480/488像素宽"
+      }
+    },
+    {
+      "material_id": "mat-cap-849986124615368465",
+      "labels": {
+        "page_role": "own_profile_center",
+        "path_stage": "personal_center_first_screen",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_out",
+        "semantic_login_state": "logged_out_complete",
+        "asset_origin": "数据库单屏图片导出；不是本次真机实拍",
+        "version_date": "来源未核实，不视为当前最新版",
+        "asset_resolution": "公开预览，480/488像素宽"
+      }
+    },
+    {
+      "material_id": "mat-cap-096876602836684120",
+      "labels": {
+        "page_role": "own_profile_center",
+        "path_stage": "personal_center_first_screen",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "semantic_login_state": "logged_in",
+        "asset_origin": "数据库单屏图片导出；不是本次真机实拍",
+        "version_date": "来源未核实，不视为当前最新版",
+        "asset_resolution": "公开预览，480/488像素宽"
+      }
+    },
+    {
+      "material_id": "mat-cap-133323406851668822",
+      "labels": {
+        "page_role": "own_profile_center",
+        "path_stage": "personal_center_first_screen",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_out",
+        "semantic_login_state": "logged_out_complete",
+        "asset_origin": "数据库单屏图片导出；不是本次真机实拍",
+        "version_date": "来源未核实，不视为当前最新版",
+        "asset_resolution": "公开预览，480/488像素宽"
+      }
+    },
+    {
+      "material_id": "mat-cap-004403109497668392",
+      "labels": {
+        "page_role": "own_profile_center",
+        "path_stage": "personal_center_first_screen",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "semantic_login_state": "logged_in",
+        "asset_origin": "数据库单屏图片导出；不是本次真机实拍",
+        "version_date": "来源未核实，不视为当前最新版",
+        "asset_resolution": "公开预览，480/488像素宽"
+      }
+    },
+    {
+      "material_id": "mat-cap-341464133306831189",
+      "labels": {
+        "page_role": "own_profile_center",
+        "path_stage": "personal_center_first_screen",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "semantic_login_state": "logged_in",
+        "asset_origin": "数据库单屏图片导出；不是本次真机实拍",
+        "version_date": "来源未核实，不视为当前最新版",
+        "asset_resolution": "公开预览，480/488像素宽"
+      }
+    },
+    {
+      "material_id": "mat-cap-438158835260733576",
+      "labels": {
+        "page_role": "own_profile_center",
+        "path_stage": "personal_center_first_screen",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_out",
+        "semantic_login_state": "logged_out_complete",
+        "asset_origin": "数据库单屏图片导出；不是本次真机实拍",
+        "version_date": "来源未核实，不视为当前最新版",
+        "asset_resolution": "公开预览，480/488像素宽"
+      }
+    },
+    {
+      "material_id": "mat-cap-334593707423573702",
+      "labels": {
+        "page_role": "own_profile_center",
+        "path_stage": "personal_center_first_screen",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "semantic_login_state": "logged_in",
+        "asset_origin": "数据库单屏图片导出；不是本次真机实拍",
+        "version_date": "UI Notes：2023年9月，v10.28",
+        "asset_resolution": "来源完整单屏资源",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-993081528122773656",
+      "labels": {
+        "page_role": "own_profile_center",
+        "path_stage": "personal_center_first_screen",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "semantic_login_state": "logged_in",
+        "asset_origin": "数据库单屏图片导出；不是本次真机实拍",
+        "version_date": "UI Notes：2026年9月，v8.25（来源标注）",
+        "asset_resolution": "来源完整单屏资源"
+      }
+    },
+    {
+      "material_id": "mat-cap-792439682643464941",
+      "labels": {
+        "page_role": "own_profile_center",
+        "path_stage": "personal_center_first_screen",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "semantic_login_state": "logged_in",
+        "asset_origin": "数据库单屏图片导出；不是本次真机实拍",
+        "version_date": "UI Notes：2026年8月，v4.5（来源标注）",
+        "asset_resolution": "来源完整单屏资源"
+      }
+    },
+    {
+      "material_id": "mat-cap-cand-refero-607ee578-a8f6-4a90-b0b4-834ca7283def",
+      "labels": {
+        "page_role": "own_profile_center",
+        "path_stage": "personal_center_first_screen",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "semantic_login_state": "logged_in",
+        "asset_origin": "数据库单屏图片导出；不是本次真机实拍",
+        "version_date": "来源未核实，不视为当前最新版",
+        "asset_resolution": "公开预览，480/488像素宽"
+      }
+    },
+    {
+      "material_id": "mat-cap-uber-account",
+      "labels": {
+        "page_role": "own_profile_center",
+        "path_stage": "personal_center_first_screen",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "semantic_login_state": "logged_in",
+        "asset_origin": "数据库单屏图片导出；不是本次真机实拍",
+        "version_date": "文件名标注2025-11-17；App版本未知；集合更新日期不等于截图日期",
+        "asset_resolution": "来源完整单屏资源",
+        "version_status": "historical_version"
+      }
+    }
+  ],
+  "schema_version": 2,
+  "comparison_basis": {
+    "primary_dimension": "用户在我的页要处理的个人内容与业务任务",
+    "rationale": "避免只因出现会员、钱包或服务而把不同业务机制归为一类。",
+    "scope": "10个产品的14张iOS本人中心完整单屏；含4组同产品登录状态对照。"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-11-13T10:38:47.618823+00:00",
+  "status": "passed",
+  "checks": [
+    "original Skill classification v2 and analysis v2 contracts passed",
+    "45 accepted materials, 11 products; 12 visual cases including one ordinary purchase reference",
+    "all anchors, image references and local audit links resolve; every image appears once",
+    "all 45 copied images match source bytes; original proportions retained",
+    "new attempt → candidate → capture → semantic review → material → classification chain resolves; 22 accepted / 13 rejected",
+    "all 1289 original V1 files have identical SHA256 values"
+  ],
+  "semantic_review": {
+    "review_type": "agent_self_review",
+    "independent": false
+  },
+  "browser_qa": "browser-qa.json",
+  "network_qa": "lan-access.json",
+  "v1_changed_files": []
+}

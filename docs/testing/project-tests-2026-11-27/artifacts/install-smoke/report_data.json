@@ -1,0 +1,394 @@
+{
+  "task": {
+    "raw_request": "比较入口",
+    "research_goal": "用户原始长需求不应冒充结论",
+    "target_page": "功能页",
+    "regions": [
+      "CN"
+    ],
+    "specified_products": [
+      "产品A"
+    ],
+    "assumptions": [],
+    "needs_clarification": false,
+    "task_status": "ready",
+    "planning_strategy": "user_only",
+    "competitors": [
+      {
+        "product_name": "产品A",
+        "region": "CN",
+        "product_type": "工具",
+        "platform": "Web",
+        "target_page": "功能页",
+        "planning_source": "user_specified",
+        "priority": "high",
+        "reason": "指定"
+      }
+    ],
+    "target_surface": "user_specified",
+    "request": "比较入口"
+  },
+  "materials": [
+    {
+      "id": "mat-a",
+      "product_name": "产品A",
+      "page_name": "功能页",
+      "image_path": "assets/59a306255564c1ab.png",
+      "source_type": "user_upload",
+      "collection_method": "user_provided",
+      "provenance": "user_upload",
+      "collection_status": "collected",
+      "semantic_status": "accepted",
+      "quality_status": "accepted",
+      "semantic_reason": "语义审核依据",
+      "quality_reason": "机械质量依据",
+      "notes": "历史与版本说明",
+      "region": "CN",
+      "product_type": "工具",
+      "platform": "Web",
+      "source_url": ""
+    }
+  ],
+  "classification": {
+    "classification_status": "ready",
+    "classification_dimension": "操作层级",
+    "classification_reason": "审核维度解释",
+    "groups": [
+      {
+        "id": "group-main",
+        "name": "主操作成行",
+        "reason": "归组审核理由，不是读者结论",
+        "material_ids": [
+          "mat-a"
+        ],
+        "asset_ids": [
+          "mat-a"
+        ]
+      }
+    ],
+    "material_labels": [
+      {
+        "material_id": "mat-a",
+        "labels": {
+          "state": "loaded"
+        }
+      }
+    ]
+  },
+  "fallback_requests": [],
+  "evidence_statistics": {
+    "sources": {
+      "attempted": 0,
+      "access_status": {
+        "accessible": 0,
+        "blocked": 0,
+        "empty": 0,
+        "error": 0,
+        "login_required": 0,
+        "paywall": 0,
+        "unknown": 0
+      },
+      "unknown_access": 0
+    },
+    "candidates": {
+      "accepted": 0,
+      "rejected": 0,
+      "not_reviewed": 0
+    },
+    "semantic_reviews": {
+      "accepted": 0,
+      "rejected": 0,
+      "not_reviewed": 0
+    },
+    "materials": {
+      "collected": 1,
+      "rejected": 0,
+      "pending": 0,
+      "needs_manual_capture": 0,
+      "unavailable": 0
+    },
+    "fallback": {
+      "resolved": 0,
+      "open": 0
+    },
+    "coverage": {
+      "planned_product_count": 1,
+      "products_with_collected_material": 1,
+      "products_without_collected_material": 0,
+      "pending_candidate_count": 0,
+      "source_access_boundary_count": 0
+    }
+  },
+  "coverage_boundary": {
+    "planned_product_count": 1,
+    "products_with_collected_material": 1,
+    "products_without_collected_material": 0,
+    "pending_candidate_count": 0,
+    "source_access_boundary_count": 0
+  },
+  "excluded_summary": {
+    "rejected": 0,
+    "pending": 0,
+    "unavailable": 0
+  },
+  "analysis": {
+    "schema_version": 2,
+    "title": "入口层级比较",
+    "research": {
+      "question": "怎样减少查找层级？",
+      "scope": "一个完整目标页面",
+      "goals": [],
+      "constraints": []
+    },
+    "analysis_process": {
+      "material_observations": [
+        {
+          "id": "obs-a",
+          "material_id": "mat-a",
+          "visible_facts": [
+            "主要操作独立成行，辅助入口位于其后"
+          ],
+          "evidence_boundaries": [
+            "截图只能证明当前可见结构"
+          ]
+        }
+      ],
+      "comparisons": [],
+      "current_state": {
+        "id": "current-analysis",
+        "user_provided_facts": [
+          "用户希望减少辅助入口对主要任务的干扰"
+        ],
+        "goal_relationship": "入口同权会削弱本次需要突出的主要任务",
+        "inferences": [
+          "可先按本次目标区分主要操作和辅助入口"
+        ],
+        "reference_claim_ids": [
+          "material-focus"
+        ],
+        "evidence_boundaries": [
+          "没有访问频率数据，不能据此判断入口高频或低频"
+        ]
+      }
+    },
+    "overall": {
+      "id": "overall",
+      "kind": "inference",
+      "statement": "主要操作独立成行，适合先处理当前任务再浏览辅助入口",
+      "evidence_refs": [
+        {
+          "kind": "material",
+          "id": "mat-a"
+        }
+      ],
+      "analysis_refs": [
+        "obs-a"
+      ],
+      "recommendation": "按当前研究目标选择该做法",
+      "applicability": "可见任务和页面状态与证据一致时",
+      "limitations": "静态截图不能证明使用频率或行为效果"
+    },
+    "key_findings": [
+      {
+        "id": "finding",
+        "kind": "observation",
+        "statement": "主要操作位于辅助入口之前",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-a"
+          }
+        ],
+        "analysis_refs": [
+          "obs-a"
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "group_id": "group-main",
+        "takeaway": {
+          "id": "group-takeaway",
+          "kind": "inference",
+          "statement": "重点比较主操作是否与当前任务一致，而不是比较入口数量",
+          "evidence_refs": [
+            {
+              "kind": "group",
+              "id": "group-main"
+            }
+          ],
+          "analysis_refs": [
+            "obs-a"
+          ],
+          "recommendation": "按当前研究目标选择该做法",
+          "applicability": "可见任务和页面状态与证据一致时",
+          "limitations": "静态截图不能证明使用频率或行为效果"
+        }
+      }
+    ],
+    "materials": [
+      {
+        "material_id": "mat-a",
+        "insight": {
+          "id": "material-focus",
+          "kind": "inference",
+          "statement": "主操作独立成行，可用于验证当前任务是否需要一级入口",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-a"
+            }
+          ],
+          "analysis_refs": [
+            "obs-a"
+          ],
+          "recommendation": "按当前研究目标选择该做法",
+          "applicability": "可见任务和页面状态与证据一致时",
+          "limitations": "静态截图不能证明使用频率或行为效果"
+        }
+      }
+    ],
+    "synthesis": {
+      "findings": [
+        {
+          "id": "summary",
+          "kind": "inference",
+          "statement": "先确认主任务，再决定哪些入口保留在首层",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-a"
+            }
+          ],
+          "analysis_refs": [
+            "obs-a"
+          ],
+          "recommendation": "按当前研究目标选择该做法",
+          "applicability": "可见任务和页面状态与证据一致时",
+          "limitations": "静态截图不能证明使用频率或行为效果"
+        }
+      ],
+      "validation_questions": [
+        {
+          "id": "check",
+          "kind": "question",
+          "statement": "哪些入口在目标任务中实际被使用？",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-a"
+            }
+          ],
+          "analysis_refs": [
+            "obs-a"
+          ]
+        }
+      ]
+    },
+    "information_gaps": [],
+    "coverage_assessment": {
+      "status": "limited",
+      "summary": "当前只有一个独立案例，只能作为方向参考",
+      "research_question": "怎样减少查找层级？",
+      "questions": [
+        {
+          "id": "q-layer",
+          "question": "主要操作与辅助入口如何分层",
+          "material_ids": [
+            "mat-a"
+          ],
+          "comparison_ids": [],
+          "strategies": [
+            "主要操作独立成行"
+          ],
+          "status": "single_case"
+        }
+      ],
+      "gaps": [
+        {
+          "reason": "discovery_insufficient",
+          "detail": "缺少第二个独立案例",
+          "question_ids": [
+            "q-layer"
+          ],
+          "source_attempt_ids": []
+        }
+      ],
+      "user_decision": {
+        "status": "not_required",
+        "research_question": "怎样减少查找层级？",
+        "provenance": "not_required"
+      }
+    },
+    "current_state": {
+      "id": "current",
+      "description": "用户提供的现状说明：入口并列",
+      "images": [
+        {
+          "id": "current-image",
+          "image_path": "assets/current-32b91d0b63014d6c.png",
+          "caption": "用户现状"
+        }
+      ],
+      "regions": [
+        {
+          "id": "current-actions",
+          "image_id": "current-image",
+          "label": "功能入口区",
+          "visible_fact": "多个入口以相同尺寸连续排列"
+        }
+      ],
+      "findings": [
+        {
+          "id": "current-finding",
+          "kind": "inference",
+          "statement": "现状没有区分本次目标与辅助入口",
+          "evidence_refs": [
+            {
+              "kind": "current_state",
+              "id": "current-actions"
+            }
+          ],
+          "analysis_refs": [
+            "current-analysis"
+          ],
+          "recommendation": "按当前研究目标选择该做法",
+          "applicability": "可见任务和页面状态与证据一致时",
+          "limitations": "静态截图不能证明使用频率或行为效果"
+        }
+      ]
+    },
+    "quality_review": {
+      "review_type": "agent_self_review",
+      "independent": false,
+      "reviewed_claim_ids": [
+        "overall",
+        "finding",
+        "group-takeaway",
+        "material-focus",
+        "summary",
+        "check",
+        "current-finding"
+      ],
+      "checks": {
+        "evidence_supported": true,
+        "reference_value_clear": true,
+        "research_relevant": true,
+        "exceptions_considered": true,
+        "duplicates_resolved": true,
+        "generic_claims_removed": true
+      },
+      "edits": [],
+      "notes": [
+        "该记录只证明完成 Agent 人工复核，不是独立质量验证"
+      ]
+    }
+  },
+  "report_schema_version": 1,
+  "generation": {
+    "mode": "formal",
+    "analysis_status": "provided",
+    "analysis_standard": "v2_agent_self_review",
+    "standard_acceptance": "not_assessed"
+  }
+}

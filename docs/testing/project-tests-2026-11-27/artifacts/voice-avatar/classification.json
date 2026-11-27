@@ -1,0 +1,123 @@
+{
+  "classification_status": "ready",
+  "classification_dimension": "声音反馈与头像的空间关系及表现形式",
+  "classification_reason": "围绕用户大头像布局，区分外沿形变、旁置波形和多人识别光环；不按产品地区分组。",
+  "groups": [
+    {
+      "id": "avatar-ripple",
+      "name": "头像外沿波纹",
+      "reason": "围绕头像的半透明有机轮廓，原片可见形变。",
+      "material_ids": [
+        "mat-tg-active"
+      ],
+      "asset_ids": [
+        "mat-tg-active"
+      ],
+      "audit": {
+        "inclusion_criteria": "围绕头像的半透明有机轮廓，原片可见形变。",
+        "shared_mechanism": "波纹直接依附头像轮廓",
+        "adjacent_difference": "头像旁独立条形波形不在此组。",
+        "member_reasons": [
+          {
+            "material_id": "mat-tg-active",
+            "reason": "围绕头像的半透明有机轮廓，原片可见形变。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "adjacent-wave",
+      "name": "头像旁独立声波",
+      "reason": "头像旁显示一排点线及高低不等的波形柱。",
+      "material_ids": [
+        "mat-wa-active"
+      ],
+      "asset_ids": [
+        "mat-wa-active"
+      ],
+      "audit": {
+        "inclusion_criteria": "头像旁显示一排点线及高低不等的波形柱。",
+        "shared_mechanism": "身份图像与声波形状在卡片内并列",
+        "adjacent_difference": "只强化头像边缘、不显示独立声波的案例不在此组。",
+        "member_reasons": [
+          {
+            "material_id": "mat-wa-active",
+            "reason": "头像旁显示一排点线及高低不等的波形柱。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "speaker-halo",
+      "name": "发言者渐变光环",
+      "reason": "语音房顶部Amanda头像外有蓝紫色高亮轮廓，其他头像无同等光环。",
+      "material_ids": [
+        "mat-fb-active"
+      ],
+      "asset_ids": [
+        "mat-fb-active"
+      ],
+      "audit": {
+        "inclusion_criteria": "语音房顶部Amanda头像外有蓝紫色高亮轮廓，其他头像无同等光环。",
+        "shared_mechanism": "用头像边缘高亮区分多人状态",
+        "adjacent_difference": "单人沉浸通话与独立波形卡片不混作语音房。",
+        "member_reasons": [
+          {
+            "material_id": "mat-fb-active",
+            "reason": "语音房顶部Amanda头像外有蓝紫色高亮轮廓，其他头像无同等光环。"
+          }
+        ]
+      }
+    }
+  ],
+  "material_labels": [
+    {
+      "material_id": "mat-tg-active",
+      "labels": {
+        "page_role": "一对一语音通话",
+        "path_stage": "已接通/房间进行中",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "source_date": "2023-12-31",
+        "version": "2023年官方演示",
+        "evidence_type": "官方视频原速片段；可见轮廓变化，声画同步未知"
+      }
+    },
+    {
+      "material_id": "mat-wa-active",
+      "labels": {
+        "page_role": "群组语音通话",
+        "path_stage": "已接通/房间进行中",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "source_date": "2022-02-19",
+        "version": "iOS beta 22.5.0.70",
+        "evidence_type": "完整静态截图；实时声波功能另有官方文字佐证"
+      }
+    },
+    {
+      "material_id": "mat-fb-active",
+      "labels": {
+        "page_role": "历史语音房延展",
+        "path_stage": "已接通/房间进行中",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "source_date": "2021-06-21",
+        "version": "Live Audio Rooms上线时期",
+        "evidence_type": "官方静态发布素材；不代表现有版本"
+      }
+    }
+  ],
+  "schema_version": 2,
+  "comparison_basis": {
+    "primary_dimension": "如何让头像传达实时语音状态",
+    "rationale": "比较声音反馈的位置、视觉占用与人物识别；版本、通话人数和动态证据分别作为条件。",
+    "scope": "已接通移动语音界面；Facebook仅为历史语音房延展。"
+  }
+}

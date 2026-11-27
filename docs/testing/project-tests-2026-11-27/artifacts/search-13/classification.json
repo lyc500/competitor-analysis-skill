@@ -1,0 +1,329 @@
+{
+  "classification_status": "ready",
+  "classification_dimension": "搜索阶段与页面承担的查找任务",
+  "classification_reason": "先隔离输入前与已加载结果，再按可见查找方式归组；地区保留为卡片标签，不把同一App的重复页视为独立产品。",
+  "groups": [
+    {
+      "id": "discovery-text",
+      "name": "搜索发现 · 热词与榜单",
+      "reason": "搜索框尚未提交，主体用文字推荐或榜单给出搜索方向。",
+      "material_ids": [
+        "mat-cap-cn-040111883183137917",
+        "mat-cap-cn-239599899659689297",
+        "mat-cap-cn-325011932937479043"
+      ],
+      "asset_ids": [
+        "mat-cap-cn-040111883183137917",
+        "mat-cap-cn-239599899659689297",
+        "mat-cap-cn-325011932937479043"
+      ],
+      "audit": {
+        "inclusion_criteria": "搜索框尚未提交，主体用文字推荐或榜单给出搜索方向。",
+        "shared_mechanism": "以可点词条和排序内容作为无查询时的起点。",
+        "adjacent_difference": "与视觉主题组相比依赖短词和名次；与结果组相比没有已提交查询。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-cn-040111883183137917",
+            "reason": "热词之后接作品榜，把不知道搜什么的用户引向具体书名。 路径与状态见逐图审核。"
+          },
+          {
+            "material_id": "mat-cap-cn-239599899659689297",
+            "reason": "历史、推荐问题和热榜分层摆放，可比较三种查找起点。 路径与状态见逐图审核。"
+          },
+          {
+            "material_id": "mat-cap-cn-325011932937479043",
+            "reason": "车型词条与销量榜并列，搜索入口也承担选车浏览。 路径与状态见逐图审核。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "discovery-file",
+      "name": "搜索发现 · 文件与最近操作",
+      "reason": "输入前以文件类型和最近操作作为范围入口。",
+      "material_ids": [
+        "mat-cap-cn-000639345333241040"
+      ],
+      "asset_ids": [
+        "mat-cap-cn-000639345333241040"
+      ],
+      "audit": {
+        "inclusion_criteria": "输入前以文件类型和最近操作作为范围入口。",
+        "shared_mechanism": "从文件属性与用户记忆切入查找。",
+        "adjacent_difference": "侧重找已知文件，不是热榜或兴趣内容发现。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-cn-000639345333241040",
+            "reason": "用“最近做过什么”和文件类型缩小范围，适合找已知文件。 路径与状态见逐图审核。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "discovery-visual",
+      "name": "搜索发现 · 类型与视觉主题",
+      "reason": "输入前以大面积封面或专题图给出探索方向。",
+      "material_ids": [
+        "mat-cap-spotify-discovery",
+        "mat-cap-pinterest-discovery"
+      ],
+      "asset_ids": [
+        "mat-cap-spotify-discovery",
+        "mat-cap-pinterest-discovery"
+      ],
+      "audit": {
+        "inclusion_criteria": "输入前以大面积封面或专题图给出探索方向。",
+        "shared_mechanism": "把可浏览分类和主题内容放在搜索框下。",
+        "adjacent_difference": "区别于文字榜单，也不包含已提交查询的结果。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-spotify-discovery",
+            "reason": "常听类型与完整分类分区，可比较无需输入的音乐发现。 路径与状态见逐图审核。"
+          },
+          {
+            "material_id": "mat-cap-pinterest-discovery",
+            "reason": "搜索框下直接展示视觉主题，用图片帮助用户形成搜索方向。 路径与状态见逐图审核。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "results-mixed",
+      "name": "搜索结果 · 综合与内容分类",
+      "reason": "可见查询与加载内容，并提供多类型切换或完整类别入口。",
+      "material_ids": [
+        "mat-cap-cn-566060765477449935",
+        "mat-cap-cn-303979190798404008",
+        "mat-cap-spotify-mixed-results"
+      ],
+      "asset_ids": [
+        "mat-cap-cn-566060765477449935",
+        "mat-cap-cn-303979190798404008",
+        "mat-cap-spotify-mixed-results"
+      ],
+      "audit": {
+        "inclusion_criteria": "可见查询与加载内容，并提供多类型切换或完整类别入口。",
+        "shared_mechanism": "先聚合多种匹配，再提供按内容类型深入的路径。",
+        "adjacent_difference": "与范围结果组不同，仍承担多个内容类别之间的分流；Spotify是下段。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-cn-566060765477449935",
+            "reason": "内容类型、排序和筛选分层放置，结果卡突出命中词。 路径与状态见逐图审核。"
+          },
+          {
+            "material_id": "mat-cap-cn-303979190798404008",
+            "reason": "综合结果先给品牌与车型，再接资讯，兼顾找车和读内容。 路径与状态见逐图审核。"
+          },
+          {
+            "material_id": "mat-cap-spotify-mixed-results",
+            "reason": "综合结果下段用“See all”进入完整类别，保留歌曲播放条。 路径与状态见逐图审核。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "results-scoped",
+      "name": "搜索结果 · 限定范围与当前任务",
+      "reason": "结果已限定素材类型、歌单类型或单篇文档；搜索内容可直接承接当前任务。",
+      "material_ids": [
+        "mat-cap-cn-802166209579519510",
+        "mat-cap-cn-333660062646119993",
+        "mat-cap-spotify-playlist-results",
+        "mat-cap-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936"
+      ],
+      "asset_ids": [
+        "mat-cap-cn-802166209579519510",
+        "mat-cap-cn-333660062646119993",
+        "mat-cap-spotify-playlist-results",
+        "mat-cap-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936"
+      ],
+      "audit": {
+        "inclusion_criteria": "结果已限定素材类型、歌单类型或单篇文档；搜索内容可直接承接当前任务。",
+        "shared_mechanism": "在明确范围内用贴近任务的结果字段和动作继续操作。",
+        "adjacent_difference": "不将创作素材、歌单子页或文档内查找当作全站综合结果；只比较范围标识和内容呈现。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-cn-802166209579519510",
+            "reason": "视频结果保留时长和已选素材，查找过程能接回创作任务。 路径与状态见逐图审核。"
+          },
+          {
+            "material_id": "mat-cap-cn-333660062646119993",
+            "reason": "图片结果去掉视频时长，保留同一套选中与添加动作。 路径与状态见逐图审核。"
+          },
+          {
+            "material_id": "mat-cap-spotify-playlist-results",
+            "reason": "进入歌单类别后以大封面网格展示结果，标题交代搜索范围。 路径与状态见逐图审核。"
+          },
+          {
+            "material_id": "mat-cap-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936",
+            "reason": "文档内查找用高亮片段、页码和总数帮助定位具体段落。 路径与状态见逐图审核。"
+          }
+        ]
+      }
+    }
+  ],
+  "material_labels": [
+    {
+      "material_id": "mat-cap-cn-040111883183137917",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "search_input_before",
+        "interaction_stage": "input_before",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "scope": "内容搜索",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-cn-239599899659689297",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "search_input_before",
+        "interaction_stage": "input_before",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "scope": "内容搜索",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-cn-325011932937479043",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "search_input_before",
+        "interaction_stage": "input_before",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "scope": "内容搜索",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-cn-000639345333241040",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "search_input_before",
+        "interaction_stage": "input_before",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "scope": "内容搜索",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-spotify-discovery",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "search_input_before",
+        "interaction_stage": "input_before",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "scope": "内容搜索",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-pinterest-discovery",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "search_input_before",
+        "interaction_stage": "input_before",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "scope": "内容搜索",
+        "version_status": "version_unverified"
+      }
+    },
+    {
+      "material_id": "mat-cap-cn-566060765477449935",
+      "labels": {
+        "page_role": "search_results",
+        "path_stage": "search_results",
+        "interaction_stage": "submitted_loaded",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "scope": "内容搜索",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-cn-303979190798404008",
+      "labels": {
+        "page_role": "search_results",
+        "path_stage": "search_results",
+        "interaction_stage": "submitted_loaded",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "scope": "内容搜索",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-spotify-mixed-results",
+      "labels": {
+        "page_role": "search_results",
+        "path_stage": "search_results_scrolled_lower",
+        "interaction_stage": "submitted_loaded",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "scope": "内容搜索",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-cn-802166209579519510",
+      "labels": {
+        "page_role": "search_results",
+        "path_stage": "creation_asset_tab_results",
+        "interaction_stage": "submitted_loaded",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "scope": "创作素材",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-cn-333660062646119993",
+      "labels": {
+        "page_role": "search_results",
+        "path_stage": "creation_asset_tab_results",
+        "interaction_stage": "submitted_loaded",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "scope": "创作素材",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-spotify-playlist-results",
+      "labels": {
+        "page_role": "search_results",
+        "path_stage": "playlist_tab_results",
+        "interaction_stage": "submitted_loaded",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "scope": "内容搜索",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936",
+      "labels": {
+        "page_role": "search_results",
+        "path_stage": "document_search_sheet",
+        "interaction_stage": "submitted_loaded",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "scope": "单篇文档",
+        "version_status": "version_unverified"
+      }
+    }
+  ],
+  "schema_version": 2,
+  "comparison_basis": {
+    "primary_dimension": "搜索阶段与查找任务",
+    "rationale": "宽泛截图收集按阶段浏览，再比较同阶段中搜索范围、内容字段和下一步动作。",
+    "scope": "只包含已审核完整iOS单屏；创作素材、歌单和文档内查找明确保留子页边界。"
+  }
+}

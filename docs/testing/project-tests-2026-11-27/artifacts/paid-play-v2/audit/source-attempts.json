@@ -1,0 +1,787 @@
+[
+  {
+    "id": "attempt-01-popmart-ocr-scroll1",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "泡泡玛特"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "泡泡玛特",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见60个截图链接和60个App入口，时间2026-11-13T09:02:28.736Z；DOM及滚动批次见discovery/01-popmart-ocr-scroll1.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-01-popmart-ocr-scroll2",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "泡泡玛特"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "泡泡玛特",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见80个截图链接和80个App入口，时间2026-11-13T09:02:43.874Z；DOM及滚动批次见discovery/01-popmart-ocr-scroll2.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-01-popmart-ocr",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "泡泡玛特"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "泡泡玛特",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见40个截图链接和40个App入口，时间2026-11-13T09:02:13.274Z；DOM及滚动批次见discovery/01-popmart-ocr.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-02-qiandao-draw-scroll1",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/227735229270007457?ocr=%E6%8A%BD",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "抽"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "抽",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见40个截图链接和47个App入口，时间2026-11-13T09:05:34.718Z；DOM及滚动批次见discovery/02-qiandao-draw-scroll1.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-02-qiandao-draw",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/227735229270007457?ocr=%E6%8A%BD",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "抽"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "抽",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见40个截图链接和47个App入口，时间2026-11-13T09:04:08.685Z；DOM及滚动批次见discovery/02-qiandao-draw.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-03-groupbuy-scroll1",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E6%8B%BC%E5%9B%A2&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "拼团"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "拼团",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见60个截图链接和60个App入口，时间2026-11-13T09:07:36.948Z；DOM及滚动批次见discovery/03-groupbuy-scroll1.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-03-groupbuy-scroll2",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E6%8B%BC%E5%9B%A2&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "拼团"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "拼团",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见80个截图链接和80个App入口，时间2026-11-13T09:08:05.268Z；DOM及滚动批次见discovery/03-groupbuy-scroll2.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-03-groupbuy",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E6%8B%BC%E5%9B%A2&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "拼团"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "拼团",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见40个截图链接和40个App入口，时间2026-11-13T09:06:34.633Z；DOM及滚动批次见discovery/03-groupbuy.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-04-pdd-launch",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/013020041511051719?ocr=%E5%8F%91%E8%B5%B7%E6%8B%BC%E5%8D%95",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "发起拼单"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "发起拼单",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见5个截图链接和48个App入口，时间2026-11-13T09:08:37.994Z；DOM及滚动批次见discovery/04-pdd-launch.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-05-dewu-lottery",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/001553626026924515?ocr=%E6%8A%BD%E7%AD%BE",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "抽签"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "抽签",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": false,
+    "access_status": "empty",
+    "observed_scope": "保存所见0个截图链接和50个App入口，时间2026-11-13T09:09:39.263Z；DOM及滚动批次见discovery/05-dewu-lottery.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-06-stars",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E9%9B%86%E6%98%9F&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "集星"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "集星",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见13个截图链接和13个App入口，时间2026-11-13T09:10:45.612Z；DOM及滚动批次见discovery/06-stars.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-07-starbucks-app",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E6%98%9F%E5%B7%B4%E5%85%8B&type=app",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "星巴克"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "星巴克",
+    "search_mode": "app",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": false,
+    "access_status": "empty",
+    "observed_scope": "保存所见0个截图链接和0个App入口，时间2026-11-13T09:11:02.337Z；DOM及滚动批次见discovery/07-starbucks-app.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-08-eleme-freeorder",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/203958258095876332?ocr=%E5%85%8D%E5%8D%95",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "免单"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "免单",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见9个截图链接和42个App入口，时间2026-11-13T09:11:52.473Z；DOM及滚动批次见discovery/08-eleme-freeorder.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-09-stamps",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E9%9B%86%E7%82%B9&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "集点"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "集点",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见12个截图链接和12个App入口，时间2026-11-13T09:12:21.200Z；DOM及滚动批次见discovery/09-stamps.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-10-qq-album",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/161699921530835992?ocr=%E6%95%B0%E5%AD%97%E4%B8%93%E8%BE%91",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "数字专辑"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "数字专辑",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见15个截图链接和10个App入口，时间2026-11-13T09:13:35.017Z；DOM及滚动批次见discovery/10-qq-album.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-11-savings-scroll1",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E7%9C%81%E9%92%B1%E5%8D%A1&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "省钱卡"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "省钱卡",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见60个截图链接和60个App入口，时间2026-11-13T09:16:33.232Z；DOM及滚动批次见discovery/11-savings-scroll1.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-11-savings-scroll2",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E7%9C%81%E9%92%B1%E5%8D%A1&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "省钱卡"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "省钱卡",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见80个截图链接和80个App入口，时间2026-11-13T09:17:28.228Z；DOM及滚动批次见discovery/11-savings-scroll2.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-11-savings",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E7%9C%81%E9%92%B1%E5%8D%A1&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "省钱卡"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "省钱卡",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见40个截图链接和40个App入口，时间2026-11-13T09:14:13.090Z；DOM及滚动批次见discovery/11-savings.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-12-taobao-savings",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/092709546629555999?ocr=%E7%9C%81%E9%92%B1%E5%8D%A1",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "省钱卡"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "省钱卡",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见14个截图链接和32个App入口，时间2026-11-13T09:17:29.464Z；DOM及滚动批次见discovery/12-taobao-savings.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-13-fanbadge",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E7%81%AF%E7%89%8C&type=ocr",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "灯牌"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "灯牌",
+    "search_mode": "ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见34个截图链接和34个App入口，时间2026-11-13T09:17:52.072Z；DOM及滚动批次见discovery/13-fanbadge.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-14-pdd-monthcard",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/013020041511051719?ocr=%E7%9C%81%E9%92%B1%E6%9C%88%E5%8D%A1",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "省钱月卡"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "省钱月卡",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见12个截图链接和48个App入口，时间2026-11-13T09:18:53.292Z；DOM及滚动批次见discovery/14-pdd-monthcard.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-15-douyu-club",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/499685334452857431?ocr=%E7%B2%89%E4%B8%9D%E5%9B%A2",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "粉丝团"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "粉丝团",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见6个截图链接和39个App入口，时间2026-11-13T09:19:52.484Z；DOM及滚动批次见discovery/15-douyu-club.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-16-xianyu-app",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E9%97%B2%E9%B1%BC&type=app",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "闲鱼"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "闲鱼",
+    "search_mode": "app",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": false,
+    "access_status": "empty",
+    "observed_scope": "保存所见0个截图链接和4个App入口，时间2026-11-13T09:20:51.086Z；DOM及滚动批次见discovery/16-xianyu-app.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-17-xianyu-auction",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/409950454031845428?ocr=%E7%AB%9E%E6%8B%8D",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "竞拍"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "竞拍",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": false,
+    "access_status": "empty",
+    "observed_scope": "保存所见0个截图链接和45个App入口，时间2026-11-13T09:21:44.809Z；DOM及滚动批次见discovery/17-xianyu-auction.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-18-jd-reserve-scroll1",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/510863308400525697?ocr=%E9%A2%84%E7%BA%A6",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "预约"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "预约",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见60个截图链接和36个App入口，时间2026-11-13T09:25:21.696Z；DOM及滚动批次见discovery/18-jd-reserve-scroll1.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-18-jd-reserve-scroll2",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/510863308400525697?ocr=%E9%A2%84%E7%BA%A6",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "预约"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "预约",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见80个截图链接和36个App入口，时间2026-11-13T09:25:39.134Z；DOM及滚动批次见discovery/18-jd-reserve-scroll2.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-18-jd-reserve",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/app/510863308400525697?ocr=%E9%A2%84%E7%BA%A6",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "预约"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "预约",
+    "search_mode": "app_ocr",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "保存所见40个截图链接和36个App入口，时间2026-11-13T09:24:07.233Z；DOM及滚动批次见discovery/18-jd-reserve.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-19-hok-app",
+    "source_type": "ui_database",
+    "source_provider": "UI Notes",
+    "entry_url": "https://uinotes.com/search?wd=%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80&type=app",
+    "query_mapping": {
+      "raw_page_intent": "与付费相关玩法的入口、规则、参与、进度、确认与奖励流程；固定购买仅作明确标注的相邻对照",
+      "mapped_terms": [
+        "王者荣耀"
+      ],
+      "source_taxonomy_terms": [
+        "App搜索",
+        "OCR搜索"
+      ]
+    },
+    "actual_query": "王者荣耀",
+    "search_mode": "app",
+    "discovery_batch": 1,
+    "web_text_accessible": "unknown",
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": false,
+    "access_status": "empty",
+    "observed_scope": "保存所见0个截图链接和0个App入口，时间2026-11-13T09:25:40.376Z；DOM及滚动批次见discovery/19-hok-app.json。为相关性主动收敛，不声称来源耗尽。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  },
+  {
+    "id": "attempt-20-hok-official",
+    "source_type": "public_web",
+    "source_provider": "TapTap 王者荣耀官方资讯",
+    "entry_url": "https://www.taptap.cn/moment/30012035009875114?group_id=128",
+    "query_mapping": {
+      "raw_page_intent": "免费成长与付费进阶战令",
+      "mapped_terms": [
+        "荣耀战令",
+        "精英版",
+        "进阶版",
+        "任务"
+      ],
+      "source_taxonomy_terms": [
+        "官方资讯"
+      ]
+    },
+    "actual_query": "王者荣耀 S20 官方更新公告 战令任务奖励",
+    "search_mode": "public_official_article",
+    "discovery_batch": 1,
+    "web_text_accessible": true,
+    "browser_accessible": true,
+    "browser_interactive": true,
+    "content_available": true,
+    "access_status": "accessible",
+    "observed_scope": "UI Notes王者荣耀App搜索为空后，公开官方资讯正文及图片可见；公告日期2020-07-08。只选任务与礼包详情两张真实UI，另两张推广展示拒绝。",
+    "attempt_status": "completed",
+    "failure_reason": ""
+  }
+]

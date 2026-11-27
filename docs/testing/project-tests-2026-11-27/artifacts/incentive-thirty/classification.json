@@ -1,0 +1,2665 @@
+{
+  "classification_status": "ready",
+  "classification_dimension": "玩法类型 → 具体竞品玩法 → 有序页面流程",
+  "classification_reason": "根据用户确认的阅读结构组织；正式非空组对应有UI的具体案例，9个文本案留在外层flow_plan，不制造空素材组。",
+  "groups": [
+    {
+      "id": "case-bilibili",
+      "name": "哔哩哔哩 · 魔力赏",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-bilibili-1099",
+        "mat-cap-bilibili-1121",
+        "mat-cap-bilibili-1091",
+        "mat-cap-bilibili-1092",
+        "mat-cap-bilibili-1095",
+        "mat-cap-bilibili-1104",
+        "mat-cap-bilibili-1105",
+        "mat-cap-bilibili-1255"
+      ],
+      "asset_ids": [
+        "mat-cap-bilibili-1099",
+        "mat-cap-bilibili-1121",
+        "mat-cap-bilibili-1091",
+        "mat-cap-bilibili-1092",
+        "mat-cap-bilibili-1095",
+        "mat-cap-bilibili-1104",
+        "mat-cap-bilibili-1105",
+        "mat-cap-bilibili-1255"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "稀有奖池先吸引收藏兴趣，固定购买栏减少从浏览到支付的步骤；新人优惠降低首次感知成本，模拟结果把一次即时庆祝连接到“玩把真的”。是否重复付费由期望、商品偏好和预算共同决定，不能从截图推算复购率。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-bilibili-1099",
+            "reason": "本案节点：欧气盲盒频道中有魔力赏入口、奖池卡片与签到领魔晶入口。"
+          },
+          {
+            "material_id": "mat-cap-bilibili-1121",
+            "reason": "本案节点：理性消费倡议说明随机性；展示了解商品、试玩、获得商品、仓库发货四步，并宣称概率公布后固定。"
+          },
+          {
+            "material_id": "mat-cap-bilibili-1091",
+            "reason": "本案节点：魔力赏奖池上方展示超神款；文案写保底必中、价值20–2555元，底栏单发20元、五发100元。"
+          },
+          {
+            "material_id": "mat-cap-bilibili-1092",
+            "reason": "本案节点：同一奖池下滑后出现隐藏款与卡片类商品；单抽和五抽操作仍固定底部。"
+          },
+          {
+            "material_id": "mat-cap-bilibili-1095",
+            "reason": "本案节点：试玩结果弹窗有卡片、恭喜获得、结果仅供参考；按钮以12.06元引导玩把真的。"
+          },
+          {
+            "material_id": "mat-cap-bilibili-1104",
+            "reason": "本案节点：另一奖池标价10元，底栏显示新人首周专享及到手价3元。"
+          },
+          {
+            "material_id": "mat-cap-bilibili-1105",
+            "reason": "本案节点：下单浮层要求地址；27魔晶抵7元后应付3元；提示含预售、不支持回收、协议开关未开启。"
+          },
+          {
+            "material_id": "mat-cap-bilibili-1255",
+            "reason": "本案节点：帮助页说明在订单详情申请售后，历史提示魔力赏暂不支持退货，仅退款通过后1–7工作日原路退回。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-pinduoduo",
+      "name": "拼多多 · 现金大转盘",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-pinduoduo-012",
+        "mat-cap-pinduoduo-283",
+        "mat-cap-pinduoduo-282",
+        "mat-cap-pinduoduo-288",
+        "mat-cap-pinduoduo-290",
+        "mat-cap-pinduoduo-293",
+        "mat-cap-pinduoduo-303",
+        "mat-cap-pinduoduo-304",
+        "mat-cap-pinduoduo-311",
+        "mat-cap-pinduoduo-314",
+        "mat-cap-pinduoduo-317"
+      ],
+      "asset_ids": [
+        "mat-cap-pinduoduo-012",
+        "mat-cap-pinduoduo-283",
+        "mat-cap-pinduoduo-282",
+        "mat-cap-pinduoduo-288",
+        "mat-cap-pinduoduo-290",
+        "mat-cap-pinduoduo-293",
+        "mat-cap-pinduoduo-303",
+        "mat-cap-pinduoduo-304",
+        "mat-cap-pinduoduo-311",
+        "mat-cap-pinduoduo-314",
+        "mat-cap-pinduoduo-317"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "大余额、小差额、即时奖赏和倒计时形成持续接近目标的预期；尾段用金马、凭证和更多步骤继续组织动作，分享又补充抽奖机会。剩余金钱差额很小，但剩余时间与社交成本无法从该差额估算。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-pinduoduo-012",
+            "reason": "本案节点：首页快捷宫格有现金大转盘入口，图标用红色领字。"
+          },
+          {
+            "material_id": "mat-cap-pinduoduo-283",
+            "reason": "本案节点：现金大转盘初始页以平台优质用户称呼，提供购物过的确认选项与指示手。"
+          },
+          {
+            "material_id": "mat-cap-pinduoduo-282",
+            "reason": "本案节点：提现到微信页面列待提现25元、已获得25元、待获得25元；底部要求累满50元。"
+          },
+          {
+            "material_id": "mat-cap-pinduoduo-288",
+            "reason": "本案节点：主界面已获得49.5元、待获得0.5元；剩余3次抽奖，约24小时后现金失效。"
+          },
+          {
+            "material_id": "mat-cap-pinduoduo-290",
+            "reason": "本案节点：红包浮层展示0.4元与点击收下，背景仍是未完成余额。"
+          },
+          {
+            "material_id": "mat-cap-pinduoduo-293",
+            "reason": "本案节点：余额49.9元、待获得0.1元、5次抽奖；顶部祝你今天成功提现50元。"
+          },
+          {
+            "material_id": "mat-cap-pinduoduo-303",
+            "reason": "本案节点：后续红包奖励为0.02元，背景余额49.96元。"
+          },
+          {
+            "material_id": "mat-cap-pinduoduo-304",
+            "reason": "本案节点：提示20金马加兑换凭证，完成兑换流程后可换0.01元，按钮点击兑换。"
+          },
+          {
+            "material_id": "mat-cap-pinduoduo-311",
+            "reason": "本案节点：已获得49.99元和9金马、尚差11金马，并提示之后还须完成5步兑换流程。"
+          },
+          {
+            "material_id": "mat-cap-pinduoduo-314",
+            "reason": "本案节点：分享任意1位好友可领取1次抽奖机会，底部为立即分享。"
+          },
+          {
+            "material_id": "mat-cap-pinduoduo-317",
+            "reason": "本案节点：余额49.99、19金马、尚差1金马，抽奖次数0，仍有分享去领奖与加速红包。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-pdd-dailydraw",
+      "name": "拼多多 · 签到现金·每日抽提现",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-e-393624643266803877",
+        "mat-cap-e-485922382759773739",
+        "mat-cap-e-765303842177524813",
+        "mat-cap-e-328130549440124788"
+      ],
+      "asset_ids": [
+        "mat-cap-e-393624643266803877",
+        "mat-cap-e-485922382759773739",
+        "mat-cap-e-765303842177524813",
+        "mat-cap-e-328130549440124788"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "签到账户余额与随机抽提现相联，部分机会依赖购买金额；不能从余额推定到账。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-e-393624643266803877",
+            "reason": "本案节点：引导称每日抽提现，最高100元。"
+          },
+          {
+            "material_id": "mat-cap-e-485922382759773739",
+            "reason": "本案节点：三张卡片供选择，账户仍显示8.36元。"
+          },
+          {
+            "material_id": "mat-cap-e-765303842177524813",
+            "reason": "本案节点：抽奖区有多种提现面额，并写实付满3元可抽奖。"
+          },
+          {
+            "material_id": "mat-cap-e-328130549440124788",
+            "reason": "本案节点：活动余额15.32元，可抽2次，兑换专区与商品列表同屏。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-jd-orchard",
+      "name": "京东 · 东东农场",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-e-630317431513634990",
+        "mat-cap-e-800927863272391162",
+        "mat-cap-e-754833152442314048",
+        "mat-cap-e-456451137962294096",
+        "mat-cap-e-346465352148139566",
+        "mat-cap-e-733157345801263629",
+        "mat-cap-e-791975894458521360"
+      ],
+      "asset_ids": [
+        "mat-cap-e-630317431513634990",
+        "mat-cap-e-800927863272391162",
+        "mat-cap-e-754833152442314048",
+        "mat-cap-e-456451137962294096",
+        "mat-cap-e-346465352148139566",
+        "mat-cap-e-733157345801263629",
+        "mat-cap-e-791975894458521360"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "浏览等任务换水滴，浇水升级果树，阶段礼包回补资源，再追逐商品兑换。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-e-630317431513634990",
+            "reason": "本案节点：新手奖品页显示低至0.01元包邮，并宣称大部分人仅需浇水7天。"
+          },
+          {
+            "material_id": "mat-cap-e-800927863272391162",
+            "reason": "本案节点：果树、资源余额与浇水按钮同屏，成长目标落在中心。"
+          },
+          {
+            "material_id": "mat-cap-e-754833152442314048",
+            "reason": "本案节点：果树长高的庆祝反馈覆盖主场景。"
+          },
+          {
+            "material_id": "mat-cap-e-456451137962294096",
+            "reason": "本案节点：升级礼物显示100g水滴。"
+          },
+          {
+            "material_id": "mat-cap-e-346465352148139566",
+            "reason": "本案节点：浏览频道可以增加抽奖机会。"
+          },
+          {
+            "material_id": "mat-cap-e-733157345801263629",
+            "reason": "本案节点：转盘显示1次抽奖机会。"
+          },
+          {
+            "material_id": "mat-cap-e-791975894458521360",
+            "reason": "本案节点：结果为40g水滴，剩余机会0。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-pdd-orchard",
+      "name": "拼多多 · 多多果园·收获兑换",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-e-395561410067827628",
+        "mat-cap-e-283007931189188214"
+      ],
+      "asset_ids": [
+        "mat-cap-e-395561410067827628",
+        "mat-cap-e-283007931189188214"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "以果园收获资格挑选实物，再确认商品；本次只重建兑换段，不补造种植过程。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-e-395561410067827628",
+            "reason": "本案节点：兑换列表显示已收获1次和多种水果商品。"
+          },
+          {
+            "material_id": "mat-cap-e-283007931189188214",
+            "reason": "本案节点：确认页提示选择后不能更换。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-meituan-plant",
+      "name": "美团 · 小美果园",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-e-070177501266757180",
+        "mat-cap-e-467195471276464806",
+        "mat-cap-e-151000843762744610",
+        "mat-cap-e-057553133598993774",
+        "mat-cap-e-622180888899656285"
+      ],
+      "asset_ids": [
+        "mat-cap-e-070177501266757180",
+        "mat-cap-e-467195471276464806",
+        "mat-cap-e-151000843762744610",
+        "mat-cap-e-057553133598993774",
+        "mat-cap-e-622180888899656285"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "浇水让树苗成长，阶段水滴回补；明日资源和果园会员卡形成继续回来的理由。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-e-070177501266757180",
+            "reason": "本案节点：新手指示手指向浇水按钮，显示点击后小树长大。"
+          },
+          {
+            "material_id": "mat-cap-e-467195471276464806",
+            "reason": "本案节点：长成树苗并奖励60g，另引导查看橙子得20g。"
+          },
+          {
+            "material_id": "mat-cap-e-151000843762744610",
+            "reason": "本案节点：中央果树与浇水进度、连续15天目标可见。"
+          },
+          {
+            "material_id": "mat-cap-e-057553133598993774",
+            "reason": "本案节点：明日7点可领资源，提示当天浇水越多明日可领越多。"
+          },
+          {
+            "material_id": "mat-cap-e-622180888899656285",
+            "reason": "本案节点：80小团币兑换7天果园会员卡，页面合计宣称最多800g。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-eleme-orchard",
+      "name": "饿了么 · 饿了么果园",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-e-736768417622191834",
+        "mat-cap-e-724253759496169324",
+        "mat-cap-e-161349539884467274",
+        "mat-cap-e-296275309055096140",
+        "mat-cap-e-908930267668929090",
+        "mat-cap-e-397207813272160563",
+        "mat-cap-e-089122147851518805"
+      ],
+      "asset_ids": [
+        "mat-cap-e-736768417622191834",
+        "mat-cap-e-724253759496169324",
+        "mat-cap-e-161349539884467274",
+        "mat-cap-e-296275309055096140",
+        "mat-cap-e-908930267668929090",
+        "mat-cap-e-397207813272160563",
+        "mat-cap-e-089122147851518805"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "任务与周期奖励给水滴，浇水推进果树，背包承接兑换券与道具。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-e-736768417622191834",
+            "reason": "本案节点：阳光卡提示在App浇水一次后可领30，并带截止日期。"
+          },
+          {
+            "material_id": "mat-cap-e-724253759496169324",
+            "reason": "本案节点：树、资源袋、浇水按钮与升级提示形成主操作区。"
+          },
+          {
+            "material_id": "mat-cap-e-161349539884467274",
+            "reason": "本案节点：任务页列推送相关任务及餐段资源等入口。"
+          },
+          {
+            "material_id": "mat-cap-e-296275309055096140",
+            "reason": "本案节点：弹窗出现水滴50g。"
+          },
+          {
+            "material_id": "mat-cap-e-908930267668929090",
+            "reason": "本案节点：普通奖励和App额外奖励并列。"
+          },
+          {
+            "material_id": "mat-cap-e-397207813272160563",
+            "reason": "本案节点：水滴10g的领取反馈覆盖果树。"
+          },
+          {
+            "material_id": "mat-cap-e-089122147851518805",
+            "reason": "本案节点：背包有阳光卡、兑换券数量0及收获水果入口。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-taobao-orchard",
+      "name": "淘宝 · 芭芭农场",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-e-583436064649454327",
+        "mat-cap-e-489654179240041306",
+        "mat-cap-e-331185048613811355",
+        "mat-cap-e-088262221261398071",
+        "mat-cap-e-136893498420048329"
+      ],
+      "asset_ids": [
+        "mat-cap-e-583436064649454327",
+        "mat-cap-e-489654179240041306",
+        "mat-cap-e-331185048613811355",
+        "mat-cap-e-088262221261398071",
+        "mat-cap-e-136893498420048329"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "种子目标与肥料任务组成养成循环；季节抽奖负责分配可种植的奖励目标。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-e-583436064649454327",
+            "reason": "本案节点：历史活动页介绍2023年10月20日抽奖和奖品安排。"
+          },
+          {
+            "material_id": "mat-cap-e-489654179240041306",
+            "reason": "本案节点：转盘宣传免费水果概率，按钮引导抽取。"
+          },
+          {
+            "material_id": "mat-cap-e-331185048613811355",
+            "reason": "本案节点：反馈分配零食礼盒种子，需种植成熟再兑换。"
+          },
+          {
+            "material_id": "mat-cap-e-088262221261398071",
+            "reason": "本案节点：App内教程介绍种子选择。"
+          },
+          {
+            "material_id": "mat-cap-e-136893498420048329",
+            "reason": "本案节点：教程展示分享、浏览15秒、获取肥料再养成。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-meituan-taskhub",
+      "name": "美团 · 团团赚·跨游戏赚小团币",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-e-682983459395622981",
+        "mat-cap-e-631330655348754550",
+        "mat-cap-e-683618950827062875",
+        "mat-cap-e-408610969179115137",
+        "mat-cap-e-767464658460425524",
+        "mat-cap-e-078558975538199570"
+      ],
+      "asset_ids": [
+        "mat-cap-e-682983459395622981",
+        "mat-cap-e-631330655348754550",
+        "mat-cap-e-683618950827062875",
+        "mat-cap-e-408610969179115137",
+        "mat-cap-e-767464658460425524",
+        "mat-cap-e-078558975538199570"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "新手币让用户理解用途，跨游戏任务拉动尝试，货币中心承接兑换与支付抵扣。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-e-682983459395622981",
+            "reason": "本案节点：欢迎页给出50小团币，说明可换券、现金等用途。"
+          },
+          {
+            "material_id": "mat-cap-e-631330655348754550",
+            "reason": "本案节点：引导每天赚更多小团币。"
+          },
+          {
+            "material_id": "mat-cap-e-683618950827062875",
+            "reason": "本案节点：游戏中心有15秒任务和再玩2个不同活动得30的提示。"
+          },
+          {
+            "material_id": "mat-cap-e-408610969179115137",
+            "reason": "本案节点：我的小团币页说明可兑好物。"
+          },
+          {
+            "material_id": "mat-cap-e-767464658460425524",
+            "reason": "本案节点：50小团币约0.05元，页面同时列券和商品兑换。"
+          },
+          {
+            "material_id": "mat-cap-e-078558975538199570",
+            "reason": "本案节点：教学浮层展示用小团币抵扣2元并引向美团支付。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-weread",
+      "name": "微信读书 · 阅读挑战赛（重点为30天付费档）",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-weread-065",
+        "mat-cap-weread-127",
+        "mat-cap-weread-128",
+        "mat-cap-weread-133"
+      ],
+      "asset_ids": [
+        "mat-cap-weread-065",
+        "mat-cap-weread-127",
+        "mat-cap-weread-128",
+        "mat-cap-weread-133"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "5元不可退的承诺提高放弃成本，双目标把每日出现与实质阅读量结合；即时2天卡先给小回报，最终会员和书币与继续阅读形成内容闭环。进度133虽属免费档，可见周期与总量摘要，但付费档是否相同未知。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-weread-065",
+            "reason": "本案节点：我的阅读页面有阅读挑战赛入口，宣传365天付费会员卡加500书币。"
+          },
+          {
+            "material_id": "mat-cap-weread-127",
+            "reason": "本案节点：阅读挑战赛列表的21天免费档要求21阅读日且10小时，奖励勋章，下面开始展示30天档。"
+          },
+          {
+            "material_id": "mat-cap-weread-128",
+            "reason": "本案节点：30天阅读挑战赛5元报名，要求29阅读日且30小时；达标得30天付费卡和30书币，即时得2天付费卡。底部写超过1分钟才计有效日、开启后已付费不可退。"
+          },
+          {
+            "material_id": "mat-cap-weread-133",
+            "reason": "本案节点：21天免费挑战进行中1/21、已读0秒、还需10小时；下方仍可见30天付费挑战报名卡。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-duolingo-streak",
+      "name": "多邻国 · 连胜目标与冻结道具",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-e-983914499389551776",
+        "mat-cap-e-070413364668104182",
+        "mat-cap-e-750550673642524074",
+        "mat-cap-e-088891422866881936",
+        "mat-cap-e-990280411255226204"
+      ],
+      "asset_ids": [
+        "mat-cap-e-983914499389551776",
+        "mat-cap-e-070413364668104182",
+        "mat-cap-e-750550673642524074",
+        "mat-cap-e-088891422866881936",
+        "mat-cap-e-990280411255226204"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "首次学习就形成连胜，用户选择多天目标，日历和冻结道具降低中断损失。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-e-983914499389551776",
+            "reason": "本案节点：第一天连胜庆祝并提供继续与分享选择。"
+          },
+          {
+            "material_id": "mat-cap-e-070413364668104182",
+            "reason": "本案节点：页面列7、14、30、50天目标及不同宝石数量。"
+          },
+          {
+            "material_id": "mat-cap-e-750550673642524074",
+            "reason": "本案节点：已连续1天，显示获赠冻结道具与日历。"
+          },
+          {
+            "material_id": "mat-cap-e-088891422866881936",
+            "reason": "本案节点：7天目标与连胜俱乐部解锁提示把远目标切成阶段。"
+          },
+          {
+            "material_id": "mat-cap-e-990280411255226204",
+            "reason": "本案节点：宝石商店展示冻结道具与可用资源。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-duo-quest",
+      "name": "多邻国 · 每日特别任务",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-e-580703085781996575",
+        "mat-cap-e-957948714756741919",
+        "mat-cap-e-321320501321817827"
+      ],
+      "asset_ids": [
+        "mat-cap-e-580703085781996575",
+        "mat-cap-e-957948714756741919",
+        "mat-cap-e-321320501321817827"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "把学习单元量设置为当天可完成的小目标，完成后用宝箱反馈；与连续多天机制不同。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-e-580703085781996575",
+            "reason": "本案节点：特别任务页有完成2个单元0/2、宝箱与8小时倒计时。"
+          },
+          {
+            "material_id": "mat-cap-e-957948714756741919",
+            "reason": "本案节点：每日任务提示1/2完成2个单元。"
+          },
+          {
+            "material_id": "mat-cap-e-321320501321817827",
+            "reason": "本案节点：每日特别任务完成，进度2/2与高亮宝箱。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-tomato-listen",
+      "name": "番茄小说 · 老用户回归·连续听读挑战",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-e-460577101672550253",
+        "mat-cap-e-166925106692886568"
+      ],
+      "asset_ids": [
+        "mat-cap-e-460577101672550253",
+        "mat-cap-e-166925106692886568"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "限定7天的每日听读任务与逐日金币目标把回归用户带回内容。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-e-460577101672550253",
+            "reason": "本案节点：福利页列连续听读15分钟、7天任务与独立回归奖励。"
+          },
+          {
+            "material_id": "mat-cap-e-166925106692886568",
+            "reason": "本案节点：弹窗显示连续7天每天听读15分钟，对应32216金币。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-keep-run",
+      "name": "Keep · 数码宝贝主题线上跑·第一章",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-e-725846299791652468",
+        "mat-cap-e-172067556476438113",
+        "mat-cap-e-799631990485948157",
+        "mat-cap-e-011387169108563051",
+        "mat-cap-e-214305107204778164",
+        "mat-cap-e-223724022809837214"
+      ],
+      "asset_ids": [
+        "mat-cap-e-725846299791652468",
+        "mat-cap-e-172067556476438113",
+        "mat-cap-e-799631990485948157",
+        "mat-cap-e-011387169108563051",
+        "mat-cap-e-214305107204778164",
+        "mat-cap-e-223724022809837214"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "选择实体或虚拟回报后报名，在活动期完成指定距离，完赛后按赛事规则发放。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-e-725846299791652468",
+            "reason": "本案节点：活动流列出数码宝贝线上跑。"
+          },
+          {
+            "material_id": "mat-cap-e-172067556476438113",
+            "reason": "本案节点：赛事页以联名实体奖牌展示吸引报名。"
+          },
+          {
+            "material_id": "mat-cap-e-799631990485948157",
+            "reason": "本案节点：活动页列1.999km及活动期。"
+          },
+          {
+            "material_id": "mat-cap-e-011387169108563051",
+            "reason": "本案节点：可选完赛奖品旁写未完赛将无法获得奖品。"
+          },
+          {
+            "material_id": "mat-cap-e-214305107204778164",
+            "reason": "本案节点：同场活动可选39元与69元奖牌套餐。"
+          },
+          {
+            "material_id": "mat-cap-e-223724022809837214",
+            "reason": "本案节点：列表显示两档报名费及49元可选周边。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-taobao-coins",
+      "name": "淘宝 · 淘金币·淘金仔",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-e-275369473192736604",
+        "mat-cap-e-124871798419503983",
+        "mat-cap-e-446663150538955272",
+        "mat-cap-e-507030551027552566",
+        "mat-cap-e-505426740584032166",
+        "mat-cap-e-027950558806081107"
+      ],
+      "asset_ids": [
+        "mat-cap-e-275369473192736604",
+        "mat-cap-e-124871798419503983",
+        "mat-cap-e-446663150538955272",
+        "mat-cap-e-507030551027552566",
+        "mat-cap-e-505426740584032166",
+        "mat-cap-e-027950558806081107"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "孵化与命名把领取金币人格化，再以任务赚币和购物抵扣维持循环。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-e-275369473192736604",
+            "reason": "本案节点：淘金仔以蛋的形态呈现，引导点击孵化。"
+          },
+          {
+            "material_id": "mat-cap-e-124871798419503983",
+            "reason": "本案节点：孵化成功后填写伙伴姓名与生日。"
+          },
+          {
+            "material_id": "mat-cap-e-446663150538955272",
+            "reason": "本案节点：引导说明每天领金币，100金币可抵1元。"
+          },
+          {
+            "material_id": "mat-cap-e-507030551027552566",
+            "reason": "本案节点：签到阶梯及收藏、逛商品等赚金币任务并列。"
+          },
+          {
+            "material_id": "mat-cap-e-505426740584032166",
+            "reason": "本案节点：小说、搜索和商品浏览分别有金币数。"
+          },
+          {
+            "material_id": "mat-cap-e-027950558806081107",
+            "reason": "本案节点：角色、领取金币及抵扣商品同屏。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-netease-cloudbeans",
+      "name": "网易云音乐 · 云贝中心·做任务兑换",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-e-197286440014189463",
+        "mat-cap-e-585873682508711961",
+        "mat-cap-e-774894738880607818",
+        "mat-cap-e-342277596354107833",
+        "mat-cap-e-769622466769302177"
+      ],
+      "asset_ids": [
+        "mat-cap-e-197286440014189463",
+        "mat-cap-e-585873682508711961",
+        "mat-cap-e-774894738880607818",
+        "mat-cap-e-342277596354107833",
+        "mat-cap-e-769622466769302177"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "分享、听歌、播客和浏览任务赚云贝，资源集中到兑换店，具体商品再设置使用条件。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-e-197286440014189463",
+            "reason": "本案节点：云贝余额、连续和累计天数任务集中在顶部。"
+          },
+          {
+            "material_id": "mat-cap-e-585873682508711961",
+            "reason": "本案节点：任务列分享歌曲、听音乐、播客、直播及浏览奖励。"
+          },
+          {
+            "material_id": "mat-cap-e-774894738880607818",
+            "reason": "本案节点：兑换店用余额和商品卡承接已累积云贝。"
+          },
+          {
+            "material_id": "mat-cap-e-342277596354107833",
+            "reason": "本案节点：商品说明29云贝抵10元，最终还需支付59元。"
+          },
+          {
+            "material_id": "mat-cap-e-769622466769302177",
+            "reason": "本案节点：确认浮层提示消耗29云贝且不支持退回。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-kuaishou-beans",
+      "name": "快手 · 集快乐豆兑好礼",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-e-426225806695030533",
+        "mat-cap-e-278351942289568742",
+        "mat-cap-e-684209780081001437"
+      ],
+      "asset_ids": [
+        "mat-cap-e-426225806695030533",
+        "mat-cap-e-278351942289568742",
+        "mat-cap-e-684209780081001437"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "定时宝箱与观看任务给快乐豆，自动兑换或抵用金承担回报，但兑现条件需要另查。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-e-426225806695030533",
+            "reason": "本案节点：快乐豆、抵用金、看视频、邀请和抽奖入口集中展示。"
+          },
+          {
+            "material_id": "mat-cap-e-278351942289568742",
+            "reason": "本案节点：开宝箱得128快乐豆，提示5分钟后可继续。"
+          },
+          {
+            "material_id": "mat-cap-e-684209780081001437",
+            "reason": "本案节点：我的收益说明10000豆=1元，显示快乐豆0、抵用金0.3元。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-qqmusic-points",
+      "name": "QQ音乐 · 活动积分与累计奖励",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-e-305162391674252427",
+        "mat-cap-e-161893592917148779",
+        "mat-cap-e-793059803768377302"
+      ],
+      "asset_ids": [
+        "mat-cap-e-305162391674252427",
+        "mat-cap-e-161893592917148779",
+        "mat-cap-e-793059803768377302"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "收藏歌曲、关注歌手等任务赚积分，累计目标与补签任务衔接兑换或抽奖机会。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-e-305162391674252427",
+            "reason": "本案节点：收藏3首歌曲、关注歌手、绑定手机号与浏览任务分别给积分。"
+          },
+          {
+            "material_id": "mat-cap-e-161893592917148779",
+            "reason": "本案节点：全年及每周累计天数对应抽奖等目标，下方听歌90分钟可补签。"
+          },
+          {
+            "material_id": "mat-cap-e-793059803768377302",
+            "reason": "本案节点：提示绿钻每月登录有100积分和1次抽奖机会。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-taobao-achievement",
+      "name": "淘宝 · 成就中心·周期挑战与勋章",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-e-317044316013883374",
+        "mat-cap-e-426272514191566494",
+        "mat-cap-e-043099642595752426",
+        "mat-cap-e-114795803585260993",
+        "mat-cap-e-191420574276798952"
+      ],
+      "asset_ids": [
+        "mat-cap-e-317044316013883374",
+        "mat-cap-e-426272514191566494",
+        "mat-cap-e-043099642595752426",
+        "mat-cap-e-114795803585260993",
+        "mat-cap-e-191420574276798952"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "周期任务提供短目标，长期消费和装扮记录转为勋章与成就点，再用排行展示身份。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-e-317044316013883374",
+            "reason": "本案节点：勋章入口与成就内容集中展示。"
+          },
+          {
+            "material_id": "mat-cap-e-426272514191566494",
+            "reason": "本案节点：每周挑战有任务进度与奖励目标。"
+          },
+          {
+            "material_id": "mat-cap-e-043099642595752426",
+            "reason": "本案节点：消费金额和订单次数等条件转为勋章目标。"
+          },
+          {
+            "material_id": "mat-cap-e-114795803585260993",
+            "reason": "本案节点：成就点好友排行提供相对位置。"
+          },
+          {
+            "material_id": "mat-cap-e-191420574276798952",
+            "reason": "本案节点：时装巡演LV.2显示已得12/25件，奖励成就点和纽扣。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-kuaishou-level",
+      "name": "快手 · 用户等级成长权益",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-e-511063038697214871",
+        "mat-cap-e-075001292398949795",
+        "mat-cap-e-589559949577603691",
+        "mat-cap-e-488890440575690092"
+      ],
+      "asset_ids": [
+        "mat-cap-e-511063038697214871",
+        "mat-cap-e-075001292398949795",
+        "mat-cap-e-589559949577603691",
+        "mat-cap-e-488890440575690092"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "观看和体验任务积累成长值，未来等级及权益预览成为下一阶段目标。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-e-511063038697214871",
+            "reason": "本案节点：用户等级新手引导用等级名称呈现当前身份。"
+          },
+          {
+            "material_id": "mat-cap-e-075001292398949795",
+            "reason": "本案节点：V1页面显示12成长值及观看、体验相关任务。"
+          },
+          {
+            "material_id": "mat-cap-e-589559949577603691",
+            "reason": "本案节点：V2所需成长值98及可解锁权益。"
+          },
+          {
+            "material_id": "mat-cap-e-488890440575690092",
+            "reason": "本案节点：V6预览所需2598成长值，权益作为长期诱因。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-qqmusic-level",
+      "name": "QQ音乐 · 音响力等级与身份展示",
+      "reason": "用户确认的最小阅读单元：一个具体玩法及其有序页面；分支和缺口不跨产品补齐。",
+      "material_ids": [
+        "mat-cap-e-559486009198334489",
+        "mat-cap-e-226669442194422887"
+      ],
+      "asset_ids": [
+        "mat-cap-e-559486009198334489",
+        "mat-cap-e-226669442194422887"
+      ],
+      "audit": {
+        "inclusion_criteria": "真实完整的App单屏且属于本案例的明确流程节点；教程、确认和预览分别注明。",
+        "shared_mechanism": "听歌分钟推进音响力等级，专属挂件、勋章和音乐卡片承担身份回报。",
+        "adjacent_difference": "相同类型下保持不同App案例独立；同App的档位、奖池和普通签到不重复计案例。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-e-559486009198334489",
+            "reason": "本案节点：音响力S4显示今日累计听歌10分钟、再听2095分钟升S5及权益。"
+          },
+          {
+            "material_id": "mat-cap-e-226669442194422887",
+            "reason": "本案节点：音乐卡片底部带S4身份标志并提供分享入口。"
+          }
+        ]
+      }
+    }
+  ],
+  "material_labels": [
+    {
+      "material_id": "mat-cap-bilibili-1099",
+      "labels": {
+        "page_role": "activity_entry",
+        "path_stage": "activity_entry",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "source_version": "v7.54",
+        "source_month": "2023-11",
+        "participation_context": "截图所示活动状态",
+        "mechanism_type": "type-random",
+        "case_id": "bilibili",
+        "flow_step": "01"
+      }
+    },
+    {
+      "material_id": "mat-cap-bilibili-1121",
+      "labels": {
+        "page_role": "rules_tutorial",
+        "path_stage": "rules_tutorial",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "source_version": "v7.54",
+        "source_month": "2023-11",
+        "participation_context": "截图所示活动状态",
+        "mechanism_type": "type-random",
+        "case_id": "bilibili",
+        "flow_step": "02"
+      }
+    },
+    {
+      "material_id": "mat-cap-bilibili-1091",
+      "labels": {
+        "page_role": "reward_pool",
+        "path_stage": "reward_pool",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "source_version": "v7.54",
+        "source_month": "2023-11",
+        "participation_context": "截图所示活动状态",
+        "mechanism_type": "type-random",
+        "case_id": "bilibili",
+        "flow_step": "03"
+      }
+    },
+    {
+      "material_id": "mat-cap-bilibili-1092",
+      "labels": {
+        "page_role": "reward_pool_lower",
+        "path_stage": "reward_pool_lower",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "source_version": "v7.54",
+        "source_month": "2023-11",
+        "participation_context": "截图所示活动状态",
+        "mechanism_type": "type-random",
+        "case_id": "bilibili",
+        "flow_step": "04"
+      }
+    },
+    {
+      "material_id": "mat-cap-bilibili-1095",
+      "labels": {
+        "page_role": "free_trial_result",
+        "path_stage": "free_trial_result",
+        "interaction_stage": "after_submission",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "logged_in",
+        "version_status": "historical_version",
+        "source_version": "v7.54",
+        "source_month": "2023-11",
+        "participation_context": "免费试玩",
+        "mechanism_type": "type-random",
+        "case_id": "bilibili",
+        "flow_step": "05 · 可选"
+      }
+    },
+    {
+      "material_id": "mat-cap-bilibili-1104",
+      "labels": {
+        "page_role": "new_user_pool",
+        "path_stage": "new_user_pool",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "source_version": "v7.54",
+        "source_month": "2023-11",
+        "participation_context": "截图所示活动状态",
+        "mechanism_type": "type-random",
+        "case_id": "bilibili",
+        "flow_step": "B1"
+      }
+    },
+    {
+      "material_id": "mat-cap-bilibili-1105",
+      "labels": {
+        "page_role": "order_confirmation",
+        "path_stage": "order_confirmation",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "logged_in",
+        "version_status": "historical_version",
+        "source_version": "v7.54",
+        "source_month": "2023-11",
+        "participation_context": "截图所示活动状态",
+        "mechanism_type": "type-random",
+        "case_id": "bilibili",
+        "flow_step": "B2"
+      }
+    },
+    {
+      "material_id": "mat-cap-bilibili-1255",
+      "labels": {
+        "page_role": "after_sales_rules",
+        "path_stage": "after_sales_rules",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "source_version": "v7.54",
+        "source_month": "2023-11",
+        "participation_context": "截图所示活动状态",
+        "mechanism_type": "type-random",
+        "case_id": "bilibili",
+        "flow_step": "C2"
+      }
+    },
+    {
+      "material_id": "mat-cap-pinduoduo-012",
+      "labels": {
+        "page_role": "activity_entry",
+        "path_stage": "activity_entry",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "source_version": "v8.25",
+        "source_month": "2026-09",
+        "participation_context": "截图所示活动状态",
+        "mechanism_type": "type-social",
+        "case_id": "pinduoduo",
+        "flow_step": "01"
+      }
+    },
+    {
+      "material_id": "mat-cap-pinduoduo-283",
+      "labels": {
+        "page_role": "eligibility_prompt",
+        "path_stage": "eligibility_prompt",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "logged_in",
+        "version_status": "historical_version",
+        "source_version": "v8.25",
+        "source_month": "2026-09",
+        "participation_context": "截图所示活动状态",
+        "mechanism_type": "type-social",
+        "case_id": "pinduoduo",
+        "flow_step": "02"
+      }
+    },
+    {
+      "material_id": "mat-cap-pinduoduo-282",
+      "labels": {
+        "page_role": "withdrawal_conditions",
+        "path_stage": "withdrawal_conditions",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "logged_in",
+        "version_status": "historical_version",
+        "source_version": "v8.25",
+        "source_month": "2026-09",
+        "participation_context": "截图所示活动状态",
+        "mechanism_type": "type-social",
+        "case_id": "pinduoduo",
+        "flow_step": "03"
+      }
+    },
+    {
+      "material_id": "mat-cap-pinduoduo-288",
+      "labels": {
+        "page_role": "wheel_progress",
+        "path_stage": "wheel_progress",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "logged_in",
+        "version_status": "historical_version",
+        "source_version": "v8.25",
+        "source_month": "2026-09",
+        "participation_context": "截图所示活动状态",
+        "mechanism_type": "type-social",
+        "case_id": "pinduoduo",
+        "flow_step": "04"
+      }
+    },
+    {
+      "material_id": "mat-cap-pinduoduo-290",
+      "labels": {
+        "page_role": "reward_feedback",
+        "path_stage": "reward_feedback",
+        "interaction_stage": "after_submission",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "logged_in",
+        "version_status": "historical_version",
+        "source_version": "v8.25",
+        "source_month": "2026-09",
+        "participation_context": "截图所示活动状态",
+        "mechanism_type": "type-social",
+        "case_id": "pinduoduo",
+        "flow_step": "05"
+      }
+    },
+    {
+      "material_id": "mat-cap-pinduoduo-293",
+      "labels": {
+        "page_role": "near_goal",
+        "path_stage": "near_goal",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "logged_in",
+        "version_status": "historical_version",
+        "source_version": "v8.25",
+        "source_month": "2026-09",
+        "participation_context": "截图所示活动状态",
+        "mechanism_type": "type-social",
+        "case_id": "pinduoduo",
+        "flow_step": "06"
+      }
+    },
+    {
+      "material_id": "mat-cap-pinduoduo-303",
+      "labels": {
+        "page_role": "small_reward_feedback",
+        "path_stage": "small_reward_feedback",
+        "interaction_stage": "after_submission",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "logged_in",
+        "version_status": "historical_version",
+        "source_version": "v8.25",
+        "source_month": "2026-09",
+        "participation_context": "截图所示活动状态",
+        "mechanism_type": "type-social",
+        "case_id": "pinduoduo",
+        "flow_step": "07"
+      }
+    },
+    {
+      "material_id": "mat-cap-pinduoduo-304",
+      "labels": {
+        "page_role": "conversion_gate",
+        "path_stage": "conversion_gate",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "logged_in",
+        "version_status": "historical_version",
+        "source_version": "v8.25",
+        "source_month": "2026-09",
+        "participation_context": "截图所示活动状态",
+        "mechanism_type": "type-social",
+        "case_id": "pinduoduo",
+        "flow_step": "08"
+      }
+    },
+    {
+      "material_id": "mat-cap-pinduoduo-311",
+      "labels": {
+        "page_role": "conversion_progress",
+        "path_stage": "conversion_progress",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "logged_in",
+        "version_status": "historical_version",
+        "source_version": "v8.25",
+        "source_month": "2026-09",
+        "participation_context": "截图所示活动状态",
+        "mechanism_type": "type-social",
+        "case_id": "pinduoduo",
+        "flow_step": "09"
+      }
+    },
+    {
+      "material_id": "mat-cap-pinduoduo-314",
+      "labels": {
+        "page_role": "referral_prompt",
+        "path_stage": "referral_prompt",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "logged_in",
+        "version_status": "historical_version",
+        "source_version": "v8.25",
+        "source_month": "2026-09",
+        "participation_context": "截图所示活动状态",
+        "mechanism_type": "type-social",
+        "case_id": "pinduoduo",
+        "flow_step": "10"
+      }
+    },
+    {
+      "material_id": "mat-cap-pinduoduo-317",
+      "labels": {
+        "page_role": "unmet_progress",
+        "path_stage": "unmet_progress",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "logged_in",
+        "version_status": "historical_version",
+        "source_version": "v8.25",
+        "source_month": "2026-09",
+        "participation_context": "截图所示活动状态",
+        "mechanism_type": "type-social",
+        "case_id": "pinduoduo",
+        "flow_step": "11"
+      }
+    },
+    {
+      "material_id": "mat-cap-weread-065",
+      "labels": {
+        "page_role": "activity_entry",
+        "path_stage": "activity_entry",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "source_version": "v10.2",
+        "source_month": "2026-07",
+        "participation_context": "截图所示活动状态",
+        "mechanism_type": "type-commitment",
+        "case_id": "weread",
+        "flow_step": "01"
+      }
+    },
+    {
+      "material_id": "mat-cap-weread-127",
+      "labels": {
+        "page_role": "tier_selection_free",
+        "path_stage": "tier_selection_free",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "source_version": "v10.2",
+        "source_month": "2026-07",
+        "participation_context": "免费档上下文",
+        "mechanism_type": "type-commitment",
+        "case_id": "weread",
+        "flow_step": "02 · 档位对照"
+      }
+    },
+    {
+      "material_id": "mat-cap-weread-128",
+      "labels": {
+        "page_role": "paid_challenge_offer",
+        "path_stage": "paid_challenge_offer",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "source_version": "v10.2",
+        "source_month": "2026-07",
+        "participation_context": "截图所示活动状态",
+        "mechanism_type": "type-commitment",
+        "case_id": "weread",
+        "flow_step": "03"
+      }
+    },
+    {
+      "material_id": "mat-cap-weread-133",
+      "labels": {
+        "page_role": "free_progress_paid_upsell",
+        "path_stage": "free_progress_paid_upsell",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "semantic_render_state": "loaded",
+        "login_state": "logged_in",
+        "version_status": "historical_version",
+        "source_version": "v10.2",
+        "source_month": "2026-07",
+        "participation_context": "免费档上下文",
+        "mechanism_type": "type-commitment",
+        "case_id": "weread",
+        "flow_step": "B1 · 免费档"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-630317431513634990",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "选目标商品",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v12.2",
+        "source_month": "2023-10",
+        "case_id": "jd-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-800927863272391162",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "进入果树与浇水",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v12.2",
+        "source_month": "2023-10",
+        "case_id": "jd-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-754833152442314048",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "阶段成长",
+        "interaction_stage": "after_submission",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v12.2",
+        "source_month": "2023-10",
+        "case_id": "jd-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-456451137962294096",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "领取阶段资源",
+        "interaction_stage": "after_submission",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v12.2",
+        "source_month": "2023-10",
+        "case_id": "jd-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-346465352148139566",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "资源支线：做任务",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v12.2",
+        "source_month": "2023-10",
+        "case_id": "jd-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-733157345801263629",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "资源支线：抽水滴",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v12.2",
+        "source_month": "2023-10",
+        "case_id": "jd-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-791975894458521360",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "资源支线：得40g",
+        "interaction_stage": "after_submission",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v12.2",
+        "source_month": "2023-10",
+        "case_id": "jd-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-395561410067827628",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "选择收获兑换商品",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v8.25",
+        "source_month": "2026-09",
+        "case_id": "pdd-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-283007931189188214",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "确认兑换选择",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v8.25",
+        "source_month": "2026-09",
+        "case_id": "pdd-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-070177501266757180",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "学习浇水",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v12.7",
+        "source_month": "2023-02",
+        "case_id": "meituan-plant",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-467195471276464806",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "树苗升级反馈",
+        "interaction_stage": "after_submission",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v12.7",
+        "source_month": "2023-02",
+        "case_id": "meituan-plant",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-151000843762744610",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "继续积累",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v12.7",
+        "source_month": "2023-02",
+        "case_id": "meituan-plant",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-057553133598993774",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "明日回访理由",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v12.7",
+        "source_month": "2023-02",
+        "case_id": "meituan-plant",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-622180888899656285",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "可选资源卡",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v12.7",
+        "source_month": "2023-02",
+        "case_id": "meituan-plant",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-736768417622191834",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "理解限时助力卡",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v11.11",
+        "source_month": "2024-06",
+        "case_id": "eleme-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-724253759496169324",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "核心浇水页",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v11.11",
+        "source_month": "2024-06",
+        "case_id": "eleme-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-161349539884467274",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "完成资源任务",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v11.11",
+        "source_month": "2024-06",
+        "case_id": "eleme-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-296275309055096140",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "任务奖励反馈",
+        "interaction_stage": "after_submission",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v11.11",
+        "source_month": "2024-06",
+        "case_id": "eleme-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-908930267668929090",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "查看周期奖励",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v11.11",
+        "source_month": "2024-06",
+        "case_id": "eleme-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-397207813272160563",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "领取10g反馈",
+        "interaction_stage": "after_submission",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v11.11",
+        "source_month": "2024-06",
+        "case_id": "eleme-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-089122147851518805",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "查看背包与收获入口",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v11.11",
+        "source_month": "2024-06",
+        "case_id": "eleme-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-583436064649454327",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "季节活动规则",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.28",
+        "source_month": "2023-09",
+        "case_id": "taobao-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-489654179240041306",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "选择活动奖励目标",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.28",
+        "source_month": "2023-09",
+        "case_id": "taobao-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-331185048613811355",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "获得种植目标",
+        "interaction_stage": "after_submission",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.28",
+        "source_month": "2023-09",
+        "case_id": "taobao-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-088262221261398071",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "教程：先选种子",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.28",
+        "source_month": "2023-09",
+        "case_id": "taobao-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-136893498420048329",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "教程：任务到成长",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.28",
+        "source_month": "2023-09",
+        "case_id": "taobao-orchard",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-682983459395622981",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "新手获得50币",
+        "interaction_stage": "after_submission",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v12.7",
+        "source_month": "2023-02",
+        "case_id": "meituan-taskhub",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-631330655348754550",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "学习赚币",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v12.7",
+        "source_month": "2023-02",
+        "case_id": "meituan-taskhub",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-683618950827062875",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "跨活动任务",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v12.7",
+        "source_month": "2023-02",
+        "case_id": "meituan-taskhub",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-408610969179115137",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "解释币的用途",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v12.7",
+        "source_month": "2023-02",
+        "case_id": "meituan-taskhub",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-767464658460425524",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "查看余额与兑换门槛",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v12.7",
+        "source_month": "2023-02",
+        "case_id": "meituan-taskhub",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-078558975538199570",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "抵扣路径说明",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v12.7",
+        "source_month": "2023-02",
+        "case_id": "meituan-taskhub",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-317044316013883374",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "进入成就中心",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.28",
+        "source_month": "2023-09",
+        "case_id": "taobao-achievement",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-426272514191566494",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "选择周期挑战",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.28",
+        "source_month": "2023-09",
+        "case_id": "taobao-achievement",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-043099642595752426",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "查看长期里程碑",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.28",
+        "source_month": "2023-09",
+        "case_id": "taobao-achievement",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-114795803585260993",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "对照好友排名",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.28",
+        "source_month": "2023-09",
+        "case_id": "taobao-achievement",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-191420574276798952",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "装扮支线的解锁门槛",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.28",
+        "source_month": "2023-09",
+        "case_id": "taobao-achievement",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-275369473192736604",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "孵化伙伴",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.28",
+        "source_month": "2023-09",
+        "case_id": "taobao-coins",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-124871798419503983",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "命名建立关系",
+        "interaction_stage": "after_submission",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.28",
+        "source_month": "2023-09",
+        "case_id": "taobao-coins",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-446663150538955272",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "解释资源价值",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.28",
+        "source_month": "2023-09",
+        "case_id": "taobao-coins",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-507030551027552566",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "查看成长任务",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.28",
+        "source_month": "2023-09",
+        "case_id": "taobao-coins",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-505426740584032166",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "展开更多任务",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.28",
+        "source_month": "2023-09",
+        "case_id": "taobao-coins",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-027950558806081107",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "回到伙伴与商品",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.28",
+        "source_month": "2023-09",
+        "case_id": "taobao-coins",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-197286440014189463",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "资源中心",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v8.10",
+        "source_month": "2023-10",
+        "case_id": "netease-cloudbeans",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-585873682508711961",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "完成不同内容任务",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v8.10",
+        "source_month": "2023-10",
+        "case_id": "netease-cloudbeans",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-774894738880607818",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "选择兑换回报",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v8.10",
+        "source_month": "2023-10",
+        "case_id": "netease-cloudbeans",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-342277596354107833",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "核对额外付款",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v8.10",
+        "source_month": "2023-10",
+        "case_id": "netease-cloudbeans",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-769622466769302177",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "消耗资源前确认",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v8.10",
+        "source_month": "2023-10",
+        "case_id": "netease-cloudbeans",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-983914499389551776",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "第一次连胜",
+        "interaction_stage": "after_submission",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v7.144",
+        "source_month": "2026-10",
+        "case_id": "duolingo-streak",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-070413364668104182",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "自主承诺目标",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v7.144",
+        "source_month": "2026-10",
+        "case_id": "duolingo-streak",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-750550673642524074",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "查看日历与保护",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v7.144",
+        "source_month": "2026-10",
+        "case_id": "duolingo-streak",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-088891422866881936",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "下一个里程碑",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v7.144",
+        "source_month": "2026-10",
+        "case_id": "duolingo-streak",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-990280411255226204",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "可选资源补给",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v7.144",
+        "source_month": "2026-10",
+        "case_id": "duolingo-streak",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-580703085781996575",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "领取当天目标",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v7.144",
+        "source_month": "2026-10",
+        "case_id": "duo-quest",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-957948714756741919",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "进行中的短目标",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v7.144",
+        "source_month": "2026-10",
+        "case_id": "duo-quest",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-321320501321817827",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "达到任务目标",
+        "interaction_stage": "after_submission",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v7.144",
+        "source_month": "2026-10",
+        "case_id": "duo-quest",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-511063038697214871",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "建立初始身份",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.9",
+        "source_month": "2022-10",
+        "case_id": "kuaishou-level",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-075001292398949795",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "查看升级任务",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.9",
+        "source_month": "2022-10",
+        "case_id": "kuaishou-level",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-589559949577603691",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "预览下一档",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.9",
+        "source_month": "2022-10",
+        "case_id": "kuaishou-level",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-488890440575690092",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "长期目标",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.9",
+        "source_month": "2022-10",
+        "case_id": "kuaishou-level",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-426225806695030533",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "任务与奖励总览",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.9",
+        "source_month": "2022-10",
+        "case_id": "kuaishou-beans",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-278351942289568742",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "定时开箱反馈",
+        "interaction_stage": "after_submission",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.9",
+        "source_month": "2022-10",
+        "case_id": "kuaishou-beans",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-684209780081001437",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "追踪资源去向",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v10.9",
+        "source_month": "2022-10",
+        "case_id": "kuaishou-beans",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-460577101672550253",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "回归任务中心",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_out",
+        "source_version": "v7.1",
+        "source_month": "2026-03",
+        "case_id": "tomato-listen",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version",
+        "semantic_login_state": "logged_out_complete"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-166925106692886568",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "明确7日承诺",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_out",
+        "source_version": "v7.1",
+        "source_month": "2026-03",
+        "case_id": "tomato-listen",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version",
+        "semantic_login_state": "logged_out_complete"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-305162391674252427",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "做内容任务赚积分",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v11.10",
+        "source_month": "2022-10",
+        "case_id": "qqmusic-points",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-161893592917148779",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "累计里程碑与恢复",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v11.10",
+        "source_month": "2022-10",
+        "case_id": "qqmusic-points",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-793059803768377302",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "会员加成支线",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v11.10",
+        "source_month": "2022-10",
+        "case_id": "qqmusic-points",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-559486009198334489",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "看到下一档距离",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v11.10",
+        "source_month": "2022-10",
+        "case_id": "qqmusic-level",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-226669442194422887",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "把身份带入分享",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v11.10",
+        "source_month": "2022-10",
+        "case_id": "qqmusic-level",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-725846299791652468",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "选择赛事",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v8.2",
+        "source_month": "2024-08",
+        "case_id": "keep-run",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-172067556476438113",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "识别奖牌主题",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v8.2",
+        "source_month": "2024-08",
+        "case_id": "keep-run",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-799631990485948157",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "核对运动要求",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v8.2",
+        "source_month": "2024-08",
+        "case_id": "keep-run",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-011387169108563051",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "确认未完成的后果",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v8.2",
+        "source_month": "2024-08",
+        "case_id": "keep-run",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-214305107204778164",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "选择付费套餐",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v8.2",
+        "source_month": "2024-08",
+        "case_id": "keep-run",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-223724022809837214",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "复核费用与加购",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v8.2",
+        "source_month": "2024-08",
+        "case_id": "keep-run",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-393624643266803877",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "进入每日抽模式",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v8.25",
+        "source_month": "2026-09",
+        "case_id": "pdd-dailydraw",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-485922382759773739",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "领取当天签到现金",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v8.25",
+        "source_month": "2026-09",
+        "case_id": "pdd-dailydraw",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-765303842177524813",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "查看抽奖条件",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v8.25",
+        "source_month": "2026-09",
+        "case_id": "pdd-dailydraw",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-e-328130549440124788",
+      "labels": {
+        "page_role": "incentive_flow",
+        "path_stage": "继续参与",
+        "interaction_stage": "in_progress",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "source_version": "v8.25",
+        "source_month": "2026-09",
+        "case_id": "pdd-dailydraw",
+        "target_surface": "mobile_app",
+        "semantic_render_state": "loaded",
+        "version_status": "historical_version"
+      }
+    }
+  ],
+  "schema_version": 2,
+  "comparison_basis": {
+    "primary_dimension": "具体玩法的过程与投入/兑现关系。",
+    "rationale": "先看完整案例再横向比较，按实际机制归类。",
+    "scope": "8类30案，21案103图及9个资料流程。"
+  }
+}

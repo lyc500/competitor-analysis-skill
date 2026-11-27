@@ -1,0 +1,26 @@
+{
+  "classification_status": "ready",
+  "classification_dimension": "操作层级",
+  "classification_reason": "审核维度解释",
+  "groups": [
+    {
+      "id": "group-main",
+      "name": "主操作成行",
+      "reason": "归组审核理由，不是读者结论",
+      "material_ids": [
+        "mat-a"
+      ],
+      "asset_ids": [
+        "mat-a"
+      ]
+    }
+  ],
+  "material_labels": [
+    {
+      "material_id": "mat-a",
+      "labels": {
+        "state": "loaded"
+      }
+    }
+  ]
+}

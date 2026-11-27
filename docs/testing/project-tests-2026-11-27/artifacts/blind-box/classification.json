@@ -1,0 +1,382 @@
+{
+  "classification_status": "ready",
+  "classification_dimension": "抽盲盒路径中的设计决策",
+  "classification_reason": "按参与、评估奖池、执行开盒、确认对象、认识试玩结果五个决策归组；每图只按最突出的决策归一次，产品行业和货币种类保留作比较条件。",
+  "groups": [
+    {
+      "id": "eligibility",
+      "name": "参与门槛与开盒资源",
+      "reason": "资源余额与开盒动作同屏，缺资源时能找到补充路径。",
+      "material_ids": [
+        "mat-cap-596038497196870149",
+        "mat-cap-609035090938714917",
+        "mat-cap-350055171981080933"
+      ],
+      "asset_ids": [
+        "mat-cap-596038497196870149",
+        "mat-cap-609035090938714917",
+        "mat-cap-350055171981080933"
+      ],
+      "audit": {
+        "inclusion_criteria": "主体可见参与资源、获取入口或次数限制。",
+        "shared_mechanism": "资源余额与开盒动作同屏，缺资源时能找到补充路径。",
+        "adjacent_difference": "奖池展示组关注能抽到什么；本组关注是否具备参与资格。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-596038497196870149",
+            "reason": "普通/惊喜场、九盒阵列、钥匙数量与做任务集钥匙入口。"
+          },
+          {
+            "material_id": "mat-cap-609035090938714917",
+            "reason": "积分余额、今日次数、大盒主体、换盒、今日奖品与10积分打开按钮同屏。"
+          },
+          {
+            "material_id": "mat-cap-350055171981080933",
+            "reason": "售货机式盲盒陈列，侧边单抽/十连抽和券余额，底部每日领券。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pool",
+      "name": "奖池、稀有度与抽取次数",
+      "reason": "奖品预览与次数/价格决策连接。",
+      "material_ids": [
+        "mat-cap-483371909270398931",
+        "mat-cap-563027853368495605",
+        "mat-cap-739532935993928825",
+        "mat-cap-341461039796695170"
+      ],
+      "asset_ids": [
+        "mat-cap-483371909270398931",
+        "mat-cap-563027853368495605",
+        "mat-cap-739532935993928825",
+        "mat-cap-341461039796695170"
+      ],
+      "audit": {
+        "inclusion_criteria": "以多奖品网格和等级信息为主体，底部提供抽取次数选择。",
+        "shared_mechanism": "奖品预览与次数/价格决策连接。",
+        "adjacent_difference": "主操作组以大盒作为视觉中心，本组以可获得的奖品集合为中心。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-483371909270398931",
+            "reason": "魔力赏商品网格、超神款标识、单发20元与五发100元不重；有试玩入口。"
+          },
+          {
+            "material_id": "mat-cap-563027853368495605",
+            "reason": "SSR/SR奖品网格，底部单次购买和三次不重；可见免费试玩。"
+          },
+          {
+            "material_id": "mat-cap-739532935993928825",
+            "reason": "按传说/钻石等档位列出奖品与概率；底部一发/三发/五发/十发。"
+          },
+          {
+            "material_id": "mat-cap-341461039796695170",
+            "reason": "游乐场奖品网格、新人/基础/进阶场，底部18Soul币单抽和90Soul币五抽。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "action",
+      "name": "开盒主操作与场景包装",
+      "reason": "主题化盒体与底部/邻近主操作形成对应。",
+      "material_ids": [
+        "mat-cap-021457829662807742",
+        "mat-cap-672093234706703714",
+        "mat-cap-021261584158716863"
+      ],
+      "asset_ids": [
+        "mat-cap-021457829662807742",
+        "mat-cap-672093234706703714",
+        "mat-cap-021261584158716863"
+      ],
+      "audit": {
+        "inclusion_criteria": "中央大盒或礼盒台是主体，并有明确开盒动作。",
+        "shared_mechanism": "主题化盒体与底部/邻近主操作形成对应。",
+        "adjacent_difference": "不把大盒当作已揭晓结果；真实结果与试玩结果另分。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-021457829662807742",
+            "reason": "中央封闭盒、摇一摇提示、下方款式与收集进度，底部单次/五连价格。"
+          },
+          {
+            "material_id": "mat-cap-672093234706703714",
+            "reason": "中央立体盒、横向盒型切换、查看盒内物品、免费试玩和49元开盒。"
+          },
+          {
+            "material_id": "mat-cap-021261584158716863",
+            "reason": "主题礼盒切换、价格、开10个必出传说文案、立即开盒按钮。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "confirm",
+      "name": "选盒与拆盒确认",
+      "reason": "把选择对象或待拆对象聚焦到当前一步。",
+      "material_ids": [
+        "mat-cap-684704686144702575",
+        "mat-cap-799404747503035698",
+        "mat-cap-222774806755619274"
+      ],
+      "asset_ids": [
+        "mat-cap-684704686144702575",
+        "mat-cap-799404747503035698",
+        "mat-cap-222774806755619274"
+      ],
+      "audit": {
+        "inclusion_criteria": "正常选盒界面，或明确用于购买确认、拆开的独立弹层。",
+        "shared_mechanism": "把选择对象或待拆对象聚焦到当前一步。",
+        "adjacent_difference": "微店选盒与购买确认是同一产品的两个页面案例；京东金融只证明拆开动作，不证明其选盒逻辑。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-684704686144702575",
+            "reason": "九个编号盒、换一批、23元单价，十连抽与随机抽一个并列。"
+          },
+          {
+            "material_id": "mat-cap-799404747503035698",
+            "reason": "确认购买这只盲盒的正常弹窗，保留盒图，重新选与就它了并列。"
+          },
+          {
+            "material_id": "mat-cap-222774806755619274",
+            "reason": "已加载的正常拆盒弹层，单个封闭盒与立即拆开，尚未揭晓。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trial",
+      "name": "试抽揭晓与下一步",
+      "reason": "单奖品卡片加正式参与按钮。",
+      "material_ids": [
+        "mat-cap-469696594149400115",
+        "mat-cap-216667064129365208"
+      ],
+      "asset_ids": [
+        "mat-cap-469696594149400115",
+        "mat-cap-216667064129365208"
+      ],
+      "audit": {
+        "inclusion_criteria": "奖品已清楚出现，且文案能确认处于试玩结果。",
+        "shared_mechanism": "单奖品卡片加正式参与按钮。",
+        "adjacent_difference": "不包括未结束光效，也不把试抽结果等同于真实入库、领取或发货。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-469696594149400115",
+            "reason": "单个龙珠手办结果卡，明确写试玩结果仅供展示；底部另有真实开箱价格。"
+          },
+          {
+            "material_id": "mat-cap-216667064129365208",
+            "reason": "揭晓R级角色立牌，底部玩把真的29元，表示本屏属于试玩结果。"
+          }
+        ]
+      }
+    }
+  ],
+  "material_labels": [
+    {
+      "material_id": "mat-cap-350055171981080933",
+      "labels": {
+        "page_role": "券制单抽与十连抽",
+        "path_stage": "root",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "app_version": "3.2",
+        "source_date": "2024-03"
+      }
+    },
+    {
+      "material_id": "mat-cap-021457829662807742",
+      "labels": {
+        "page_role": "实物奖池与抽取方式",
+        "path_stage": "root",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "app_version": "11.3",
+        "source_date": "2022-10"
+      }
+    },
+    {
+      "material_id": "mat-cap-563027853368495605",
+      "labels": {
+        "page_role": "分级奖池与购买次数",
+        "path_stage": "root",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "app_version": "8.10",
+        "source_date": "2023-10"
+      }
+    },
+    {
+      "material_id": "mat-cap-609035090938714917",
+      "labels": {
+        "page_role": "积分开盒",
+        "path_stage": "root",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "app_version": "6.29",
+        "source_date": "2024-04"
+      }
+    },
+    {
+      "material_id": "mat-cap-672093234706703714",
+      "labels": {
+        "page_role": "切换盒型与查看内容",
+        "path_stage": "root",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "app_version": "2.13",
+        "source_date": "2022-06"
+      }
+    },
+    {
+      "material_id": "mat-cap-739532935993928825",
+      "labels": {
+        "page_role": "概率分层与抽取次数",
+        "path_stage": "root",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "app_version": "1.5",
+        "source_date": "2024-01"
+      }
+    },
+    {
+      "material_id": "mat-cap-021261584158716863",
+      "labels": {
+        "page_role": "盒型选择与开盒",
+        "path_stage": "root",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "app_version": "1.6",
+        "source_date": "2023-05"
+      }
+    },
+    {
+      "material_id": "mat-cap-222774806755619274",
+      "labels": {
+        "page_role": "拆盒操作弹层",
+        "path_stage": "modal",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "app_version": "6.6",
+        "source_date": "2023-02"
+      }
+    },
+    {
+      "material_id": "mat-cap-341461039796695170",
+      "labels": {
+        "page_role": "虚拟礼物奖池与场次",
+        "path_stage": "root",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "app_version": "4.56",
+        "source_date": "2022-11"
+      }
+    },
+    {
+      "material_id": "mat-cap-596038497196870149",
+      "labels": {
+        "page_role": "任务钥匙开盒",
+        "path_stage": "root",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "app_version": "15.16",
+        "source_date": "2024-02"
+      }
+    },
+    {
+      "material_id": "mat-cap-483371909270398931",
+      "labels": {
+        "page_role": "分级奖池与抽取次数",
+        "path_stage": "root",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "app_version": "7.54",
+        "source_date": "2023-11"
+      }
+    },
+    {
+      "material_id": "mat-cap-684704686144702575",
+      "labels": {
+        "page_role": "自选盒与随机抽",
+        "path_stage": "root",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "app_version": "7.2",
+        "source_date": "2023-08"
+      }
+    },
+    {
+      "material_id": "mat-cap-469696594149400115",
+      "labels": {
+        "page_role": "试抽结果展示",
+        "path_stage": "result",
+        "interaction_stage": "completed",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "app_version": "5.0",
+        "source_date": "2022-09",
+        "result_type": "试抽结果，非实际获得"
+      }
+    },
+    {
+      "material_id": "mat-cap-216667064129365208",
+      "labels": {
+        "page_role": "试抽结果展示",
+        "path_stage": "result",
+        "interaction_stage": "completed",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "app_version": "8.10",
+        "source_date": "2023-10",
+        "result_type": "试抽结果，非实际获得"
+      }
+    },
+    {
+      "material_id": "mat-cap-799404747503035698",
+      "labels": {
+        "page_role": "选盒购买确认",
+        "path_stage": "modal",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "version_status": "historical_version",
+        "app_version": "7.2",
+        "source_date": "2023-08"
+      }
+    }
+  ],
+  "schema_version": 2,
+  "comparison_basis": {
+    "primary_dimension": "用户在抽盒路径中要作出的决定",
+    "rationale": "用户要搜集玩法参考，按决策可直接查找所需设计做法，也能看见同一产品不同阶段。",
+    "scope": "仅15张已通过逐图审核的历史iOS界面；教程、商品列表、动效中间态与重复截图排除。"
+  }
+}

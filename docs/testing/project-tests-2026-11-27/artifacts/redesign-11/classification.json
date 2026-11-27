@@ -1,0 +1,266 @@
+{
+  "classification_status": "ready",
+  "classification_dimension": "本次改版需要决定的模块",
+  "classification_reason": "以会员、任务、服务优先级组织；页面层级和版本另标，便于对照虎牙现状。",
+  "groups": [
+    {
+      "id": "membership",
+      "name": "会员状态与权益入口",
+      "reason": "比较紧凑的已购会员入口和带权益说明的升级卡，决定会员模块需要哪些信息。",
+      "material_ids": [
+        "mat-uin-kugou",
+        "mat-uin-quin",
+        "mat-zomato",
+        "mat-badoo"
+      ],
+      "asset_ids": [
+        "mat-uin-kugou",
+        "mat-uin-quin",
+        "mat-zomato",
+        "mat-badoo"
+      ],
+      "audit": {
+        "inclusion_criteria": "比较紧凑的已购会员入口和带权益说明的升级卡，决定会员模块需要哪些信息。",
+        "shared_mechanism": "会员身份、权益或升级动作集中呈现",
+        "adjacent_difference": "资料完整度不是任务证据；此组仅比较会员模块",
+        "member_reasons": [
+          {
+            "material_id": "mat-uin-kugou",
+            "reason": "昵称旁显示SVIP标志；独立权益行显示免费听剩6天22小时与去听歌按钮"
+          },
+          {
+            "material_id": "mat-uin-quin",
+            "reason": "账号首屏的紫色会员卡列出每日多次对话、自由切换牌阵两项权益，并有解锁按钮"
+          },
+          {
+            "material_id": "mat-zomato",
+            "reason": "个人身份卡内含 Gold member 会员行，旁边显示 1 new offer 和进入箭头"
+          },
+          {
+            "material_id": "mat-badoo",
+            "reason": "紫色 Premium 卡同时呈现权益说明和 Upgrade From $8.99 按钮"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tasks",
+      "name": "任务概览与下一步动作",
+      "reason": "比较我的页内目标概览、独立任务Tab和二级任务清单，避免将层级不同的页面直接照搬。",
+      "material_ids": [
+        "mat-uin-acfun",
+        "mat-headway",
+        "mat-duo",
+        "mat-douyin"
+      ],
+      "asset_ids": [
+        "mat-uin-acfun",
+        "mat-headway",
+        "mat-duo",
+        "mat-douyin"
+      ],
+      "audit": {
+        "inclusion_criteria": "比较我的页内目标概览、独立任务Tab和二级任务清单，避免将层级不同的页面直接照搬。",
+        "shared_mechanism": "目标、个人状态和任务动作有可见信息",
+        "adjacent_difference": "任务Tab与二级页不能当成我的首屏布局",
+        "member_reasons": [
+          {
+            "material_id": "mat-uin-acfun",
+            "reason": "顶部汇总香蕉、金香蕉、解锁券；签到区显示今日已签到、连续1天与累计107天"
+          },
+          {
+            "material_id": "mat-headway",
+            "reason": "自己的 Profile 页以 Daily goal 卡显示 0/20min 目标和环形进度"
+          },
+          {
+            "material_id": "mat-duo",
+            "reason": "独立 Quests Tab 顶部显示 12 days、26/30 月度任务点进度"
+          },
+          {
+            "material_id": "mat-douyin",
+            "reason": "任务页将金币和现金汇总放在顶部，下方分限时任务与日常任务"
+          }
+        ]
+      }
+    },
+    {
+      "id": "services",
+      "name": "常用入口与其他服务",
+      "reason": "比较分组抽屉、快捷行与账户服务列表；抽屉是历史版本的直接证据。",
+      "material_ids": [
+        "mat-uin-douyu",
+        "mat-youku",
+        "mat-airbnb"
+      ],
+      "asset_ids": [
+        "mat-uin-douyu",
+        "mat-youku",
+        "mat-airbnb"
+      ],
+      "audit": {
+        "inclusion_criteria": "比较分组抽屉、快捷行与账户服务列表；抽屉是历史版本的直接证据。",
+        "shared_mechanism": "核心入口与其他服务分层；收纳形式及代价不同",
+        "adjacent_difference": "斗鱼为已打开抽屉，优酷只有更多入口，Airbnb只有服务列表，不能视为同一种交互",
+        "member_reasons": [
+          {
+            "material_id": "mat-uin-douyu",
+            "reason": "右侧抽屉覆盖个人页约三分之二宽，左侧保留暗化背景；底部固定设置、私信、换皮肤"
+          },
+          {
+            "material_id": "mat-youku",
+            "reason": "下载、历史、预约、收藏被集中为独立一行"
+          },
+          {
+            "material_id": "mat-airbnb",
+            "reason": "自己的 Profile 顶部将个人资料入口缩为头像、姓名和 Show profile 一行"
+          }
+        ]
+      }
+    }
+  ],
+  "material_labels": [
+    {
+      "material_id": "mat-zomato",
+      "labels": {
+        "page_role": "account_first_screen",
+        "path_stage": "账户首屏",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_status": "unverified",
+        "版本说明": "版本未确认"
+      }
+    },
+    {
+      "material_id": "mat-badoo",
+      "labels": {
+        "page_role": "own_profile_first_screen",
+        "path_stage": "我的首屏",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_status": "unverified",
+        "版本说明": "版本未确认"
+      }
+    },
+    {
+      "material_id": "mat-headway",
+      "labels": {
+        "page_role": "own_profile_first_screen",
+        "path_stage": "我的首屏",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_status": "historical",
+        "版本说明": "历史素材／版本未确认"
+      }
+    },
+    {
+      "material_id": "mat-duo",
+      "labels": {
+        "page_role": "quest_tab",
+        "path_stage": "独立任务Tab",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_status": "unverified",
+        "版本说明": "官方展示／版本未核实"
+      }
+    },
+    {
+      "material_id": "mat-douyin",
+      "labels": {
+        "page_role": "task_center_subpage",
+        "path_stage": "二级任务页",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_status": "historical",
+        "版本说明": "2025公开素材",
+        "annotation_status": "original_annotated"
+      }
+    },
+    {
+      "material_id": "mat-youku",
+      "labels": {
+        "page_role": "own_profile_first_screen",
+        "path_stage": "我的首屏",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_status": "historical",
+        "版本说明": "2020历史素材"
+      }
+    },
+    {
+      "material_id": "mat-airbnb",
+      "labels": {
+        "page_role": "own_profile_first_screen",
+        "path_stage": "我的首屏",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_status": "unverified",
+        "版本说明": "版本未确认"
+      }
+    },
+    {
+      "material_id": "mat-uin-quin",
+      "labels": {
+        "page_role": "account_first_screen",
+        "path_stage": "账号首屏",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "version_status": "recent",
+        "版本说明": "v105.3／2026.10",
+        "source_provider": "UI Notes"
+      }
+    },
+    {
+      "material_id": "mat-uin-kugou",
+      "labels": {
+        "page_role": "own_profile_first_screen",
+        "path_stage": "我的首屏",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_status": "recent",
+        "版本说明": "v3.1／2026.09",
+        "source_provider": "UI Notes"
+      }
+    },
+    {
+      "material_id": "mat-uin-acfun",
+      "labels": {
+        "page_role": "task_center_subpage",
+        "path_stage": "二级任务页",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_status": "historical",
+        "版本说明": "v6.76／2024.11",
+        "source_provider": "UI Notes"
+      }
+    },
+    {
+      "material_id": "mat-uin-douyu",
+      "labels": {
+        "page_role": "services_drawer",
+        "path_stage": "services_drawer",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "logged_in",
+        "version_status": "historical",
+        "版本说明": "v7.690／2024.02",
+        "source_provider": "UI Notes"
+      }
+    }
+  ],
+  "schema_version": 2,
+  "comparison_basis": {
+    "primary_dimension": "设计问题",
+    "rationale": "先比较同一问题的不同组织策略，再界定哪些能搬到我的页。",
+    "scope": "自己的账户/个人中心首屏及明确标识的任务独立页；现状不混入竞品"
+  }
+}

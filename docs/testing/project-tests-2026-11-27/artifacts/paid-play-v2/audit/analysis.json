@@ -1,0 +1,2273 @@
+{
+  "schema_version": 2,
+  "title": "主流 App 付费关联玩法调研",
+  "research": {
+    "question": "类似魔力赏的玩法参与人数少时，哪些付费关联机制可以降低首次参与负担，付费与回报的关系应如何解释？",
+    "scope": "围绕参与人数少，8类11玩法及1购买对照；45图，含22新增、23沿用。",
+    "goals": [
+      "比较首次参与与付费关系。",
+      "按类型、竞品、步骤查看真实页面。",
+      "形成可验证的增加有效参与人数试验。"
+    ],
+    "constraints": [
+      "保持原版全部文件和链接。",
+      "不支付、不邀请、不抽取、不兑奖；历史图不代表当前开放。"
+    ]
+  },
+  "overall": {
+    "id": "overall-v2",
+    "kind": "inference",
+    "statement": "扩大参与面值得先试“免费真实进度＋可选付费扩展”和“明确回报的付费选择”。长周期付费挑战、消费等级和粉丝身份分别依赖目标、消费或关系基础；低标价与免费试玩本身不能说明参与门槛已经降低。",
+    "evidence_refs": [
+      {
+        "kind": "material",
+        "id": "mat-cap-v2-hok-179"
+      },
+      {
+        "kind": "material",
+        "id": "mat-cap-weread-065"
+      },
+      {
+        "kind": "material",
+        "id": "mat-cap-v2-886339833292974972"
+      },
+      {
+        "kind": "material",
+        "id": "mat-cap-bilibili-1099"
+      }
+    ],
+    "analysis_refs": [
+      "cmp-start",
+      "cmp-value",
+      "cmp-qualification"
+    ],
+    "recommendation": "先定位曝光、打开、首次有效参与在哪一步减少；优先小范围验证免费进度与确定回报，再对已有兴趣的人增加付费挑战或社群进阶。",
+    "applicability": "用户反馈参与人数少，但未提供行为漏斗和当前界面；建议为实验假设。",
+    "limitations": "没有证明某一种玩法一定增加人数，也不能判断当前低参与的具体成因。"
+  },
+  "groups": [
+    {
+      "group_id": "case-hok-pass",
+      "takeaway": {
+        "id": "take-hok-pass",
+        "kind": "inference",
+        "statement": "任务列表旁预览下一阶段奖励，把“现在做什么”与“再做多久能拿到什么”接在一起。免费进度与付费扩展可以分开设计。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-hok-179"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-hok-173"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-hok-179",
+          "obs-v2-hok-173"
+        ],
+        "recommendation": "优先试“免费真实进度＋可选付费奖励轨道”，保留已积累进度；同时展示免费可得和付费新增，避免让免费参与成为无回报的试用。",
+        "applicability": "高：适合探索扩大首次参与；需要稳定内容行为和足够的阶段权益。",
+        "limitations": "只有任务与奖励预览两张界面；没有双轨总览、进阶支付、实际补领或赛季结算图。付费关联由同一官方公告说明，不能当作支付流程已完整。"
+      }
+    },
+    {
+      "group_id": "case-weread",
+      "takeaway": {
+        "id": "take-weread",
+        "kind": "inference",
+        "statement": "免费档和付费档并列，让用户有不同承诺选择；5元之外还有29天与30小时双目标，低价格不等于低参与负担。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-weread-065"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-weread-127"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-weread-128"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-weread-133"
+          }
+        ],
+        "analysis_refs": [
+          "obs-weread-065",
+          "obs-weread-127",
+          "obs-weread-128",
+          "obs-weread-133"
+        ],
+        "recommendation": "若借鉴，先试短周期免费目标和较少任务，再为已有进度用户提供可选付费承诺，不直接照搬30天双目标。",
+        "applicability": "中：适合已有阅读/内容目标的人；冷启动人群需更轻的首步。",
+        "limitations": "当前资格与开放、付费中进度、未达标处理详情、领奖与有效期、重复参与/复购和年度档全规则未知。"
+      }
+    },
+    {
+      "group_id": "case-keep-run",
+      "takeaway": {
+        "id": "take-keep-run",
+        "kind": "inference",
+        "statement": "实体IP奖牌连接明确兴趣与报名，但回报以一次1.999km完赛为前提；选择套餐之后仍有任务。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-e-725846299791652468"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-e-172067556476438113"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-e-799631990485948157"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-e-011387169108563051"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-e-214305107204778164"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-e-223724022809837214"
+          }
+        ],
+        "analysis_refs": [
+          "obs-e-725846299791652468",
+          "obs-e-172067556476438113",
+          "obs-e-799631990485948157",
+          "obs-e-011387169108563051",
+          "obs-e-214305107204778164",
+          "obs-e-223724022809837214"
+        ],
+        "recommendation": "可试主题挑战＋可选确定周边，先展示目标和未达标后果；对低意愿用户提供免费参与档。",
+        "applicability": "中：需要IP偏好及可校验目标，不应以稀缺周边替代规则。",
+        "limitations": "本账号付款、有效运动校验、完赛证书及发货收货。"
+      }
+    },
+    {
+      "group_id": "case-pdd-card",
+      "takeaway": {
+        "id": "take-pdd-card",
+        "kind": "inference",
+        "statement": "固定价格后紧接每日、每月可做的事，比只展示大额券面值更能说明付费后的参与方式；挽留弹窗则增加退出负担。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-886339833292974972"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-337808448577266085"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-751456392092438650"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-644186236914783165"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-886339833292974972",
+          "obs-v2-337808448577266085",
+          "obs-v2-751456392092438650",
+          "obs-v2-644186236914783165"
+        ],
+        "recommendation": "可以试小额固定权益包，首屏列出一次立即可用权益与后续领取节奏，并提供明确退出和总费用。",
+        "applicability": "中：已有可用权益供给时适合；依赖持续消费，不能仅用券面值吸引低意愿用户。",
+        "limitations": "未取得开卡付款成功、券规则全集、免单条件和实际核销图。"
+      }
+    },
+    {
+      "group_id": "case-pdd-group",
+      "takeaway": {
+        "id": "take-pdd-group",
+        "kind": "inference",
+        "statement": "加入已有团比先找人更接近商品购买任务，页面同时给出商品价值与现成入口；倒计时不能替代对失败条件的解释。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-606224753861993936"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-904512080117126311"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-606224753861993936",
+          "obs-v2-904512080117126311"
+        ],
+        "recommendation": "若试协作，先提供可直接加入的小队和明确固定回报，写清人数上限、等待时间与未成团处理。",
+        "applicability": "中：需要真实的共同目标与可兑现供给；强制拉人可能进一步压低参与。",
+        "limitations": "仅商品详情上下段；缺SKU、支付、待成团、失败退款、成团结果和履约，不能呈现为完整购买闭环。"
+      }
+    },
+    {
+      "group_id": "case-eleme-growth",
+      "takeaway": {
+        "id": "take-eleme-growth",
+        "kind": "inference",
+        "statement": "把已发生的消费转为等级目标，能承接原有用户行为；但没有消费的人仍需先下单，入口并不天然免费。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-827459166228381351"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-188422453819431970"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-786662072870337125"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-827459166228381351",
+          "obs-v2-188422453819431970",
+          "obs-v2-786662072870337125"
+        ],
+        "recommendation": "借鉴“现有行为顺便积累进度”，先让一次轻量内容行为产生可见进展；不要把高消费门槛放在首次参与前。",
+        "applicability": "中：适合已有消费基础人群；新用户应另设入门路径。",
+        "limitations": "缺完整升级规则、有效订单定义、升级成功和免单结果。"
+      }
+    },
+    {
+      "group_id": "case-taobao-score",
+      "takeaway": {
+        "id": "take-taobao-score",
+        "kind": "inference",
+        "statement": "分数构成和差额让资格门槛可见，权益预览说明过线的意义；高门槛会排除新消费用户。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-258538699301821050"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-364168617451619714"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-258538699301821050",
+          "obs-v2-364168617451619714"
+        ],
+        "recommendation": "作为反例校准：扩大参与时先展示可立即完成的小目标，把高消费资格放在后续进阶。",
+        "applicability": "低于免费成长方向：适合高消费存量人群的分层经营。",
+        "limitations": "缺积分增长实例、达标后开通及实际权益使用；两图不构成连续开通流程。"
+      }
+    },
+    {
+      "group_id": "case-netease-cloudbeans",
+      "takeaway": {
+        "id": "take-netease-cloudbeans",
+        "kind": "inference",
+        "statement": "日常内容任务先积累资源，再由兑换商品承接；29云贝兑换的是抵扣资格，现金59元才是后续交易门槛。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-e-197286440014189463"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-e-585873682508711961"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-e-774894738880607818"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-e-342277596354107833"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-e-769622466769302177"
+          }
+        ],
+        "analysis_refs": [
+          "obs-e-197286440014189463",
+          "obs-e-585873682508711961",
+          "obs-e-774894738880607818",
+          "obs-e-342277596354107833",
+          "obs-e-769622466769302177"
+        ],
+        "recommendation": "让日常行为带来可用进度，兑换前就展示补款总额；先验证用户是否愿意用权益，避免只刷资源不消费。",
+        "applicability": "较高：适合内容平台；必须有可使用的权益及可控任务成本。",
+        "limitations": "29云贝具体账户如何凑足、券核销、下单与履约。"
+      }
+    },
+    {
+      "group_id": "case-douyu-club",
+      "takeaway": {
+        "id": "take-douyu-club",
+        "kind": "inference",
+        "statement": "先把留言和展示场景放在面前，再以明确虚拟资源确认入团，使付费价值落在关系与可见身份。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-928681913505175919"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-419498924255357842"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-566132439265397235"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-896307616906977976"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-928681913505175919",
+          "obs-v2-419498924255357842",
+          "obs-v2-566132439265397235",
+          "obs-v2-896307616906977976"
+        ],
+        "recommendation": "可作为有主播关系人群的固定回报分支，先允许浏览真实社群内容，再自愿购买身份；给出最低现金支出和有效期。",
+        "applicability": "中：适合已有内容关系用户；对陌生用户的吸引力需另验。",
+        "limitations": "缺充值汇率、付款后身份授予、维护规则和实际参与反馈。"
+      }
+    },
+    {
+      "group_id": "case-bilibili",
+      "takeaway": {
+        "id": "take-bilibili",
+        "kind": "inference",
+        "statement": "同类基线：历史魔力赏图中已有免费试玩，但试玩结果仅供参考，之后仍是随机付费；模拟成功不能替代真实参与回报。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-bilibili-1099"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-bilibili-1121"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-bilibili-1091"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-bilibili-1092"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-bilibili-1095"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-bilibili-1104"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-bilibili-1105"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-bilibili-1255"
+          }
+        ],
+        "analysis_refs": [
+          "obs-bilibili-1099",
+          "obs-bilibili-1121",
+          "obs-bilibili-1091",
+          "obs-bilibili-1092",
+          "obs-bilibili-1095",
+          "obs-bilibili-1104",
+          "obs-bilibili-1105",
+          "obs-bilibili-1255"
+        ],
+        "recommendation": "把免费试玩与真实低门槛参与分开衡量；优先验证真实小奖励/确定权益是否能让更多人开始，而不是继续强化稀有奖包装。",
+        "applicability": "直接基线：尚无用户现状图和漏斗，不能认定低参与就是价格或随机性造成。",
+        "limitations": "当前奖池、各档概率、真实付费结果、未中心仪品后引导、具体发货和实际收到均未知。"
+      }
+    },
+    {
+      "group_id": "case-qiandao-draw",
+      "takeaway": {
+        "id": "take-qiandao-draw",
+        "kind": "inference",
+        "statement": "与魔力赏相比，本案把剩余库存及分档数量放在购买之前；履约条件仍可能把一次低额尝试变成多件购买决策。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-263274647792728885"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-553999304288883728"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-015779806746175430"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-263274647792728885",
+          "obs-v2-553999304288883728",
+          "obs-v2-015779806746175430"
+        ],
+        "recommendation": "保留随机玩法时，先补清真实库存/概率、最低总支出和履约条件，并提供固定回报的平行选择；多抽档位本身不能证明能拉来更多人。",
+        "applicability": "直接同类参考：千岛为垂直产品，保留它是因为机制接近，不以知名度替代证据。",
+        "limitations": "缺确认支付、实际抽取结果、仓库、运费明细和发货；没有当前奖池运营验证。"
+      }
+    },
+    {
+      "group_id": "case-qq-album",
+      "takeaway": {
+        "id": "take-qq-album",
+        "kind": "inference",
+        "statement": "直接购买把“我付多少、得到哪项内容”说清，可作为评估付费玩法复杂度的对照。它本身不是游戏化玩法。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-359360131470905766"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-637320987635051381"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-359360131470905766",
+          "obs-v2-637320987635051381"
+        ],
+        "recommendation": "为对随机奖励兴趣较弱的人提供固定价格、明确权益的平行入口，比较首付人数与总贡献，而非强制所有人接受抽取。",
+        "applicability": "相邻对照：用于验证不确定性是否构成进入负担，不计入11个游戏化玩法。",
+        "limitations": "缺购买成功、实际下载和权益使用；不能推断限量收藏、等级或额外粉丝特权。"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "material_id": "mat-cap-v2-hok-179",
+      "insight": {
+        "id": "insight-mat-cap-v2-hok-179",
+        "kind": "observation",
+        "statement": "任务页列出320/800经验任务、当前战令等级与本周经验上限，右侧预览精英版10级排位保护卡。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-hok-179"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-hok-179"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-hok-173",
+      "insight": {
+        "id": "insight-mat-cap-v2-hok-173",
+        "kind": "observation",
+        "statement": "礼包详情提供六种永久皮肤选项，并标明精英版60级；预览选择范围，不是已领取。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-hok-173"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-hok-173"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-weread-065",
+      "insight": {
+        "id": "insight-mat-cap-weread-065",
+        "kind": "observation",
+        "statement": "我的阅读页面有阅读挑战赛入口，宣传365天付费会员卡加500书币。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-weread-065"
+          }
+        ],
+        "analysis_refs": [
+          "obs-weread-065"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-weread-127",
+      "insight": {
+        "id": "insight-mat-cap-weread-127",
+        "kind": "observation",
+        "statement": "阅读挑战赛列表的21天免费档要求21阅读日且10小时，奖励勋章，下面开始展示30天档。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-weread-127"
+          }
+        ],
+        "analysis_refs": [
+          "obs-weread-127"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-weread-128",
+      "insight": {
+        "id": "insight-mat-cap-weread-128",
+        "kind": "observation",
+        "statement": "30天阅读挑战赛5元报名，要求29阅读日且30小时；达标得30天付费卡和30书币，即时得2天付费卡。底部写超过1分钟才计有效日、开启后已付费不可退。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-weread-128"
+          }
+        ],
+        "analysis_refs": [
+          "obs-weread-128"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-weread-133",
+      "insight": {
+        "id": "insight-mat-cap-weread-133",
+        "kind": "observation",
+        "statement": "21天免费挑战进行中1/21、已读0秒、还需10小时；下方仍可见30天付费挑战报名卡。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-weread-133"
+          }
+        ],
+        "analysis_refs": [
+          "obs-weread-133"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-e-725846299791652468",
+      "insight": {
+        "id": "insight-mat-cap-e-725846299791652468",
+        "kind": "observation",
+        "statement": "活动流列出数码宝贝线上跑。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-e-725846299791652468"
+          }
+        ],
+        "analysis_refs": [
+          "obs-e-725846299791652468"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-e-172067556476438113",
+      "insight": {
+        "id": "insight-mat-cap-e-172067556476438113",
+        "kind": "observation",
+        "statement": "赛事页以联名实体奖牌展示吸引报名。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-e-172067556476438113"
+          }
+        ],
+        "analysis_refs": [
+          "obs-e-172067556476438113"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-e-799631990485948157",
+      "insight": {
+        "id": "insight-mat-cap-e-799631990485948157",
+        "kind": "observation",
+        "statement": "活动页列1.999km及活动期。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-e-799631990485948157"
+          }
+        ],
+        "analysis_refs": [
+          "obs-e-799631990485948157"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-e-011387169108563051",
+      "insight": {
+        "id": "insight-mat-cap-e-011387169108563051",
+        "kind": "observation",
+        "statement": "可选完赛奖品旁写未完赛将无法获得奖品。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-e-011387169108563051"
+          }
+        ],
+        "analysis_refs": [
+          "obs-e-011387169108563051"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-e-214305107204778164",
+      "insight": {
+        "id": "insight-mat-cap-e-214305107204778164",
+        "kind": "observation",
+        "statement": "同场活动可选39元与69元奖牌套餐。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-e-214305107204778164"
+          }
+        ],
+        "analysis_refs": [
+          "obs-e-214305107204778164"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-e-223724022809837214",
+      "insight": {
+        "id": "insight-mat-cap-e-223724022809837214",
+        "kind": "observation",
+        "statement": "列表显示两档报名费及49元可选周边。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-e-223724022809837214"
+          }
+        ],
+        "analysis_refs": [
+          "obs-e-223724022809837214"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-886339833292974972",
+      "insight": {
+        "id": "insight-mat-cap-v2-886339833292974972",
+        "kind": "observation",
+        "statement": "页面显示0.1元开通3个月、10元开通1个月；124元券包、每日折扣、每月免1单及不自动续费说明。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-886339833292974972"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-886339833292974972"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-337808448577266085",
+      "insight": {
+        "id": "insight-mat-cap-v2-337808448577266085",
+        "kind": "observation",
+        "statement": "开卡页下段展示每日神券、每月免1单及免费试用，底部持续显示开通按钮。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-337808448577266085"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-337808448577266085"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-751456392092438650",
+      "insight": {
+        "id": "insight-mat-cap-v2-751456392092438650",
+        "kind": "observation",
+        "statement": "试用商品旁有免费领取按钮，今日试用和明日预告分栏；该图仍处于开卡前浏览。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-751456392092438650"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-751456392092438650"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-644186236914783165",
+      "insight": {
+        "id": "insight-mat-cap-v2-644186236914783165",
+        "kind": "observation",
+        "statement": "挽留弹窗以开卡福利未使用提示，突出0.1元开通3个月；下方有确定放弃。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-644186236914783165"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-644186236914783165"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-606224753861993936",
+      "insight": {
+        "id": "insight-mat-cap-v2-606224753861993936",
+        "kind": "observation",
+        "statement": "收纳盒商品页显示限时秒杀价1元（划线7.9元）、发起拼单、已有拼单倒计时和直接拼成按钮。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-606224753861993936"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-606224753861993936"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-904512080117126311",
+      "insight": {
+        "id": "insight-mat-cap-v2-904512080117126311",
+        "kind": "observation",
+        "statement": "同一商品下段展示其他用户拼单倒计时、直接拼成，附商家评价、发货与退货服务。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-904512080117126311"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-904512080117126311"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-827459166228381351",
+      "insight": {
+        "id": "insight-mat-cap-v2-827459166228381351",
+        "kind": "observation",
+        "statement": "白银会员页提示在7.10前消费4单可成为黄金会员，展示带锁权益和会员抢免单入口。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-827459166228381351"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-827459166228381351"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-188422453819431970",
+      "insight": {
+        "id": "insight-mat-cap-v2-188422453819431970",
+        "kind": "observation",
+        "statement": "黄金会员预览有等级卡与福利列表，消费目标和免单入口仍可见。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-188422453819431970"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-188422453819431970"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-786662072870337125",
+      "insight": {
+        "id": "insight-mat-cap-v2-786662072870337125",
+        "kind": "observation",
+        "statement": "会员免单权益页列各等级每日场次，钻石与黑钻额外场次；底部状态为未解锁。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-786662072870337125"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-786662072870337125"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-258538699301821050",
+      "insight": {
+        "id": "insight-mat-cap-v2-258538699301821050",
+        "kind": "observation",
+        "statement": "淘气值589由购物111、奖励78、基础400组成；达到1000可88元开通，未达1000标注888元/年；下方有购买和评价任务。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-258538699301821050"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-258538699301821050"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-364168617451619714",
+      "insight": {
+        "id": "insight-mat-cap-v2-364168617451619714",
+        "kind": "observation",
+        "statement": "88VIP权益页展示高德打车会员、里程及其他权益，帮助理解资格之后可以买到什么。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-364168617451619714"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-364168617451619714"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-e-197286440014189463",
+      "insight": {
+        "id": "insight-mat-cap-e-197286440014189463",
+        "kind": "observation",
+        "statement": "云贝余额、连续和累计天数任务集中在顶部。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-e-197286440014189463"
+          }
+        ],
+        "analysis_refs": [
+          "obs-e-197286440014189463"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-e-585873682508711961",
+      "insight": {
+        "id": "insight-mat-cap-e-585873682508711961",
+        "kind": "observation",
+        "statement": "任务列分享歌曲、听音乐、播客、直播及浏览奖励。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-e-585873682508711961"
+          }
+        ],
+        "analysis_refs": [
+          "obs-e-585873682508711961"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-e-774894738880607818",
+      "insight": {
+        "id": "insight-mat-cap-e-774894738880607818",
+        "kind": "observation",
+        "statement": "兑换店用余额和商品卡承接已累积云贝。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-e-774894738880607818"
+          }
+        ],
+        "analysis_refs": [
+          "obs-e-774894738880607818"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-e-342277596354107833",
+      "insight": {
+        "id": "insight-mat-cap-e-342277596354107833",
+        "kind": "observation",
+        "statement": "商品说明29云贝抵10元，最终还需支付59元。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-e-342277596354107833"
+          }
+        ],
+        "analysis_refs": [
+          "obs-e-342277596354107833"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-e-769622466769302177",
+      "insight": {
+        "id": "insight-mat-cap-e-769622466769302177",
+        "kind": "observation",
+        "statement": "确认浮层提示消耗29云贝且不支持退回。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-e-769622466769302177"
+          }
+        ],
+        "analysis_refs": [
+          "obs-e-769622466769302177"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-928681913505175919",
+      "insight": {
+        "id": "insight-mat-cap-v2-928681913505175919",
+        "kind": "observation",
+        "statement": "直播间抽屉列出粉丝家园、钻石粉丝、礼物展馆等活动入口。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-928681913505175919"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-928681913505175919"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-419498924255357842",
+      "insight": {
+        "id": "insight-mat-cap-v2-419498924255357842",
+        "kind": "observation",
+        "statement": "粉丝家园展示粉丝数量、守护展示位和超级留言；底栏提示送办卡6鱼翅成为粉丝。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-419498924255357842"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-419498924255357842"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-566132439265397235",
+      "insight": {
+        "id": "insight-mat-cap-v2-566132439265397235",
+        "kind": "observation",
+        "statement": "超级留言以卡片展示他人的内容，底部继续提供立即入团。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-566132439265397235"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-566132439265397235"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-896307616906977976",
+      "insight": {
+        "id": "insight-mat-cap-v2-896307616906977976",
+        "kind": "observation",
+        "statement": "弹窗确认赠送办卡×1（6鱼翅）成为粉丝，提供再考虑和立即赠送。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-896307616906977976"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-896307616906977976"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-bilibili-1099",
+      "insight": {
+        "id": "insight-mat-cap-bilibili-1099",
+        "kind": "observation",
+        "statement": "欧气盲盒频道中有魔力赏入口、奖池卡片与签到领魔晶入口。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-bilibili-1099"
+          }
+        ],
+        "analysis_refs": [
+          "obs-bilibili-1099"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-bilibili-1121",
+      "insight": {
+        "id": "insight-mat-cap-bilibili-1121",
+        "kind": "observation",
+        "statement": "理性消费倡议说明随机性；展示了解商品、试玩、获得商品、仓库发货四步，并宣称概率公布后固定。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-bilibili-1121"
+          }
+        ],
+        "analysis_refs": [
+          "obs-bilibili-1121"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-bilibili-1091",
+      "insight": {
+        "id": "insight-mat-cap-bilibili-1091",
+        "kind": "observation",
+        "statement": "魔力赏奖池上方展示超神款；文案写保底必中、价值20–2555元，底栏单发20元、五发100元。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-bilibili-1091"
+          }
+        ],
+        "analysis_refs": [
+          "obs-bilibili-1091"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-bilibili-1092",
+      "insight": {
+        "id": "insight-mat-cap-bilibili-1092",
+        "kind": "observation",
+        "statement": "同一奖池下滑后出现隐藏款与卡片类商品；单抽和五抽操作仍固定底部。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-bilibili-1092"
+          }
+        ],
+        "analysis_refs": [
+          "obs-bilibili-1092"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-bilibili-1095",
+      "insight": {
+        "id": "insight-mat-cap-bilibili-1095",
+        "kind": "observation",
+        "statement": "试玩结果弹窗有卡片、恭喜获得、结果仅供参考；按钮以12.06元引导玩把真的。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-bilibili-1095"
+          }
+        ],
+        "analysis_refs": [
+          "obs-bilibili-1095"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-bilibili-1104",
+      "insight": {
+        "id": "insight-mat-cap-bilibili-1104",
+        "kind": "observation",
+        "statement": "另一奖池标价10元，底栏显示新人首周专享及到手价3元。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-bilibili-1104"
+          }
+        ],
+        "analysis_refs": [
+          "obs-bilibili-1104"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-bilibili-1105",
+      "insight": {
+        "id": "insight-mat-cap-bilibili-1105",
+        "kind": "observation",
+        "statement": "下单浮层要求地址；27魔晶抵7元后应付3元；提示含预售、不支持回收、协议开关未开启。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-bilibili-1105"
+          }
+        ],
+        "analysis_refs": [
+          "obs-bilibili-1105"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-bilibili-1255",
+      "insight": {
+        "id": "insight-mat-cap-bilibili-1255",
+        "kind": "observation",
+        "statement": "帮助页说明在订单详情申请售后，历史提示魔力赏暂不支持退货，仅退款通过后1–7工作日原路退回。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-bilibili-1255"
+          }
+        ],
+        "analysis_refs": [
+          "obs-bilibili-1255"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-263274647792728885",
+      "insight": {
+        "id": "insight-mat-cap-v2-263274647792728885",
+        "kind": "observation",
+        "statement": "商城页以抽盒有礼、一番赏和商品列表提供入口，价格和商品主题同时可见。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-263274647792728885"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-263274647792728885"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-553999304288883728",
+      "insight": {
+        "id": "insight-mat-cap-v2-553999304288883728",
+        "kind": "observation",
+        "statement": "初音未来一番赏池显示剩112/115、奖项数量和百分比；底部1个9.9元、3个29.7元、10个99元及全买选项。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-553999304288883728"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-553999304288883728"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-015779806746175430",
+      "insight": {
+        "id": "insight-mat-cap-v2-015779806746175430",
+        "kind": "observation",
+        "statement": "同一奖池下段出现6件包邮、商家服务与仍固定的多档购买按钮。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-015779806746175430"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-015779806746175430"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-359360131470905766",
+      "insight": {
+        "id": "insight-mat-cap-v2-359360131470905766",
+        "kind": "observation",
+        "statement": "数字专辑货架列出作品、已售数量与立即支持按钮。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-359360131470905766"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-359360131470905766"
+        ]
+      }
+    },
+    {
+      "material_id": "mat-cap-v2-637320987635051381",
+      "insight": {
+        "id": "insight-mat-cap-v2-637320987635051381",
+        "kind": "observation",
+        "statement": "专辑购买浮层标明永久播放下载，数量1合计3元（30乐币），当前余额0，最低需充值30乐币。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-637320987635051381"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-637320987635051381"
+        ]
+      }
+    }
+  ],
+  "synthesis": {
+    "findings": [
+      {
+        "id": "experiment-free-progress",
+        "kind": "inference",
+        "statement": "如果首次参与被支付或回报不确定性阻挡，先体验真实进度可能提高首次有效参与人数。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-hok-179"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-weread-065"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-e-197286440014189463"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-hok-179",
+          "obs-weread-065",
+          "obs-e-197286440014189463"
+        ],
+        "recommendation": "用一项正常内容行为启动主题进度，先给可实际使用的小权益；付费只扩展奖励范围，已获得进度保留。任务数量、周期与门槛先通过小样本试验确定。",
+        "applicability": "稳定的进度判定、免费可得权益、付费新增权益及到期规则。",
+        "limitations": "若只有领取或挂机增加、内容有效行为不增，或补贴超过可接受上限，停止扩大。"
+      },
+      {
+        "id": "experiment-fixed-choice",
+        "kind": "inference",
+        "statement": "如果一部分用户不愿接受随机回报，确定权益可能吸引原先未参与的人。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-bilibili-1099"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-263274647792728885"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-886339833292974972"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-359360131470905766"
+          }
+        ],
+        "analysis_refs": [
+          "obs-bilibili-1099",
+          "obs-v2-263274647792728885",
+          "obs-v2-886339833292974972",
+          "obs-v2-359360131470905766"
+        ],
+        "recommendation": "在现有抽赏旁提供明确价格与明确回报的选项；展示总成本及履约条件。先检验价值理解，避免同时改价格、奖品和入口而无法解释结果。",
+        "applicability": "可持续供给的确定权益、价格可解释、实验分组可比。",
+        "limitations": "若总参与人数未增加、固定方案只分流原有付款或履约成本过高，调整供给再试。"
+      },
+      {
+        "id": "experiment-optional-social",
+        "kind": "inference",
+        "statement": "有共同兴趣或既有关系时，直接加入可能比先找人更容易开始。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-606224753861993936"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-928681913505175919"
+          }
+        ],
+        "analysis_refs": [
+          "obs-v2-606224753861993936",
+          "obs-v2-928681913505175919"
+        ],
+        "recommendation": "已有内容关系人群可自愿入团，或加入可见小队；先说明回报、人数上限、等待和失败处理。单人也有可完成的路径。",
+        "applicability": "真实社群价值、可完成小队、明确超时处理；不以虚拟热度或无限助力推进。",
+        "limitations": "若只增加邀请打扰、等待或退出，且总体有效参与无增量，不扩大社交门槛。"
+      }
+    ],
+    "validation_questions": [
+      {
+        "id": "q-funnel",
+        "kind": "question",
+        "statement": "人数少发生在曝光、打开还是首次有效动作？免费模拟试玩与真实参与需要分别记录。",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-bilibili-1099"
+          }
+        ],
+        "analysis_refs": [
+          "cmp-start"
+        ]
+      },
+      {
+        "id": "q-value",
+        "kind": "question",
+        "statement": "未参与用户更期待随机惊喜、明确内容权益还是主题实物，最低可持续供给成本是多少？",
+        "evidence_refs": [
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-263274647792728885"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-v2-359360131470905766"
+          },
+          {
+            "kind": "material",
+            "id": "mat-cap-e-725846299791652468"
+          }
+        ],
+        "analysis_refs": [
+          "cmp-start",
+          "cmp-value",
+          "cmp-random"
+        ]
+      }
+    ]
+  },
+  "analysis_process": {
+    "material_observations": [
+      {
+        "id": "obs-bilibili-1099",
+        "material_id": "mat-cap-bilibili-1099",
+        "visible_facts": [
+          "欧气盲盒频道中有魔力赏入口、奖池卡片与签到领魔晶入口。"
+        ],
+        "evidence_boundaries": [
+          "这是魔力赏上游频道，不能代表已进入奖池或领取奖励。"
+        ]
+      },
+      {
+        "id": "obs-bilibili-1121",
+        "material_id": "mat-cap-bilibili-1121",
+        "visible_facts": [
+          "理性消费倡议说明随机性；展示了解商品、试玩、获得商品、仓库发货四步，并宣称概率公布后固定。"
+        ],
+        "evidence_boundaries": [
+          "App内规则说明页的历史快照，教程中的示意小图不是独立体验截图；没有本期具体概率表。"
+        ]
+      },
+      {
+        "id": "obs-bilibili-1091",
+        "material_id": "mat-cap-bilibili-1091",
+        "visible_facts": [
+          "魔力赏奖池上方展示超神款；文案写保底必中、价值20–2555元，底栏单发20元、五发100元。"
+        ],
+        "evidence_boundaries": [
+          "这是2023年11月单一奖池的标示；保底指有商品，未证明高档奖保底、真实成交价或中奖概率。"
+        ]
+      },
+      {
+        "id": "obs-bilibili-1092",
+        "material_id": "mat-cap-bilibili-1092",
+        "visible_facts": [
+          "同一奖池下滑后出现隐藏款与卡片类商品；单抽和五抽操作仍固定底部。"
+        ],
+        "evidence_boundaries": [
+          "滚动位置不同；不能凭卡片数量推算概率或把隐藏款等同高概率。"
+        ]
+      },
+      {
+        "id": "obs-bilibili-1095",
+        "material_id": "mat-cap-bilibili-1095",
+        "visible_facts": [
+          "试玩结果弹窗有卡片、恭喜获得、结果仅供参考；按钮以12.06元引导玩把真的。"
+        ],
+        "evidence_boundaries": [
+          "这是免费试赏结果，绝非真实付费抽中、仓库入库或发货证明。静态图无法验证动效。"
+        ]
+      },
+      {
+        "id": "obs-bilibili-1104",
+        "material_id": "mat-cap-bilibili-1104",
+        "visible_facts": [
+          "另一奖池标价10元，底栏显示新人首周专享及到手价3元。"
+        ],
+        "evidence_boundaries": [
+          "不能与20元奖池合并计算；3元仅此账户与优惠状态，非全用户价。"
+        ]
+      },
+      {
+        "id": "obs-bilibili-1105",
+        "material_id": "mat-cap-bilibili-1105",
+        "visible_facts": [
+          "下单浮层要求地址；27魔晶抵7元后应付3元；提示含预售、不支持回收、协议开关未开启。"
+        ],
+        "evidence_boundaries": [
+          "提交订单前，付款未发生；不能把优惠当免费，也不能把所有奖池都视为可回收。"
+        ]
+      },
+      {
+        "id": "obs-bilibili-1255",
+        "material_id": "mat-cap-bilibili-1255",
+        "visible_facts": [
+          "帮助页说明在订单详情申请售后，历史提示魔力赏暂不支持退货，仅退款通过后1–7工作日原路退回。"
+        ],
+        "evidence_boundaries": [
+          "2023年历史帮助信息；不能替代2026协议，也不表示任意抽取都可无条件退款。"
+        ]
+      },
+      {
+        "id": "obs-weread-065",
+        "material_id": "mat-cap-weread-065",
+        "visible_facts": [
+          "我的阅读页面有阅读挑战赛入口，宣传365天付费会员卡加500书币。"
+        ],
+        "evidence_boundaries": [
+          "这是入口宣传上限，不证明所有挑战都给相同奖励；阅读统计空白不等于挑战失败。"
+        ]
+      },
+      {
+        "id": "obs-weread-127",
+        "material_id": "mat-cap-weread-127",
+        "visible_facts": [
+          "阅读挑战赛列表的21天免费档要求21阅读日且10小时，奖励勋章，下面开始展示30天档。"
+        ],
+        "evidence_boundaries": [
+          "免费档仅作同一玩法的选档上下文，不是付费报名、付费进度或会员奖励。"
+        ]
+      },
+      {
+        "id": "obs-weread-128",
+        "material_id": "mat-cap-weread-128",
+        "visible_facts": [
+          "30天阅读挑战赛5元报名，要求29阅读日且30小时；达标得30天付费卡和30书币，即时得2天付费卡。底部写超过1分钟才计有效日、开启后已付费不可退。"
+        ],
+        "evidence_boundaries": [
+          "2026年7月v10.2历史快照；年度档折叠，无法从本图确认其费用和时长。未支付未获奖。"
+        ]
+      },
+      {
+        "id": "obs-weread-133",
+        "material_id": "mat-cap-weread-133",
+        "visible_facts": [
+          "21天免费挑战进行中1/21、已读0秒、还需10小时；下方仍可见30天付费挑战报名卡。"
+        ],
+        "evidence_boundaries": [
+          "这是免费挑战进度，不能算付费挑战进行中；1/21不可视为已有1个有效阅读日。"
+        ]
+      },
+      {
+        "id": "obs-e-725846299791652468",
+        "material_id": "mat-cap-e-725846299791652468",
+        "visible_facts": [
+          "活动流列出数码宝贝线上跑。"
+        ],
+        "evidence_boundaries": [
+          "历史单屏；步骤为研究重建，不能证明连续操作或实际兑现。"
+        ]
+      },
+      {
+        "id": "obs-e-172067556476438113",
+        "material_id": "mat-cap-e-172067556476438113",
+        "visible_facts": [
+          "赛事页以联名实体奖牌展示吸引报名。"
+        ],
+        "evidence_boundaries": [
+          "历史单屏；步骤为研究重建，不能证明连续操作或实际兑现。"
+        ]
+      },
+      {
+        "id": "obs-e-799631990485948157",
+        "material_id": "mat-cap-e-799631990485948157",
+        "visible_facts": [
+          "活动页列1.999km及活动期。"
+        ],
+        "evidence_boundaries": [
+          "历史单屏；步骤为研究重建，不能证明连续操作或实际兑现。"
+        ]
+      },
+      {
+        "id": "obs-e-011387169108563051",
+        "material_id": "mat-cap-e-011387169108563051",
+        "visible_facts": [
+          "可选完赛奖品旁写未完赛将无法获得奖品。"
+        ],
+        "evidence_boundaries": [
+          "历史单屏；步骤为研究重建，不能证明连续操作或实际兑现。"
+        ]
+      },
+      {
+        "id": "obs-e-214305107204778164",
+        "material_id": "mat-cap-e-214305107204778164",
+        "visible_facts": [
+          "同场活动可选39元与69元奖牌套餐。"
+        ],
+        "evidence_boundaries": [
+          "历史单屏；步骤为研究重建，不能证明连续操作或实际兑现。"
+        ]
+      },
+      {
+        "id": "obs-e-223724022809837214",
+        "material_id": "mat-cap-e-223724022809837214",
+        "visible_facts": [
+          "列表显示两档报名费及49元可选周边。"
+        ],
+        "evidence_boundaries": [
+          "没有真实报名支付，未推断现价。"
+        ]
+      },
+      {
+        "id": "obs-e-197286440014189463",
+        "material_id": "mat-cap-e-197286440014189463",
+        "visible_facts": [
+          "云贝余额、连续和累计天数任务集中在顶部。"
+        ],
+        "evidence_boundaries": [
+          "历史单屏；步骤为研究重建，不能证明连续操作或实际兑现。"
+        ]
+      },
+      {
+        "id": "obs-e-585873682508711961",
+        "material_id": "mat-cap-e-585873682508711961",
+        "visible_facts": [
+          "任务列分享歌曲、听音乐、播客、直播及浏览奖励。"
+        ],
+        "evidence_boundaries": [
+          "任务数额属于该历史版本，未证明当前相同。"
+        ]
+      },
+      {
+        "id": "obs-e-774894738880607818",
+        "material_id": "mat-cap-e-774894738880607818",
+        "visible_facts": [
+          "兑换店用余额和商品卡承接已累积云贝。"
+        ],
+        "evidence_boundaries": [
+          "历史单屏；步骤为研究重建，不能证明连续操作或实际兑现。"
+        ]
+      },
+      {
+        "id": "obs-e-342277596354107833",
+        "material_id": "mat-cap-e-342277596354107833",
+        "visible_facts": [
+          "商品说明29云贝抵10元，最终还需支付59元。"
+        ],
+        "evidence_boundaries": [
+          "不能描述为29云贝免费领咖啡。"
+        ]
+      },
+      {
+        "id": "obs-e-769622466769302177",
+        "material_id": "mat-cap-e-769622466769302177",
+        "visible_facts": [
+          "确认浮层提示消耗29云贝且不支持退回。"
+        ],
+        "evidence_boundaries": [
+          "停在确认阶段，未执行兑换。"
+        ]
+      },
+      {
+        "id": "obs-v2-263274647792728885",
+        "material_id": "mat-cap-v2-263274647792728885",
+        "visible_facts": [
+          "商城页以抽盒有礼、一番赏和商品列表提供入口，价格和商品主题同时可见。"
+        ],
+        "evidence_boundaries": [
+          "历史单屏，非连续实测；未发生付款或奖励领取。"
+        ]
+      },
+      {
+        "id": "obs-v2-553999304288883728",
+        "material_id": "mat-cap-v2-553999304288883728",
+        "visible_facts": [
+          "初音未来一番赏池显示剩112/115、奖项数量和百分比；底部1个9.9元、3个29.7元、10个99元及全买选项。"
+        ],
+        "evidence_boundaries": [
+          "概率是该历史奖池可见状态，不推导当前概率、收益或高档保底。"
+        ]
+      },
+      {
+        "id": "obs-v2-015779806746175430",
+        "material_id": "mat-cap-v2-015779806746175430",
+        "visible_facts": [
+          "同一奖池下段出现6件包邮、商家服务与仍固定的多档购买按钮。"
+        ],
+        "evidence_boundaries": [
+          "6件包邮使单抽价格之外还有履约条件；实际运费、抽取与发货未验证。"
+        ]
+      },
+      {
+        "id": "obs-v2-606224753861993936",
+        "material_id": "mat-cap-v2-606224753861993936",
+        "visible_facts": [
+          "收纳盒商品页显示限时秒杀价1元（划线7.9元）、发起拼单、已有拼单倒计时和直接拼成按钮。"
+        ],
+        "evidence_boundaries": [
+          "价格受所示限时与SKU条件影响，未取得SKU确认；先用后付不等于免费。"
+        ]
+      },
+      {
+        "id": "obs-v2-904512080117126311",
+        "material_id": "mat-cap-v2-904512080117126311",
+        "visible_facts": [
+          "同一商品下段展示其他用户拼单倒计时、直接拼成，附商家评价、发货与退货服务。"
+        ],
+        "evidence_boundaries": [
+          "历史单屏，非连续实测；未发生付款或奖励领取。"
+        ]
+      },
+      {
+        "id": "obs-v2-827459166228381351",
+        "material_id": "mat-cap-v2-827459166228381351",
+        "visible_facts": [
+          "白银会员页提示在7.10前消费4单可成为黄金会员，展示带锁权益和会员抢免单入口。"
+        ],
+        "evidence_boundaries": [
+          "历史单屏，非连续实测；未发生付款或奖励领取。"
+        ]
+      },
+      {
+        "id": "obs-v2-188422453819431970",
+        "material_id": "mat-cap-v2-188422453819431970",
+        "visible_facts": [
+          "黄金会员预览有等级卡与福利列表，消费目标和免单入口仍可见。"
+        ],
+        "evidence_boundaries": [
+          "等级预览不证明账号已经升级。"
+        ]
+      },
+      {
+        "id": "obs-v2-786662072870337125",
+        "material_id": "mat-cap-v2-786662072870337125",
+        "visible_facts": [
+          "会员免单权益页列各等级每日场次，钻石与黑钻额外场次；底部状态为未解锁。"
+        ],
+        "evidence_boundaries": [
+          "获得参与资格不等于获得免单；不是已兑换结果。"
+        ]
+      },
+      {
+        "id": "obs-v2-359360131470905766",
+        "material_id": "mat-cap-v2-359360131470905766",
+        "visible_facts": [
+          "数字专辑货架列出作品、已售数量与立即支持按钮。"
+        ],
+        "evidence_boundaries": [
+          "历史单屏，非连续实测；未发生付款或奖励领取。"
+        ]
+      },
+      {
+        "id": "obs-v2-637320987635051381",
+        "material_id": "mat-cap-v2-637320987635051381",
+        "visible_facts": [
+          "专辑购买浮层标明永久播放下载，数量1合计3元（30乐币），当前余额0，最低需充值30乐币。"
+        ],
+        "evidence_boundaries": [
+          "普通付费内容购买，不是任务、集卡或抽奖；没有实际充值。"
+        ]
+      },
+      {
+        "id": "obs-v2-258538699301821050",
+        "material_id": "mat-cap-v2-258538699301821050",
+        "visible_facts": [
+          "淘气值589由购物111、奖励78、基础400组成；达到1000可88元开通，未达1000标注888元/年；下方有购买和评价任务。"
+        ],
+        "evidence_boundaries": [
+          "2023历史价格与规则；不能外推为当前88VIP资格。"
+        ]
+      },
+      {
+        "id": "obs-v2-364168617451619714",
+        "material_id": "mat-cap-v2-364168617451619714",
+        "visible_facts": [
+          "88VIP权益页展示高德打车会员、里程及其他权益，帮助理解资格之后可以买到什么。"
+        ],
+        "evidence_boundaries": [
+          "这是联名权益预览，不是淘气值达标或开通成功。"
+        ]
+      },
+      {
+        "id": "obs-v2-886339833292974972",
+        "material_id": "mat-cap-v2-886339833292974972",
+        "visible_facts": [
+          "页面显示0.1元开通3个月、10元开通1个月；124元券包、每日折扣、每月免1单及不自动续费说明。"
+        ],
+        "evidence_boundaries": [
+          "历史限量优惠，非普遍价格；券面值不等于实际节省。"
+        ]
+      },
+      {
+        "id": "obs-v2-337808448577266085",
+        "material_id": "mat-cap-v2-337808448577266085",
+        "visible_facts": [
+          "开卡页下段展示每日神券、每月免1单及免费试用，底部持续显示开通按钮。"
+        ],
+        "evidence_boundaries": [
+          "历史单屏，非连续实测；未发生付款或奖励领取。"
+        ]
+      },
+      {
+        "id": "obs-v2-751456392092438650",
+        "material_id": "mat-cap-v2-751456392092438650",
+        "visible_facts": [
+          "试用商品旁有免费领取按钮，今日试用和明日预告分栏；该图仍处于开卡前浏览。"
+        ],
+        "evidence_boundaries": [
+          "历史单屏，非连续实测；未发生付款或奖励领取。"
+        ]
+      },
+      {
+        "id": "obs-v2-644186236914783165",
+        "material_id": "mat-cap-v2-644186236914783165",
+        "visible_facts": [
+          "挽留弹窗以开卡福利未使用提示，突出0.1元开通3个月；下方有确定放弃。"
+        ],
+        "evidence_boundaries": [
+          "这是购买前挽留，不是福利已归用户所有；不建议照搬损失暗示。"
+        ]
+      },
+      {
+        "id": "obs-v2-419498924255357842",
+        "material_id": "mat-cap-v2-419498924255357842",
+        "visible_facts": [
+          "粉丝家园展示粉丝数量、守护展示位和超级留言；底栏提示送办卡6鱼翅成为粉丝。"
+        ],
+        "evidence_boundaries": [
+          "历史单屏，非连续实测；未发生付款或奖励领取。"
+        ]
+      },
+      {
+        "id": "obs-v2-566132439265397235",
+        "material_id": "mat-cap-v2-566132439265397235",
+        "visible_facts": [
+          "超级留言以卡片展示他人的内容，底部继续提供立即入团。"
+        ],
+        "evidence_boundaries": [
+          "仅证明有留言展示，不证明付费后一定被主播回应或置顶。"
+        ]
+      },
+      {
+        "id": "obs-v2-896307616906977976",
+        "material_id": "mat-cap-v2-896307616906977976",
+        "visible_facts": [
+          "弹窗确认赠送办卡×1（6鱼翅）成为粉丝，提供再考虑和立即赠送。"
+        ],
+        "evidence_boundaries": [
+          "6鱼翅不是6元；本轮未核实兑换汇率，也没有赠送。"
+        ]
+      },
+      {
+        "id": "obs-v2-928681913505175919",
+        "material_id": "mat-cap-v2-928681913505175919",
+        "visible_facts": [
+          "直播间抽屉列出粉丝家园、钻石粉丝、礼物展馆等活动入口。"
+        ],
+        "evidence_boundaries": [
+          "历史单屏，非连续实测；未发生付款或奖励领取。"
+        ]
+      },
+      {
+        "id": "obs-v2-hok-179",
+        "material_id": "mat-cap-v2-hok-179",
+        "visible_facts": [
+          "任务页列出320/800经验任务、当前战令等级与本周经验上限，右侧预览精英版10级排位保护卡。"
+        ],
+        "evidence_boundaries": [
+          "2020年官方更新公告内游戏界面；未取得付费进阶购买页。"
+        ]
+      },
+      {
+        "id": "obs-v2-hok-173",
+        "material_id": "mat-cap-v2-hok-173",
+        "visible_facts": [
+          "礼包详情提供六种永久皮肤选项，并标明精英版60级；预览选择范围，不是已领取。"
+        ],
+        "evidence_boundaries": [
+          "历史单屏，非连续实测；未发生付款或奖励领取。"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "id": "cmp-start",
+        "material_ids": [
+          "mat-cap-v2-hok-179",
+          "mat-cap-v2-hok-173",
+          "mat-cap-weread-065",
+          "mat-cap-weread-127",
+          "mat-cap-weread-128",
+          "mat-cap-weread-133",
+          "mat-cap-e-725846299791652468",
+          "mat-cap-e-172067556476438113",
+          "mat-cap-e-799631990485948157",
+          "mat-cap-e-011387169108563051",
+          "mat-cap-e-214305107204778164",
+          "mat-cap-e-223724022809837214",
+          "mat-cap-e-197286440014189463",
+          "mat-cap-e-585873682508711961",
+          "mat-cap-e-774894738880607818",
+          "mat-cap-e-342277596354107833",
+          "mat-cap-e-769622466769302177",
+          "mat-cap-bilibili-1099",
+          "mat-cap-bilibili-1121",
+          "mat-cap-bilibili-1091",
+          "mat-cap-bilibili-1092",
+          "mat-cap-bilibili-1095",
+          "mat-cap-bilibili-1104",
+          "mat-cap-bilibili-1105",
+          "mat-cap-bilibili-1255"
+        ],
+        "comparison_findings": [
+          "战令以免费精英任务和阶段奖励建立进度，付费进阶继承既有等级；现有两图只支持任务与奖励，进阶规则由官方正文补充。",
+          "微信读书把免费21天与5元30天档并列，但付费档还要29有效日与30小时；Keep39/69元套餐还需一次完成1.999km。低标价不等于低任务成本。",
+          "网易云音乐先做内容任务攒云贝，但29云贝只抵10元，仍需59元；魔力赏免费试玩结果只是模拟，没有真实奖励资格。"
+        ],
+        "design_judgment": "先参与再付费，需要真实进度和可用回报",
+        "recommendation": "优先让一次真实行为产生进度，再将付费作为自愿扩展。",
+        "applicability": "针对本次参与人数少的方向判断，需先确认漏斗断点和人群偏好。",
+        "tradeoffs": [
+          "免费权益需要稳定供给；轻任务也可能产生挂机。",
+          "付费承诺适合有目标的人，不能视作冷启动通用解法。"
+        ],
+        "evidence_boundaries": [
+          "历史页面和规则支持机制比较，不证明当前开放或任何人数增幅。",
+          "未连续实测付款或兑现，缺失节点逐案保留。"
+        ]
+      },
+      {
+        "id": "cmp-value",
+        "material_ids": [
+          "mat-cap-v2-886339833292974972",
+          "mat-cap-v2-337808448577266085",
+          "mat-cap-v2-751456392092438650",
+          "mat-cap-v2-644186236914783165",
+          "mat-cap-v2-606224753861993936",
+          "mat-cap-v2-904512080117126311",
+          "mat-cap-v2-359360131470905766",
+          "mat-cap-v2-637320987635051381"
+        ],
+        "comparison_findings": [
+          "拼多多月卡将价格、周期券包和每日/每月权益并置，日后仍需领取与满足使用条件；退出弹窗的福利未使用不表示权益已授予。",
+          "商品拼单提供已有团和直接拼成，减少先找人的步骤；两图缺成团结果，不能证实拼单成功或无需等待。",
+          "QQ音乐3元数字专辑直接说明永久播放下载与充值门槛。这是普通购买对照，没有证据支持集卡、抽奖或等级。"
+        ],
+        "design_judgment": "固定回报先解释总成本，再安排后续参与",
+        "recommendation": "先验证用户能否说清得到什么、还要做什么，再比较固定与随机方案。",
+        "applicability": "针对本次参与人数少的方向判断，需先确认漏斗断点和人群偏好。",
+        "tradeoffs": [
+          "固定奖励可能分流原有抽赏付费。",
+          "券面值与折扣不能当作实际净收益；过多领取步骤也会增加负担。"
+        ],
+        "evidence_boundaries": [
+          "历史页面和规则支持机制比较，不证明当前开放或任何人数增幅。",
+          "未连续实测付款或兑现，缺失节点逐案保留。"
+        ]
+      },
+      {
+        "id": "cmp-qualification",
+        "material_ids": [
+          "mat-cap-v2-827459166228381351",
+          "mat-cap-v2-188422453819431970",
+          "mat-cap-v2-786662072870337125",
+          "mat-cap-v2-258538699301821050",
+          "mat-cap-v2-364168617451619714",
+          "mat-cap-v2-928681913505175919",
+          "mat-cap-v2-419498924255357842",
+          "mat-cap-v2-566132439265397235",
+          "mat-cap-v2-896307616906977976",
+          "mat-cap-v2-263274647792728885",
+          "mat-cap-v2-553999304288883728",
+          "mat-cap-v2-015779806746175430"
+        ],
+        "comparison_findings": [
+          "饿了么消费4单升级的提示和权益预览把已有消费连接到等级；免单页是未解锁的资格说明。淘宝历史1000分门槛解锁低价购买88VIP，仍需支付。",
+          "斗鱼先展示家园与留言，再确认送办卡6鱼翅成为粉丝；价值依赖内容关系，6鱼翅的最低实际充值支出未知。",
+          "千岛将剩余奖品数量、比例和多档价格置于购买前，同时还有6件包邮条件；透明奖池可以帮助理解，不能证明更多人愿意开始。"
+        ],
+        "design_judgment": "成长、身份和奖池透明度服务不同人群",
+        "recommendation": "已有消费或关系的人适合后续进阶，新用户先给无需高消费与找人的首步。",
+        "applicability": "针对本次参与人数少的方向判断，需先确认漏斗断点和人群偏好。",
+        "tradeoffs": [
+          "资格积累可能把新用户挡在入口外。",
+          "身份需要真实社群价值；随机回报依然存在结果落差。"
+        ],
+        "evidence_boundaries": [
+          "历史页面和规则支持机制比较，不证明当前开放或任何人数增幅。",
+          "未连续实测付款或兑现，缺失节点逐案保留。"
+        ]
+      },
+      {
+        "id": "cmp-random",
+        "material_ids": [
+          "mat-cap-bilibili-1099",
+          "mat-cap-bilibili-1121",
+          "mat-cap-bilibili-1091",
+          "mat-cap-bilibili-1092",
+          "mat-cap-bilibili-1095",
+          "mat-cap-bilibili-1104",
+          "mat-cap-bilibili-1105",
+          "mat-cap-bilibili-1255",
+          "mat-cap-v2-263274647792728885",
+          "mat-cap-v2-553999304288883728",
+          "mat-cap-v2-015779806746175430"
+        ],
+        "comparison_findings": [
+          "魔力赏20元单发与100元五发属于一个奖池；3元新人确认属于另一个10元池，并有27魔晶抵7元，不能合成统一首抽价。",
+          "千岛示例9.9元单抽、112/115剩余奖品与6件包邮同时构成决策条件；低单抽价不等于最低履约总成本。",
+          "两案均没有实际付款、抽取、仓库与收货闭环；不知道当前用户对概率、主题或发货哪一项犹豫。"
+        ],
+        "design_judgment": "魔力赏与千岛都需要把尝试价格和履约条件连起来",
+        "recommendation": "在继续随机机制前，先确认真实总成本、奖池与履约信息是否可理解，并提供可比较的确定回报。",
+        "applicability": "针对本次参与人数少的方向判断，需先确认漏斗断点和人群偏好。",
+        "tradeoffs": [
+          "信息充分可能降低冲动尝试，但提高知情选择。",
+          "不能从截图计算期望收益或许诺高档保底。"
+        ],
+        "evidence_boundaries": [
+          "历史页面和规则支持机制比较，不证明当前开放或任何人数增幅。",
+          "未连续实测付款或兑现，缺失节点逐案保留。"
+        ]
+      }
+    ]
+  },
+  "coverage_assessment": {
+    "status": "limited",
+    "summary": "小样本方向参考：跨产品可比较参与成本与付费关系；免费进度战令只有一个产品，且所有案例欠缺当前实测和实际履约。",
+    "research_question": "类似魔力赏的玩法参与人数少时，哪些付费关联机制可以降低首次参与负担，付费与回报的关系应如何解释？",
+    "questions": [
+      {
+        "id": "coverage-cmp-start",
+        "question": "先参与再付费，需要真实进度和可用回报",
+        "material_ids": [
+          "mat-cap-v2-hok-179",
+          "mat-cap-v2-hok-173",
+          "mat-cap-weread-065",
+          "mat-cap-weread-127",
+          "mat-cap-weread-128",
+          "mat-cap-weread-133",
+          "mat-cap-e-725846299791652468",
+          "mat-cap-e-172067556476438113",
+          "mat-cap-e-799631990485948157",
+          "mat-cap-e-011387169108563051",
+          "mat-cap-e-214305107204778164",
+          "mat-cap-e-223724022809837214",
+          "mat-cap-e-197286440014189463",
+          "mat-cap-e-585873682508711961",
+          "mat-cap-e-774894738880607818",
+          "mat-cap-e-342277596354107833",
+          "mat-cap-e-769622466769302177",
+          "mat-cap-bilibili-1099",
+          "mat-cap-bilibili-1121",
+          "mat-cap-bilibili-1091",
+          "mat-cap-bilibili-1092",
+          "mat-cap-bilibili-1095",
+          "mat-cap-bilibili-1104",
+          "mat-cap-bilibili-1105",
+          "mat-cap-bilibili-1255"
+        ],
+        "comparison_ids": [
+          "cmp-start"
+        ],
+        "strategies": [
+          "战令以免费精英任务和阶段奖励建立进度，付费进阶继承既有等级；现有两图只支持任务与奖励，进阶规则由官方正文补充。",
+          "微信读书把免费21天与5元30天档并列，但付费档还要29有效日与30小时；Keep39/69元套餐还需一次完成1.999km。低标价不等于低任务成本。",
+          "网易云音乐先做内容任务攒云贝，但29云贝只抵10元，仍需59元；魔力赏免费试玩结果只是模拟，没有真实奖励资格。"
+        ],
+        "status": "comparable"
+      },
+      {
+        "id": "coverage-cmp-value",
+        "question": "固定回报先解释总成本，再安排后续参与",
+        "material_ids": [
+          "mat-cap-v2-886339833292974972",
+          "mat-cap-v2-337808448577266085",
+          "mat-cap-v2-751456392092438650",
+          "mat-cap-v2-644186236914783165",
+          "mat-cap-v2-606224753861993936",
+          "mat-cap-v2-904512080117126311",
+          "mat-cap-v2-359360131470905766",
+          "mat-cap-v2-637320987635051381"
+        ],
+        "comparison_ids": [
+          "cmp-value"
+        ],
+        "strategies": [
+          "拼多多月卡将价格、周期券包和每日/每月权益并置，日后仍需领取与满足使用条件；退出弹窗的福利未使用不表示权益已授予。",
+          "商品拼单提供已有团和直接拼成，减少先找人的步骤；两图缺成团结果，不能证实拼单成功或无需等待。",
+          "QQ音乐3元数字专辑直接说明永久播放下载与充值门槛。这是普通购买对照，没有证据支持集卡、抽奖或等级。"
+        ],
+        "status": "comparable"
+      },
+      {
+        "id": "coverage-cmp-qualification",
+        "question": "成长、身份和奖池透明度服务不同人群",
+        "material_ids": [
+          "mat-cap-v2-827459166228381351",
+          "mat-cap-v2-188422453819431970",
+          "mat-cap-v2-786662072870337125",
+          "mat-cap-v2-258538699301821050",
+          "mat-cap-v2-364168617451619714",
+          "mat-cap-v2-928681913505175919",
+          "mat-cap-v2-419498924255357842",
+          "mat-cap-v2-566132439265397235",
+          "mat-cap-v2-896307616906977976",
+          "mat-cap-v2-263274647792728885",
+          "mat-cap-v2-553999304288883728",
+          "mat-cap-v2-015779806746175430"
+        ],
+        "comparison_ids": [
+          "cmp-qualification"
+        ],
+        "strategies": [
+          "饿了么消费4单升级的提示和权益预览把已有消费连接到等级；免单页是未解锁的资格说明。淘宝历史1000分门槛解锁低价购买88VIP，仍需支付。",
+          "斗鱼先展示家园与留言，再确认送办卡6鱼翅成为粉丝；价值依赖内容关系，6鱼翅的最低实际充值支出未知。",
+          "千岛将剩余奖品数量、比例和多档价格置于购买前，同时还有6件包邮条件；透明奖池可以帮助理解，不能证明更多人愿意开始。"
+        ],
+        "status": "comparable"
+      },
+      {
+        "id": "coverage-cmp-random",
+        "question": "魔力赏与千岛都需要把尝试价格和履约条件连起来",
+        "material_ids": [
+          "mat-cap-bilibili-1099",
+          "mat-cap-bilibili-1121",
+          "mat-cap-bilibili-1091",
+          "mat-cap-bilibili-1092",
+          "mat-cap-bilibili-1095",
+          "mat-cap-bilibili-1104",
+          "mat-cap-bilibili-1105",
+          "mat-cap-bilibili-1255",
+          "mat-cap-v2-263274647792728885",
+          "mat-cap-v2-553999304288883728",
+          "mat-cap-v2-015779806746175430"
+        ],
+        "comparison_ids": [
+          "cmp-random"
+        ],
+        "strategies": [
+          "魔力赏20元单发与100元五发属于一个奖池；3元新人确认属于另一个10元池，并有27魔晶抵7元，不能合成统一首抽价。",
+          "千岛示例9.9元单抽、112/115剩余奖品与6件包邮同时构成决策条件；低单抽价不等于最低履约总成本。",
+          "两案均没有实际付款、抽取、仓库与收货闭环；不知道当前用户对概率、主题或发货哪一项犹豫。"
+        ],
+        "status": "comparable"
+      }
+    ],
+    "gaps": [
+      {
+        "reason": "evidence_boundary",
+        "detail": "战令双轨支付UI、所有案例实际付款和履约缺失；用户现状无截图和漏斗。结论仅用于选择实验方向。",
+        "question_ids": [
+          "coverage-cmp-start",
+          "coverage-cmp-value",
+          "coverage-cmp-qualification",
+          "coverage-cmp-random"
+        ],
+        "source_attempt_ids": []
+      },
+      {
+        "reason": "pending_review",
+        "detail": "广泛发现中大部分未做正式准入；按增量收敛，不表示网站耗尽。",
+        "question_ids": [
+          "coverage-cmp-start",
+          "coverage-cmp-value"
+        ],
+        "source_attempt_ids": []
+      }
+    ],
+    "user_decision": {
+      "status": "not_required",
+      "research_question": "类似魔力赏的玩法参与人数少时，哪些付费关联机制可以降低首次参与负担，付费与回报的关系应如何解释？",
+      "provenance": "not_required"
+    }
+  },
+  "information_gaps": [
+    {
+      "section": "王者荣耀 · S20 荣耀战令",
+      "status": "unknown",
+      "reason": "只有任务与奖励预览两张界面；没有双轨总览、进阶支付、实际补领或赛季结算图。付费关联由同一官方公告说明，不能当作支付流程已完整。"
+    },
+    {
+      "section": "微信读书 · 阅读挑战赛（重点为30天付费档）",
+      "status": "unknown",
+      "reason": "当前资格与开放、付费中进度、未达标处理详情、领奖与有效期、重复参与/复购和年度档全规则未知。"
+    },
+    {
+      "section": "Keep · 数码宝贝主题线上跑·第一章",
+      "status": "unknown",
+      "reason": "本账号付款、有效运动校验、完赛证书及发货收货。"
+    },
+    {
+      "section": "拼多多 · 省钱月卡",
+      "status": "unknown",
+      "reason": "未取得开卡付款成功、券规则全集、免单条件和实际核销图。"
+    },
+    {
+      "section": "拼多多 · 商品拼单",
+      "status": "unknown",
+      "reason": "仅商品详情上下段；缺SKU、支付、待成团、失败退款、成团结果和履约，不能呈现为完整购买闭环。"
+    },
+    {
+      "section": "饿了么 · 消费升级会员与免单资格",
+      "status": "unknown",
+      "reason": "缺完整升级规则、有效订单定义、升级成功和免单结果。"
+    },
+    {
+      "section": "淘宝 · 淘气值解锁88VIP优惠资格",
+      "status": "unknown",
+      "reason": "缺积分增长实例、达标后开通及实际权益使用；两图不构成连续开通流程。"
+    },
+    {
+      "section": "网易云音乐 · 云贝中心·做任务兑换",
+      "status": "unknown",
+      "reason": "29云贝具体账户如何凑足、券核销、下单与履约。"
+    },
+    {
+      "section": "斗鱼 · 办卡入团与粉丝家园",
+      "status": "unknown",
+      "reason": "缺充值汇率、付款后身份授予、维护规则和实际参与反馈。"
+    },
+    {
+      "section": "哔哩哔哩 · 魔力赏",
+      "status": "unknown",
+      "reason": "当前奖池、各档概率、真实付费结果、未中心仪品后引导、具体发货和实际收到均未知。"
+    },
+    {
+      "section": "千岛 · 剩余奖池可见的一番赏",
+      "status": "unknown",
+      "reason": "缺确认支付、实际抽取结果、仓库、运费明细和发货；没有当前奖池运营验证。"
+    },
+    {
+      "section": "QQ音乐 · 数字专辑确定性购买（对照）",
+      "status": "unknown",
+      "reason": "缺购买成功、实际下载和权益使用；不能推断限量收藏、等级或额外粉丝特权。"
+    }
+  ],
+  "methodology": [
+    {
+      "title": "新旧证据",
+      "text": "新浏览器原图67，正式语义审核35，22通过13拒绝；32未正式审核。旧23图保留采集来源，按本轮问题重读。"
+    },
+    {
+      "title": "证据层次",
+      "text": "官方2020战令正文与两张UI分开；UI Notes历史App界面、用户提供现状和设计推断分别记录。"
+    },
+    {
+      "title": "范围",
+      "text": "主流App优先，千岛作为直接同类垂直参考。QQ音乐普通购买仅作对照，无图案例不进入主体。"
+    }
+  ],
+  "quality_review": {
+    "review_type": "agent_self_review",
+    "independent": false,
+    "reviewed_claim_ids": [
+      "overall-v2",
+      "take-hok-pass",
+      "take-weread",
+      "take-keep-run",
+      "take-pdd-card",
+      "take-pdd-group",
+      "take-eleme-growth",
+      "take-taobao-score",
+      "take-netease-cloudbeans",
+      "take-douyu-club",
+      "take-bilibili",
+      "take-qiandao-draw",
+      "take-qq-album",
+      "insight-mat-cap-v2-hok-179",
+      "insight-mat-cap-v2-hok-173",
+      "insight-mat-cap-weread-065",
+      "insight-mat-cap-weread-127",
+      "insight-mat-cap-weread-128",
+      "insight-mat-cap-weread-133",
+      "insight-mat-cap-e-725846299791652468",
+      "insight-mat-cap-e-172067556476438113",
+      "insight-mat-cap-e-799631990485948157",
+      "insight-mat-cap-e-011387169108563051",
+      "insight-mat-cap-e-214305107204778164",
+      "insight-mat-cap-e-223724022809837214",
+      "insight-mat-cap-v2-886339833292974972",
+      "insight-mat-cap-v2-337808448577266085",
+      "insight-mat-cap-v2-751456392092438650",
+      "insight-mat-cap-v2-644186236914783165",
+      "insight-mat-cap-v2-606224753861993936",
+      "insight-mat-cap-v2-904512080117126311",
+      "insight-mat-cap-v2-827459166228381351",
+      "insight-mat-cap-v2-188422453819431970",
+      "insight-mat-cap-v2-786662072870337125",
+      "insight-mat-cap-v2-258538699301821050",
+      "insight-mat-cap-v2-364168617451619714",
+      "insight-mat-cap-e-197286440014189463",
+      "insight-mat-cap-e-585873682508711961",
+      "insight-mat-cap-e-774894738880607818",
+      "insight-mat-cap-e-342277596354107833",
+      "insight-mat-cap-e-769622466769302177",
+      "insight-mat-cap-v2-928681913505175919",
+      "insight-mat-cap-v2-419498924255357842",
+      "insight-mat-cap-v2-566132439265397235",
+      "insight-mat-cap-v2-896307616906977976",
+      "insight-mat-cap-bilibili-1099",
+      "insight-mat-cap-bilibili-1121",
+      "insight-mat-cap-bilibili-1091",
+      "insight-mat-cap-bilibili-1092",
+      "insight-mat-cap-bilibili-1095",
+      "insight-mat-cap-bilibili-1104",
+      "insight-mat-cap-bilibili-1105",
+      "insight-mat-cap-bilibili-1255",
+      "insight-mat-cap-v2-263274647792728885",
+      "insight-mat-cap-v2-553999304288883728",
+      "insight-mat-cap-v2-015779806746175430",
+      "insight-mat-cap-v2-359360131470905766",
+      "insight-mat-cap-v2-637320987635051381",
+      "experiment-free-progress",
+      "experiment-fixed-choice",
+      "experiment-optional-social",
+      "q-funnel",
+      "q-value"
+    ],
+    "checks": {
+      "evidence_supported": true,
+      "reference_value_clear": true,
+      "research_relevant": true,
+      "exceptions_considered": true,
+      "duplicates_resolved": true,
+      "generic_claims_removed": true
+    },
+    "edits": [
+      {
+        "candidate_id": "pdd-price",
+        "action": "rewritten",
+        "before": "拼单7.9元",
+        "after": "页面限时秒杀1元，划线7.9元；SKU与应付款未知。",
+        "reason": "对照原图，区分现示价与划线价。"
+      },
+      {
+        "candidate_id": "hok-paid-screen",
+        "action": "rewritten",
+        "before": "付费进阶奖励UI",
+        "after": "任务与精英奖励UI；进阶规则来自官方正文，支付页缺失。",
+        "reason": "推广皮肤图不应当作支付或双轨奖励页。"
+      },
+      {
+        "candidate_id": "qq-mechanism",
+        "action": "rewritten",
+        "before": "数字专辑游戏化玩法",
+        "after": "普通固定购买对照，不计入11个游戏化案例。",
+        "reason": "截图没有任务、集卡或抽奖机制。"
+      }
+    ],
+    "notes": [
+      "逐图事实、分类、建议与边界已对照原图复核；低参与原因没有证据，不作诊断。",
+      "结构校验不等于独立语义验证。"
+    ]
+  }
+}

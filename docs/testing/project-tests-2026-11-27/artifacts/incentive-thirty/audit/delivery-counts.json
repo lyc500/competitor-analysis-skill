@@ -1,0 +1,27 @@
+{
+  "cases": 30,
+  "types": 8,
+  "apps": 15,
+  "cases_with_ui": 21,
+  "text_only_cases": 9,
+  "valid_materials": 103,
+  "retained_materials": 23,
+  "new_valid_materials": 80,
+  "deep_cases": 10,
+  "apps_with_ui": 13,
+  "apps_without_ui": 2,
+  "discovered_unique_urls": 882,
+  "discovery_status": {
+    "not_reviewed": 802,
+    "accepted": 80
+  },
+  "raw_expansion_captures": 240,
+  "formal_batches": [
+    45,
+    35
+  ],
+  "expansion_source_access": {
+    "accessible": 48,
+    "empty": 11
+  }
+}

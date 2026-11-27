@@ -1,0 +1,629 @@
+{
+  "classification_status": "ready",
+  "classification_dimension": "搜索阶段与主要发现/结果组织方式",
+  "classification_reason": "先隔离输入前与提交后，再按首屏可见的主机制分组；每张图只归入一组。",
+  "groups": [
+    {
+      "id": "group-hot",
+      "name": "热词、榜单与热门内容",
+      "reason": "输入前以热度和推荐对象激发具体检索意图。",
+      "material_ids": [
+        "mat-cap-013349589717943066",
+        "mat-cap-040111883183137917",
+        "mat-cap-239599899659689297",
+        "mat-cap-336133501500443523",
+        "mat-cap-565588688328726090",
+        "mat-cap-790456642575120137",
+        "mat-cap-995390604444917914",
+        "mat-cap-84f0d5dc-e8ec-45ca-b41f-f2e0a4cf54e9"
+      ],
+      "asset_ids": [
+        "mat-cap-013349589717943066",
+        "mat-cap-040111883183137917",
+        "mat-cap-239599899659689297",
+        "mat-cap-336133501500443523",
+        "mat-cap-565588688328726090",
+        "mat-cap-790456642575120137",
+        "mat-cap-995390604444917914",
+        "mat-cap-84f0d5dc-e8ec-45ca-b41f-f2e0a4cf54e9"
+      ],
+      "audit": {
+        "inclusion_criteria": "有空查询框，主体呈热词、榜单或明确Trending热门内容。",
+        "shared_mechanism": "按热门线索选词或内容。",
+        "adjacent_difference": "此组是热门推荐；稳定题材目录进入分类浏览，已提交查询进入结果。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-013349589717943066",
+            "reason": "搜索框下先列服务词，再以带参与人数的榜单推荐活动。"
+          },
+          {
+            "material_id": "mat-cap-040111883183137917",
+            "reason": "热词胶囊下方是带摘要、热度和排名的作品榜，旁边露出另一榜单。"
+          },
+          {
+            "material_id": "mat-cap-239599899659689297",
+            "reason": "历史记录、猜你想搜和热门问答榜纵向排列，热门条目带热度和回答数。"
+          },
+          {
+            "material_id": "mat-cap-336133501500443523",
+            "reason": "搜索发现词下穿插汽车广告，热门搜索榜与带车型图的销量榜并排。"
+          },
+          {
+            "material_id": "mat-cap-565588688328726090",
+            "reason": "搜索发现采用词条胶囊，下方热搜榜以序号和 HOT 标记强调部分词。"
+          },
+          {
+            "material_id": "mat-cap-790456642575120137",
+            "reason": "票务和酒店等业务按钮位于上方，酒店热搜榜直接展示评分、位置和价格。"
+          },
+          {
+            "material_id": "mat-cap-995390604444917914",
+            "reason": "话题热搜按排名列出小封面、话题标题和“书友在看”人数。"
+          },
+          {
+            "material_id": "mat-cap-84f0d5dc-e8ec-45ca-b41f-f2e0a4cf54e9",
+            "reason": "Explore 页包含空查询框、Trending 书籍/播客卡片和 Collections；卡片带简介、内容类型与时长。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "group-tiles",
+      "name": "题材、心情与类型浏览",
+      "reason": "输入前以可浏览的分类替代空白等待。",
+      "material_ids": [
+        "mat-cap-spotify",
+        "mat-cap-958b2df5-132a-4e7c-b41e-f808a63c3f03",
+        "mat-cap-b3c4c864-2792-4be0-bf81-1add29472958",
+        "mat-cap-eecdef56-54f5-455d-9b6e-35bf663f48fb",
+        "mat-cap-57eb13b8-7584-4989-a5a7-166bab3e57ae",
+        "mat-cap-ef747d00-a2cd-403c-a805-5b045d58bced",
+        "mat-cap-793a394e-7426-4f00-8d8c-2b3f66aa1064",
+        "mat-cap-c6bc5a6d-9caf-4f71-8d4e-ba605b1ddeb2",
+        "mat-cap-06a975ed-0046-4c92-a1e8-454939cf89f2",
+        "mat-cap-e5f2dc9e-71fe-4a97-b915-313a7db21f58",
+        "mat-cap-2440ea8e-1967-4e6c-8243-9dd06069aabc"
+      ],
+      "asset_ids": [
+        "mat-cap-spotify",
+        "mat-cap-958b2df5-132a-4e7c-b41e-f808a63c3f03",
+        "mat-cap-b3c4c864-2792-4be0-bf81-1add29472958",
+        "mat-cap-eecdef56-54f5-455d-9b6e-35bf663f48fb",
+        "mat-cap-57eb13b8-7584-4989-a5a7-166bab3e57ae",
+        "mat-cap-ef747d00-a2cd-403c-a805-5b045d58bced",
+        "mat-cap-793a394e-7426-4f00-8d8c-2b3f66aa1064",
+        "mat-cap-c6bc5a6d-9caf-4f71-8d4e-ba605b1ddeb2",
+        "mat-cap-06a975ed-0046-4c92-a1e8-454939cf89f2",
+        "mat-cap-e5f2dc9e-71fe-4a97-b915-313a7db21f58",
+        "mat-cap-2440ea8e-1967-4e6c-8243-9dd06069aabc"
+      ],
+      "audit": {
+        "inclusion_criteria": "搜索/Find/Explore为主体任务，有空搜索框和类型目录。",
+        "shared_mechanism": "以图片、色块、文字卡片浏览类别。",
+        "adjacent_difference": "目录按稳定分类组织；明确排名或Trending归热门内容；领域多维分区归范围检索。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-spotify",
+            "reason": "Search 页以白色搜索框和 Browse all 双列彩色类目卡片组织发现。"
+          },
+          {
+            "material_id": "mat-cap-958b2df5-132a-4e7c-b41e-f808a63c3f03",
+            "reason": "Search 页在输入框下以双列图片卡片展示频道、年代和音乐风格。"
+          },
+          {
+            "material_id": "mat-cap-b3c4c864-2792-4be0-bf81-1add29472958",
+            "reason": "固定 Search 标题和输入框下方展示 Soul/Funk、Gospel、Oldies 等图片类目，底部保留迷你播放器。"
+          },
+          {
+            "material_id": "mat-cap-eecdef56-54f5-455d-9b6e-35bf663f48fb",
+            "reason": "Find 页将心情、活动与 Podcasts By Category 分区，底部 Find 已选中。"
+          },
+          {
+            "material_id": "mat-cap-57eb13b8-7584-4989-a5a7-166bab3e57ae",
+            "reason": "搜索框下有音乐风格与 Categories 两组彩色卡片，底部 Search 已选中。"
+          },
+          {
+            "material_id": "mat-cap-ef747d00-a2cd-403c-a805-5b045d58bced",
+            "reason": "Explore 页在搜索框下分别列出 Genres 与 Moods, Activities & Events 的文本胶囊。"
+          },
+          {
+            "material_id": "mat-cap-793a394e-7426-4f00-8d8c-2b3f66aa1064",
+            "reason": "Search 页以图文类目卡片展示 Music、Fiction、Relationships 等，底部保留播放条。"
+          },
+          {
+            "material_id": "mat-cap-c6bc5a6d-9caf-4f71-8d4e-ba605b1ddeb2",
+            "reason": "空查询框下是 Workout、Techno、House 等大小不一的图片类目，底部叠加播放条。"
+          },
+          {
+            "material_id": "mat-cap-06a975ed-0046-4c92-a1e8-454939cf89f2",
+            "reason": "Explore 页在搜索框下以双列剧照卡片展示 Animation、Anime、Documentary 等类型。"
+          },
+          {
+            "material_id": "mat-cap-e5f2dc9e-71fe-4a97-b915-313a7db21f58",
+            "reason": "Search 页在空输入框下以双色图片类目网格展示 Science、Sports、Technology 等新闻主题。"
+          },
+          {
+            "material_id": "mat-cap-2440ea8e-1967-4e6c-8243-9dd06069aabc",
+            "reason": "Search 页用三列题材海报网格，搜索框固定在靠近底部的浮层中。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "group-structured",
+      "name": "按范围与领域维度检索",
+      "reason": "输入前先确定文件类型、地理范围或专业分类。",
+      "material_ids": [
+        "mat-cap-000639345333241040",
+        "mat-cap-175575882599884296",
+        "mat-cap-792732176345244773",
+        "mat-cap-2c2d8dd7-ee84-470a-8f0d-84e6e76a99ea"
+      ],
+      "asset_ids": [
+        "mat-cap-000639345333241040",
+        "mat-cap-175575882599884296",
+        "mat-cap-792732176345244773",
+        "mat-cap-2c2d8dd7-ee84-470a-8f0d-84e6e76a99ea"
+      ],
+      "audit": {
+        "inclusion_criteria": "有完整的范围/类型/领域分区或索引，而非仅一个搜索入口。",
+        "shared_mechanism": "用业务属性缩小检索范围。",
+        "adjacent_difference": "本组按对象属性收窄范围；通用题材网格归分类浏览；不把文件和地点当作同一用户任务。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-000639345333241040",
+            "reason": "快速访问把最近转存、备份、下载、上传与文件类型搜索分开。"
+          },
+          {
+            "material_id": "mat-cap-175575882599884296",
+            "reason": "酒店关键词按商业区、机场车站、景点、地铁站和品牌分区。"
+          },
+          {
+            "material_id": "mat-cap-792732176345244773",
+            "reason": "城市选择子页显示当前城市、六个热门城市、字母索引和空输入键盘。"
+          },
+          {
+            "material_id": "mat-cap-2c2d8dd7-ee84-470a-8f0d-84e6e76a99ea",
+            "reason": "古典音乐检索框明确可搜作曲家、演奏家和作品，Genres 与 Periods 各用横向卡片呈现。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "group-results",
+      "name": "已加载的搜索结果",
+      "reason": "已提交查询与结果分流、排序的界面。",
+      "material_ids": [
+        "mat-cap-533266064366173055",
+        "mat-cap-44253fe1-ade4-45d9-a4d2-97def24220fb"
+      ],
+      "asset_ids": [
+        "mat-cap-533266064366173055",
+        "mat-cap-44253fe1-ade4-45d9-a4d2-97def24220fb"
+      ],
+      "audit": {
+        "inclusion_criteria": "查询词明确，结果Tab/内容已经呈现，没有键盘联想或加载占位。",
+        "shared_mechanism": "按结果类型分流，正文给出可判断的结果对象。",
+        "adjacent_difference": "这一组属于提交后结果；未提交发现内容、联想列表和提交状态不明均不进入。",
+        "member_reasons": [
+          {
+            "material_id": "mat-cap-533266064366173055",
+            "reason": "“动漫推荐”结果的商品 Tab 已选中，综合、销量、筛选位于双列商品流上方。"
+          },
+          {
+            "material_id": "mat-cap-44253fe1-ade4-45d9-a4d2-97def24220fb",
+            "reason": "查询词 happy 下有 Top、Tracks、Playlists 等带数量的 Tab，正文显示 Happy 类目与相关歌单。"
+          }
+        ]
+      }
+    }
+  ],
+  "material_labels": [
+    {
+      "material_id": "mat-cap-000639345333241040",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "3.11",
+        "version_date": "2022-09",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-013349589717943066",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "9.44",
+        "version_date": "2022-09",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-040111883183137917",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "5.9",
+        "version_date": "2022-09",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-175575882599884296",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "search_scope_tab",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "酒店位置关键词子页",
+        "version": "9.9",
+        "version_date": "2022-09",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-239599899659689297",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "9.2",
+        "version_date": "2023-03",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-336133501500443523",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "7.2",
+        "version_date": "2022-09",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-565588688328726090",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "5.0",
+        "version_date": "2022-09",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-790456642575120137",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "综合搜索",
+        "version": "9.9",
+        "version_date": "2022-09",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-792732176345244773",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "search_scope_tab",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "城市选择子页",
+        "version": "2.27",
+        "version_date": "2022-09",
+        "source_watermark": "原图含来源水印",
+        "input_state": "键盘展开，未输入",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-995390604444917914",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "5.5",
+        "version_date": "2022-09",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-533266064366173055",
+      "labels": {
+        "page_role": "search_results",
+        "path_stage": "submitted_loaded",
+        "interaction_stage": "after_submission",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "7.57",
+        "version_date": "2022-09",
+        "source_watermark": "原图含来源水印",
+        "input_state": "已提交查询",
+        "version_status": "historical_version"
+      }
+    },
+    {
+      "material_id": "mat-cap-spotify",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "未公开核实",
+        "version_date": "未知",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "unknown"
+      }
+    },
+    {
+      "material_id": "mat-cap-958b2df5-132a-4e7c-b41e-f808a63c3f03",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "未公开核实",
+        "version_date": "未知",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "unknown"
+      }
+    },
+    {
+      "material_id": "mat-cap-b3c4c864-2792-4be0-bf81-1add29472958",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before_scrolled_lower",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "未公开核实",
+        "version_date": "未知",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "unknown"
+      }
+    },
+    {
+      "material_id": "mat-cap-eecdef56-54f5-455d-9b6e-35bf663f48fb",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "未公开核实",
+        "version_date": "未知",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "unknown"
+      }
+    },
+    {
+      "material_id": "mat-cap-57eb13b8-7584-4989-a5a7-166bab3e57ae",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before_scrolled_lower",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "未公开核实",
+        "version_date": "未知",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "unknown"
+      }
+    },
+    {
+      "material_id": "mat-cap-ef747d00-a2cd-403c-a805-5b045d58bced",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "未公开核实",
+        "version_date": "未知",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "unknown"
+      }
+    },
+    {
+      "material_id": "mat-cap-793a394e-7426-4f00-8d8c-2b3f66aa1064",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "未公开核实",
+        "version_date": "未知",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "unknown"
+      }
+    },
+    {
+      "material_id": "mat-cap-c6bc5a6d-9caf-4f71-8d4e-ba605b1ddeb2",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "未公开核实",
+        "version_date": "未知",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "unknown"
+      }
+    },
+    {
+      "material_id": "mat-cap-44253fe1-ade4-45d9-a4d2-97def24220fb",
+      "labels": {
+        "page_role": "search_results",
+        "path_stage": "submitted_loaded",
+        "interaction_stage": "after_submission",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "未公开核实",
+        "version_date": "未知",
+        "source_watermark": "原图含来源水印",
+        "input_state": "已提交查询",
+        "version_status": "unknown"
+      }
+    },
+    {
+      "material_id": "mat-cap-06a975ed-0046-4c92-a1e8-454939cf89f2",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "未公开核实",
+        "version_date": "未知",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "unknown"
+      }
+    },
+    {
+      "material_id": "mat-cap-2c2d8dd7-ee84-470a-8f0d-84e6e76a99ea",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "未公开核实",
+        "version_date": "未知",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "unknown"
+      }
+    },
+    {
+      "material_id": "mat-cap-84f0d5dc-e8ec-45ca-b41f-f2e0a4cf54e9",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "未公开核实",
+        "version_date": "未知",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "unknown"
+      }
+    },
+    {
+      "material_id": "mat-cap-e5f2dc9e-71fe-4a97-b915-313a7db21f58",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "未公开核实",
+        "version_date": "未知",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "unknown"
+      }
+    },
+    {
+      "material_id": "mat-cap-2440ea8e-1967-4e6c-8243-9dd06069aabc",
+      "labels": {
+        "page_role": "search_discovery",
+        "path_stage": "input_before",
+        "interaction_stage": "before_action",
+        "render_state": "loaded_complete",
+        "login_state": "unknown",
+        "search_scope": "内容或文件搜索",
+        "version": "未公开核实",
+        "version_date": "未知",
+        "source_watermark": "原图含来源水印",
+        "input_state": "空查询/占位词",
+        "version_status": "unknown"
+      }
+    }
+  ],
+  "schema_version": 2,
+  "comparison_basis": {
+    "primary_dimension": "用户如何从搜索意图走向可选对象",
+    "rationale": "围绕可见的热门推荐、分类浏览、范围收窄和结果分流比较，避免按国家混合不同阶段。",
+    "scope": "25张已审核iOS单屏；历史素材与未知版本分别标注。"
+  }
+}

@@ -1,0 +1,5119 @@
+{
+  "task": {
+    "raw_request": "搜集国内外APP‘搜索’页面截图",
+    "research_goal": "收集国内外移动 App 搜索界面的真实完整单屏，按输入前发现与已提交结果隔离，形成可放大截图参考图集。",
+    "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+    "target_surface": "mobile_app",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "regions": [
+      "国内",
+      "海外"
+    ],
+    "specified_products": [],
+    "assumptions": [
+      "page_role 纳入 search_discovery 与 search_results，排除只有搜索入口的普通首页。",
+      "interaction_stage 纳入 input_before、submitted_loaded；排除 typed_not_submitted 和 submitted_loading。",
+      "render_state 只纳入 loaded_complete；排除空结果、错误、登录拦截、骨架与占位。",
+      "以公开真实 App 单屏为目标；来源采集日期不等于 App 版本日期。",
+      "海外映射：Search；别名 Search Home、Explore、Discover；结果 Search Results。来源 taxonomy 需实际核查。",
+      "开放候选池上限 50，最终数量由国内外与页面阶段覆盖、清晰度和来源决定。"
+    ],
+    "needs_clarification": false,
+    "task_status": "ready",
+    "planning_strategy": "agent_only",
+    "competitors": [
+      {
+        "product_name": "百度知道",
+        "region": "国内",
+        "product_type": "问答",
+        "platform": "iOS",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "本次在线搜索分类或 Search 关键词实际发现；待审核页面角色及画质"
+      },
+      {
+        "product_name": "起点读书",
+        "region": "国内",
+        "product_type": "阅读",
+        "platform": "iOS",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "本次在线搜索分类或 Search 关键词实际发现；待审核页面角色及画质"
+      },
+      {
+        "product_name": "不背单词",
+        "region": "国内",
+        "product_type": "词典与学习",
+        "platform": "iOS",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "本次在线搜索分类或 Search 关键词实际发现；待审核页面角色及画质"
+      },
+      {
+        "product_name": "创作猫",
+        "region": "国内",
+        "product_type": "视频创作工具",
+        "platform": "iOS",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "本次在线搜索分类或 Search 关键词实际发现；待审核页面角色及画质"
+      },
+      {
+        "product_name": "懂车帝",
+        "region": "国内",
+        "product_type": "汽车内容与选车",
+        "platform": "iOS",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "本次在线搜索分类或 Search 关键词实际发现；待审核页面角色及画质"
+      },
+      {
+        "product_name": "阿里云盘",
+        "region": "国内",
+        "product_type": "云盘",
+        "platform": "iOS",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "本次在线搜索分类或 Search 关键词实际发现；待审核页面角色及画质"
+      },
+      {
+        "product_name": "马蜂窝",
+        "region": "国内",
+        "product_type": "旅游",
+        "platform": "iOS",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "本次在线搜索分类或 Search 关键词实际发现；待审核页面角色及画质"
+      },
+      {
+        "product_name": "盯潮",
+        "region": "国内",
+        "product_type": "潮流商品",
+        "platform": "iOS",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "本次在线搜索分类或 Search 关键词实际发现；待审核页面角色及画质"
+      },
+      {
+        "product_name": "LinkedIn",
+        "region": "海外",
+        "product_type": "职业社交",
+        "platform": "iOS",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "本次在线搜索分类或 Search 关键词实际发现；待审核页面角色及画质"
+      },
+      {
+        "product_name": "Dropbox",
+        "region": "海外",
+        "product_type": "云盘与文档",
+        "platform": "iOS",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "本次在线搜索分类或 Search 关键词实际发现；待审核页面角色及画质"
+      },
+      {
+        "product_name": "Neuecast",
+        "region": "海外",
+        "product_type": "播客",
+        "platform": "iOS",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "本次在线搜索分类或 Search 关键词实际发现；待审核页面角色及画质"
+      },
+      {
+        "product_name": "Spotify",
+        "region": "海外",
+        "product_type": "音乐与播客",
+        "platform": "iOS",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "数据库访问边界后从公开文章发现单屏，逐图审核"
+      },
+      {
+        "product_name": "Pinterest",
+        "region": "海外",
+        "product_type": "视觉发现",
+        "platform": "iOS",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "数据库访问边界后从公开文章发现单屏，逐图审核"
+      }
+    ],
+    "request": "搜集国内外APP‘搜索’页面截图"
+  },
+  "materials": [
+    {
+      "id": "mat-cap-cn-239599899659689297",
+      "product_name": "百度知道",
+      "page_name": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "region": "国内",
+      "product_type": "问答",
+      "platform": "iOS",
+      "target_surface": "mobile_app",
+      "target_surface_match": "matched",
+      "image_path": "assets/256b68773ba541c4.webp",
+      "source_type": "ui_database",
+      "source_provider": "UI Notes",
+      "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/239599899659689297.webp?v1",
+      "source_url": "https://uinotes.com/pin/239599899659689297",
+      "captured_at": "2026-10-29T12:46:30.907393+00:00",
+      "collection_method": "database_asset",
+      "provenance": "online",
+      "semantic_status": "accepted",
+      "semantic_reason": "百度知道单屏详情可确认身份；灰色提示词下可见搜索历史、猜你想搜、热门问答榜，未提交查询且键盘收起；完整 iPhone 页面文字可读。 来源认证与截图App登录状态分开；图内无法确定目标App账号状态。",
+      "collection_status": "collected",
+      "quality_status": "accepted",
+      "quality_reason": "真实解码、格式和尺寸通过",
+      "page_role": "search_discovery",
+      "interaction_stage": "before_action",
+      "render_state": "loaded",
+      "login_state": "unknown",
+      "review_reason_codes": [
+        "product_identity",
+        "target_page",
+        "interaction_stage",
+        "render_state",
+        "surface",
+        "completeness",
+        "asset_kind",
+        "visual_quality",
+        "source_context"
+      ],
+      "observed_structure": [],
+      "observed_patterns": [],
+      "notes": "采集于2026-10-29；采集登记时间不代表App拍摄时间。",
+      "failure_reason": "",
+      "capture_id": "cap-cn-239599899659689297",
+      "source_attempt_id": "uinotes",
+      "source_candidate_id": "cn-239599899659689297",
+      "source_entry_url": "https://uinotes.com/pin?functions=65",
+      "source_detail_url": "https://uinotes.com/pin/239599899659689297",
+      "requested_url": "https://uinotes.com/pin/239599899659689297",
+      "final_url": "https://uinotes.com/pin/239599899659689297",
+      "width": 1170,
+      "height": 2532,
+      "decode_format": "WEBP",
+      "content_sha256": "544a692be986aa69e465e48e314ccaf5c943ef443716a81cf9e472496123474f",
+      "app_version": "v9.2",
+      "version_date": "2023-03"
+    },
+    {
+      "id": "mat-cap-cn-040111883183137917",
+      "product_name": "起点读书",
+      "page_name": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "region": "国内",
+      "product_type": "阅读",
+      "platform": "iOS",
+      "target_surface": "mobile_app",
+      "target_surface_match": "matched",
+      "image_path": "assets/f821c257e65fe318.webp",
+      "source_type": "ui_database",
+      "source_provider": "UI Notes",
+      "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/040111883183137917.webp?v1",
+      "source_url": "https://uinotes.com/pin/040111883183137917",
+      "captured_at": "2026-10-29T12:46:30.907393+00:00",
+      "collection_method": "database_asset",
+      "provenance": "online",
+      "semantic_status": "accepted",
+      "semantic_reason": "搜索框为灰色提示词，发现词条、热搜作品榜与推荐已加载；起点读书身份由单屏详情及内容确认。完整 iPhone 首屏，书名、热度和导航清晰。 来源认证与截图App登录状态分开；图内无法确定目标App账号状态。",
+      "collection_status": "collected",
+      "quality_status": "accepted",
+      "quality_reason": "真实解码、格式和尺寸通过",
+      "page_role": "search_discovery",
+      "interaction_stage": "before_action",
+      "render_state": "loaded",
+      "login_state": "unknown",
+      "review_reason_codes": [
+        "product_identity",
+        "target_page",
+        "interaction_stage",
+        "render_state",
+        "surface",
+        "completeness",
+        "asset_kind",
+        "visual_quality",
+        "source_context"
+      ],
+      "observed_structure": [],
+      "observed_patterns": [],
+      "notes": "采集于2026-10-29；采集登记时间不代表App拍摄时间。",
+      "failure_reason": "",
+      "capture_id": "cap-cn-040111883183137917",
+      "source_attempt_id": "uinotes",
+      "source_candidate_id": "cn-040111883183137917",
+      "source_entry_url": "https://uinotes.com/pin?functions=65",
+      "source_detail_url": "https://uinotes.com/pin/040111883183137917",
+      "requested_url": "https://uinotes.com/pin/040111883183137917",
+      "final_url": "https://uinotes.com/pin/040111883183137917",
+      "width": 1170,
+      "height": 2532,
+      "decode_format": "WEBP",
+      "content_sha256": "9f99cc8c22cd9428fe286e699258df0b0d679c7c8f7acfb462ebd8f599afccee",
+      "app_version": "v5.9",
+      "version_date": "2022-09"
+    },
+    {
+      "id": "mat-cap-cn-325011932937479043",
+      "product_name": "懂车帝",
+      "page_name": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "region": "国内",
+      "product_type": "汽车内容与选车",
+      "platform": "iOS",
+      "target_surface": "mobile_app",
+      "target_surface_match": "matched",
+      "image_path": "assets/26754bcde9ff991b.webp",
+      "source_type": "ui_database",
+      "source_provider": "UI Notes",
+      "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/325011932937479043.webp?v1",
+      "source_url": "https://uinotes.com/pin/325011932937479043",
+      "captured_at": "2026-10-29T12:46:30.907393+00:00",
+      "collection_method": "database_asset",
+      "provenance": "online",
+      "semantic_status": "accepted",
+      "semantic_reason": "懂车帝详情身份明确；AC Schnitzer M3是浅灰提示词，相关词、销量排行、懂车分榜与直播入口构成输入前发现；主体完整已加载，iPhone单屏可读。 来源认证与截图App登录状态分开；图内无法确定目标App账号状态。",
+      "collection_status": "collected",
+      "quality_status": "accepted",
+      "quality_reason": "真实解码、格式和尺寸通过",
+      "page_role": "search_discovery",
+      "interaction_stage": "before_action",
+      "render_state": "loaded",
+      "login_state": "unknown",
+      "review_reason_codes": [
+        "product_identity",
+        "target_page",
+        "interaction_stage",
+        "render_state",
+        "surface",
+        "completeness",
+        "asset_kind",
+        "visual_quality",
+        "source_context"
+      ],
+      "observed_structure": [],
+      "observed_patterns": [],
+      "notes": "采集于2026-10-29；采集登记时间不代表App拍摄时间。",
+      "failure_reason": "",
+      "capture_id": "cap-cn-325011932937479043",
+      "source_attempt_id": "uinotes",
+      "source_candidate_id": "cn-325011932937479043",
+      "source_entry_url": "https://uinotes.com/pin?functions=65",
+      "source_detail_url": "https://uinotes.com/pin/325011932937479043",
+      "requested_url": "https://uinotes.com/pin/325011932937479043",
+      "final_url": "https://uinotes.com/pin/325011932937479043",
+      "width": 1170,
+      "height": 2532,
+      "decode_format": "WEBP",
+      "content_sha256": "f08490b698b1de38ddf442f496e78e9d487e97efd87fa8aed6c3f2c8fad2cdea",
+      "app_version": "v7.2",
+      "version_date": "2022-09"
+    },
+    {
+      "id": "mat-cap-cn-000639345333241040",
+      "product_name": "阿里云盘",
+      "page_name": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "region": "国内",
+      "product_type": "云盘",
+      "platform": "iOS",
+      "target_surface": "mobile_app",
+      "target_surface_match": "matched",
+      "image_path": "assets/703a426c20486b44.webp",
+      "source_type": "ui_database",
+      "source_provider": "UI Notes",
+      "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/000639345333241040.webp?v1",
+      "source_url": "https://uinotes.com/pin/000639345333241040",
+      "captured_at": "2026-10-29T12:46:30.907393+00:00",
+      "collection_method": "database_asset",
+      "provenance": "online",
+      "semantic_status": "accepted",
+      "semantic_reason": "阿里云盘单屏详情身份明确；输入前展示最近转存/备份/下载/上传及图片、视频、文档等类型入口；主体完整已加载，iPhone界面与小字清晰。 来源认证与截图App登录状态分开；图内无法确定目标App账号状态。",
+      "collection_status": "collected",
+      "quality_status": "accepted",
+      "quality_reason": "真实解码、格式和尺寸通过",
+      "page_role": "search_discovery",
+      "interaction_stage": "before_action",
+      "render_state": "loaded",
+      "login_state": "unknown",
+      "review_reason_codes": [
+        "product_identity",
+        "target_page",
+        "interaction_stage",
+        "render_state",
+        "surface",
+        "completeness",
+        "asset_kind",
+        "visual_quality",
+        "source_context"
+      ],
+      "observed_structure": [],
+      "observed_patterns": [],
+      "notes": "采集于2026-10-29；采集登记时间不代表App拍摄时间。",
+      "failure_reason": "",
+      "capture_id": "cap-cn-000639345333241040",
+      "source_attempt_id": "uinotes",
+      "source_candidate_id": "cn-000639345333241040",
+      "source_entry_url": "https://uinotes.com/pin?functions=65",
+      "source_detail_url": "https://uinotes.com/pin/000639345333241040",
+      "requested_url": "https://uinotes.com/pin/000639345333241040",
+      "final_url": "https://uinotes.com/pin/000639345333241040",
+      "width": 1170,
+      "height": 2532,
+      "decode_format": "WEBP",
+      "content_sha256": "a738de9946d3963a927fc261a05de9ae10fe7ad05759c9173c41a84bb18221d7",
+      "app_version": "v3.11",
+      "version_date": "2022-09"
+    },
+    {
+      "id": "mat-cap-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936",
+      "product_name": "Dropbox",
+      "page_name": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "region": "海外",
+      "product_type": "云盘与文档",
+      "platform": "iOS",
+      "target_surface": "mobile_app",
+      "target_surface_match": "matched",
+      "image_path": "assets/bca7e9f292896d02.jpg",
+      "source_type": "ui_database",
+      "source_provider": "Refero",
+      "source_asset_url": "https://images.refero.design/screenshots/7/mobile/18055776-6ad8-4162-a8ff-a1e2cc443189.jpg",
+      "source_url": "https://refero.design/screens/ff202414-ca6b-4e81-8735-9cd7f6c47936?query=Search&source=search",
+      "captured_at": "2026-10-29T12:46:30.907393+00:00",
+      "collection_method": "database_asset",
+      "provenance": "online",
+      "semantic_status": "accepted",
+      "semantic_reason": "Refero Dropbox单屏详情明确身份；文档内anim查询，4个匹配结果、黄色命中高亮、Page1/Page2位置及4 matches found均已加载，键盘收起；完整iPhone文档内查找sheet，非全盘搜索，正文清晰。 来源认证与截图App登录状态分开；图内无法确定目标App账号状态。",
+      "collection_status": "collected",
+      "quality_status": "accepted",
+      "quality_reason": "真实解码、格式和尺寸通过",
+      "page_role": "search_results",
+      "interaction_stage": "after_submission",
+      "render_state": "loaded",
+      "login_state": "unknown",
+      "review_reason_codes": [
+        "product_identity",
+        "target_page",
+        "interaction_stage",
+        "render_state",
+        "surface",
+        "completeness",
+        "asset_kind",
+        "visual_quality",
+        "source_context"
+      ],
+      "observed_structure": [],
+      "observed_patterns": [],
+      "notes": "采集于2026-10-29；采集登记时间不代表App拍摄时间。 Refero未在此详情披露版本日期，不据采集时间认定为最新UI。",
+      "failure_reason": "",
+      "capture_id": "cap-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936",
+      "source_attempt_id": "refero",
+      "source_candidate_id": "intl-ff202414-ca6b-4e81-8735-9cd7f6c47936",
+      "source_entry_url": "https://refero.design/apps/search?query=Search",
+      "source_detail_url": "https://refero.design/screens/ff202414-ca6b-4e81-8735-9cd7f6c47936?query=Search&source=search",
+      "requested_url": "https://refero.design/screens/ff202414-ca6b-4e81-8735-9cd7f6c47936?query=Search&source=search",
+      "final_url": "https://refero.design/screens/ff202414-ca6b-4e81-8735-9cd7f6c47936?query=Search&source=search",
+      "width": 1125,
+      "height": 2436,
+      "decode_format": "JPEG",
+      "content_sha256": "13321085e000750c5d63e78b2b8a1e350cb3b0183c8004bcbece85960ac8e4ef",
+      "display_caveats": [
+        "版本日期未披露",
+        "文档内查找"
+      ]
+    },
+    {
+      "id": "mat-cap-cn-566060765477449935",
+      "product_name": "起点读书",
+      "page_name": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "region": "国内",
+      "product_type": "阅读",
+      "platform": "iOS",
+      "target_surface": "mobile_app",
+      "target_surface_match": "matched",
+      "image_path": "assets/0f8af69233f2ee86.webp",
+      "source_type": "ui_database",
+      "source_provider": "UI Notes",
+      "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/566060765477449935.webp?v1",
+      "source_url": "https://uinotes.com/pin/566060765477449935",
+      "captured_at": "2026-10-29T12:46:30.907393+00:00",
+      "collection_method": "database_asset",
+      "provenance": "online",
+      "semantic_status": "accepted",
+      "semantic_reason": "起点读书详情身份明确；精灵为查询，作品等Tab、推荐排序和筛选入口下出现高亮精灵的书籍结果；已提交结果完整加载，完整iPhone单屏且标题摘要可读。 来源认证与截图App登录状态分开；图内无法确定目标App账号状态。",
+      "collection_status": "collected",
+      "quality_status": "accepted",
+      "quality_reason": "真实解码、格式和尺寸通过",
+      "page_role": "search_results",
+      "interaction_stage": "after_submission",
+      "render_state": "loaded",
+      "login_state": "unknown",
+      "review_reason_codes": [
+        "product_identity",
+        "target_page",
+        "interaction_stage",
+        "render_state",
+        "surface",
+        "completeness",
+        "asset_kind",
+        "visual_quality",
+        "source_context"
+      ],
+      "observed_structure": [],
+      "observed_patterns": [],
+      "notes": "采集于2026-10-29；采集登记时间不代表App拍摄时间。",
+      "failure_reason": "",
+      "capture_id": "cap-cn-566060765477449935",
+      "source_attempt_id": "uinotes-results",
+      "source_candidate_id": "cn-566060765477449935",
+      "source_entry_url": "https://uinotes.com/pin?functions=66",
+      "source_detail_url": "https://uinotes.com/pin/566060765477449935",
+      "requested_url": "https://uinotes.com/pin/566060765477449935",
+      "final_url": "https://uinotes.com/pin/566060765477449935",
+      "width": 1170,
+      "height": 2532,
+      "decode_format": "WEBP",
+      "content_sha256": "cdf02eacaaaf2e145aae4b5019d9fe34a45554563161a4fb9c522a2df71724a3",
+      "app_version": "v5.9",
+      "version_date": "2022-09"
+    },
+    {
+      "id": "mat-cap-cn-802166209579519510",
+      "product_name": "创作猫",
+      "page_name": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "region": "国内",
+      "product_type": "视频创作工具",
+      "platform": "iOS",
+      "target_surface": "mobile_app",
+      "target_surface_match": "matched",
+      "image_path": "assets/64d0c9886cd6adff.webp",
+      "source_type": "ui_database",
+      "source_provider": "UI Notes",
+      "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/802166209579519510.webp?v1",
+      "source_url": "https://uinotes.com/pin/802166209579519510",
+      "captured_at": "2026-10-29T12:46:30.907393+00:00",
+      "collection_method": "database_asset",
+      "provenance": "online",
+      "semantic_status": "accepted",
+      "semantic_reason": "创作猫详情身份明确；动漫查询、视频Tab和带时长缩略图网格已加载，底部已选素材与添加动作完整；属于创作流程内素材搜索子页，完整iPhone屏幕，非全站搜索。 来源认证与截图App登录状态分开；图内无法确定目标App账号状态。",
+      "collection_status": "collected",
+      "quality_status": "accepted",
+      "quality_reason": "真实解码、格式和尺寸通过",
+      "page_role": "search_results",
+      "interaction_stage": "after_submission",
+      "render_state": "loaded",
+      "login_state": "unknown",
+      "review_reason_codes": [
+        "product_identity",
+        "target_page",
+        "interaction_stage",
+        "render_state",
+        "surface",
+        "completeness",
+        "asset_kind",
+        "visual_quality",
+        "source_context"
+      ],
+      "observed_structure": [],
+      "observed_patterns": [],
+      "notes": "采集于2026-10-29；采集登记时间不代表App拍摄时间。",
+      "failure_reason": "",
+      "capture_id": "cap-cn-802166209579519510",
+      "source_attempt_id": "uinotes-results",
+      "source_candidate_id": "cn-802166209579519510",
+      "source_entry_url": "https://uinotes.com/pin?functions=66",
+      "source_detail_url": "https://uinotes.com/pin/802166209579519510",
+      "requested_url": "https://uinotes.com/pin/802166209579519510",
+      "final_url": "https://uinotes.com/pin/802166209579519510",
+      "width": 1170,
+      "height": 2532,
+      "decode_format": "WEBP",
+      "content_sha256": "c7a0c2fb32a09ac7bf34bf829a0558922048abccb703cb1e4939ebdae3b6c04c",
+      "app_version": "v3.1",
+      "version_date": "2022-09",
+      "display_caveats": [
+        "创作流程内素材搜索"
+      ]
+    },
+    {
+      "id": "mat-cap-cn-333660062646119993",
+      "product_name": "创作猫",
+      "page_name": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "region": "国内",
+      "product_type": "视频创作工具",
+      "platform": "iOS",
+      "target_surface": "mobile_app",
+      "target_surface_match": "matched",
+      "image_path": "assets/a29244dac833f48a.webp",
+      "source_type": "ui_database",
+      "source_provider": "UI Notes",
+      "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/333660062646119993.webp?v1",
+      "source_url": "https://uinotes.com/pin/333660062646119993",
+      "captured_at": "2026-10-29T12:46:30.907393+00:00",
+      "collection_method": "database_asset",
+      "provenance": "online",
+      "semantic_status": "accepted",
+      "semantic_reason": "创作猫详情身份明确；动漫查询和图片Tab下为图片网格，底部保留已选素材与添加动作；结果加载完成，创作流程素材搜索子页完整，iPhone单屏图片和操作清晰。 来源认证与截图App登录状态分开；图内无法确定目标App账号状态。",
+      "collection_status": "collected",
+      "quality_status": "accepted",
+      "quality_reason": "真实解码、格式和尺寸通过",
+      "page_role": "search_results",
+      "interaction_stage": "after_submission",
+      "render_state": "loaded",
+      "login_state": "unknown",
+      "review_reason_codes": [
+        "product_identity",
+        "target_page",
+        "interaction_stage",
+        "render_state",
+        "surface",
+        "completeness",
+        "asset_kind",
+        "visual_quality",
+        "source_context"
+      ],
+      "observed_structure": [],
+      "observed_patterns": [],
+      "notes": "采集于2026-10-29；采集登记时间不代表App拍摄时间。",
+      "failure_reason": "",
+      "capture_id": "cap-cn-333660062646119993",
+      "source_attempt_id": "uinotes-results",
+      "source_candidate_id": "cn-333660062646119993",
+      "source_entry_url": "https://uinotes.com/pin?functions=66",
+      "source_detail_url": "https://uinotes.com/pin/333660062646119993",
+      "requested_url": "https://uinotes.com/pin/333660062646119993",
+      "final_url": "https://uinotes.com/pin/333660062646119993",
+      "width": 1170,
+      "height": 2532,
+      "decode_format": "WEBP",
+      "content_sha256": "5ee69b74b736eac89db0109b235875a8ef0d77cebc9ac42b2bfee21f5c64a71c",
+      "app_version": "v3.1",
+      "version_date": "2022-09",
+      "display_caveats": [
+        "创作流程内素材搜索"
+      ]
+    },
+    {
+      "id": "mat-cap-cn-303979190798404008",
+      "product_name": "懂车帝",
+      "page_name": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "region": "国内",
+      "product_type": "汽车内容与选车",
+      "platform": "iOS",
+      "target_surface": "mobile_app",
+      "target_surface_match": "matched",
+      "image_path": "assets/8889c67211422a9d.webp",
+      "source_type": "ui_database",
+      "source_provider": "UI Notes",
+      "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/303979190798404008.webp?v1",
+      "source_url": "https://uinotes.com/pin/303979190798404008",
+      "captured_at": "2026-10-29T12:46:30.907393+00:00",
+      "collection_method": "database_asset",
+      "provenance": "online",
+      "semantic_status": "accepted",
+      "semantic_reason": "懂车帝详情身份明确；大众查询下可见综合/新车/视频等Tab，品牌卡、车型价格及高亮大众的资讯；已提交结果完整加载，iPhone单屏清楚。 来源认证与截图App登录状态分开；图内无法确定目标App账号状态。",
+      "collection_status": "collected",
+      "quality_status": "accepted",
+      "quality_reason": "真实解码、格式和尺寸通过",
+      "page_role": "search_results",
+      "interaction_stage": "after_submission",
+      "render_state": "loaded",
+      "login_state": "unknown",
+      "review_reason_codes": [
+        "product_identity",
+        "target_page",
+        "interaction_stage",
+        "render_state",
+        "surface",
+        "completeness",
+        "asset_kind",
+        "visual_quality",
+        "source_context"
+      ],
+      "observed_structure": [],
+      "observed_patterns": [],
+      "notes": "采集于2026-10-29；采集登记时间不代表App拍摄时间。",
+      "failure_reason": "",
+      "capture_id": "cap-cn-303979190798404008",
+      "source_attempt_id": "uinotes-results",
+      "source_candidate_id": "cn-303979190798404008",
+      "source_entry_url": "https://uinotes.com/pin?functions=66",
+      "source_detail_url": "https://uinotes.com/pin/303979190798404008",
+      "requested_url": "https://uinotes.com/pin/303979190798404008",
+      "final_url": "https://uinotes.com/pin/303979190798404008",
+      "width": 1170,
+      "height": 2532,
+      "decode_format": "WEBP",
+      "content_sha256": "2ce9a54057d310f4f694a89d46368bfcad498b9ca19a933af3a9d417536efe7f",
+      "app_version": "v7.2",
+      "version_date": "2022-09"
+    },
+    {
+      "id": "mat-cap-spotify-discovery",
+      "product_name": "Spotify",
+      "page_name": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "region": "海外",
+      "product_type": "音乐与播客",
+      "platform": "iOS",
+      "target_surface": "mobile_app",
+      "target_surface_match": "matched",
+      "image_path": "assets/64fec8dd01623364.png",
+      "source_type": "public_web",
+      "source_provider": "Business Insider",
+      "source_asset_url": "https://i.insider.com/5e5402bdfee23d146f6707c9",
+      "source_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+      "captured_at": "2026-10-29T12:46:30.907393+00:00",
+      "collection_method": "web_candidate",
+      "provenance": "online",
+      "semantic_status": "accepted",
+      "semantic_reason": "Spotify教程身份与底部导航可确认；Search标题、未输入搜索框、Your top genres与Browse all类型卡片已加载，完整iPhone单屏，无登录阻断。历史原图清晰。 来源认证与截图App登录状态分开；图内无法确定目标App账号状态。",
+      "collection_status": "collected",
+      "quality_status": "accepted",
+      "quality_reason": "真实解码、格式和尺寸通过",
+      "page_role": "search_discovery",
+      "interaction_stage": "before_action",
+      "render_state": "loaded",
+      "login_state": "unknown",
+      "review_reason_codes": [
+        "product_identity",
+        "target_page",
+        "interaction_stage",
+        "render_state",
+        "surface",
+        "completeness",
+        "asset_kind",
+        "visual_quality",
+        "source_context"
+      ],
+      "observed_structure": [],
+      "observed_patterns": [],
+      "notes": "采集于2026-10-29；采集登记时间不代表App拍摄时间。 从公开文章导入原始图片，非本机现场App截图；修正Stage3C通用导入默认browser_screenshot标签。",
+      "failure_reason": "",
+      "capture_id": "cap-spotify-discovery",
+      "source_attempt_id": "spotify-public",
+      "source_candidate_id": "spotify-discovery",
+      "source_entry_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+      "source_detail_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+      "requested_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+      "final_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+      "width": 750,
+      "height": 1334,
+      "decode_format": "PNG",
+      "content_sha256": "c93c992b4c8b96caf4fe2ff1a43f26886cdf1d221e7d817b853ec34477d5ae7c",
+      "app_version": "版本未披露",
+      "version_date": "2020（公开教程历史截图）"
+    },
+    {
+      "id": "mat-cap-spotify-mixed-results",
+      "product_name": "Spotify",
+      "page_name": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "region": "海外",
+      "product_type": "音乐与播客",
+      "platform": "iOS",
+      "target_surface": "mobile_app",
+      "target_surface_match": "matched",
+      "image_path": "assets/54736e3cacf20d9d.png",
+      "source_type": "public_web",
+      "source_provider": "Business Insider",
+      "source_asset_url": "https://i.insider.com/5e540301fee23d15217c0e29",
+      "source_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+      "captured_at": "2026-10-29T12:46:30.907393+00:00",
+      "collection_method": "web_candidate",
+      "provenance": "online",
+      "semantic_status": "accepted",
+      "semantic_reason": "Spotify教程与底部播放器确认身份；cleaning查询下可见带类型副标题的结果及See all类别入口，结果已加载、键盘收起；为滚动下段，仍是完整iPhone视口，非加载或联想态，文字清楚。 来源认证与截图App登录状态分开；图内无法确定目标App账号状态。",
+      "collection_status": "collected",
+      "quality_status": "accepted",
+      "quality_reason": "真实解码、格式和尺寸通过",
+      "page_role": "search_results",
+      "interaction_stage": "after_submission",
+      "render_state": "loaded",
+      "login_state": "unknown",
+      "review_reason_codes": [
+        "product_identity",
+        "target_page",
+        "interaction_stage",
+        "render_state",
+        "surface",
+        "completeness",
+        "asset_kind",
+        "visual_quality",
+        "source_context"
+      ],
+      "observed_structure": [],
+      "observed_patterns": [],
+      "notes": "采集于2026-10-29；采集登记时间不代表App拍摄时间。 从公开文章导入原始图片，非本机现场App截图；修正Stage3C通用导入默认browser_screenshot标签。",
+      "failure_reason": "",
+      "capture_id": "cap-spotify-mixed-results",
+      "source_attempt_id": "spotify-public",
+      "source_candidate_id": "spotify-mixed-results",
+      "source_entry_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+      "source_detail_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+      "requested_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+      "final_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+      "width": 750,
+      "height": 1334,
+      "decode_format": "PNG",
+      "content_sha256": "3679b8d2287e3fbac705edb3f1851b198f002ab777a30e5a0cb49ae15a3710b4",
+      "app_version": "版本未披露",
+      "version_date": "2020（公开教程历史截图）"
+    },
+    {
+      "id": "mat-cap-spotify-playlist-results",
+      "product_name": "Spotify",
+      "page_name": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "region": "海外",
+      "product_type": "音乐与播客",
+      "platform": "iOS",
+      "target_surface": "mobile_app",
+      "target_surface_match": "matched",
+      "image_path": "assets/e693b68e0dc537bc.png",
+      "source_type": "public_web",
+      "source_provider": "Business Insider",
+      "source_asset_url": "https://i.insider.com/5e540354fee23d161c52dd37",
+      "source_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+      "captured_at": "2026-10-29T12:46:30.907393+00:00",
+      "collection_method": "web_candidate",
+      "provenance": "online",
+      "semantic_status": "accepted",
+      "semantic_reason": "Spotify教程确认身份；标题为cleaning in Playlists，四个歌单封面和名称已加载，底部播放器与导航完整；属于结果的歌单子页，完整清晰iPhone单屏。 来源认证与截图App登录状态分开；图内无法确定目标App账号状态。",
+      "collection_status": "collected",
+      "quality_status": "accepted",
+      "quality_reason": "真实解码、格式和尺寸通过",
+      "page_role": "search_results",
+      "interaction_stage": "after_submission",
+      "render_state": "loaded",
+      "login_state": "unknown",
+      "review_reason_codes": [
+        "product_identity",
+        "target_page",
+        "interaction_stage",
+        "render_state",
+        "surface",
+        "completeness",
+        "asset_kind",
+        "visual_quality",
+        "source_context"
+      ],
+      "observed_structure": [],
+      "observed_patterns": [],
+      "notes": "采集于2026-10-29；采集登记时间不代表App拍摄时间。 从公开文章导入原始图片，非本机现场App截图；修正Stage3C通用导入默认browser_screenshot标签。",
+      "failure_reason": "",
+      "capture_id": "cap-spotify-playlist-results",
+      "source_attempt_id": "spotify-public",
+      "source_candidate_id": "spotify-playlist-results",
+      "source_entry_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+      "source_detail_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+      "requested_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+      "final_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+      "width": 750,
+      "height": 1334,
+      "decode_format": "PNG",
+      "content_sha256": "1aa1d637b811f2f9a293db6f649231d63a264ca5d5f53db3e571371b3dceede0",
+      "app_version": "版本未披露",
+      "version_date": "2020（公开教程历史截图）"
+    },
+    {
+      "id": "mat-cap-pinterest-discovery",
+      "product_name": "Pinterest",
+      "page_name": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "region": "海外",
+      "product_type": "视觉发现",
+      "platform": "iOS",
+      "target_surface": "mobile_app",
+      "target_surface_match": "matched",
+      "image_path": "assets/b629fc776bff2f1b.webp",
+      "source_type": "public_web",
+      "source_provider": "Pinterest 官方",
+      "source_asset_url": "https://images.ctfassets.net/h67z7i6sbjau/7DNB4wTqDvxiVPMRLsgwll/1ed87e7a7ecf7f2ddbffc6f65ae82f71/2x_ptBR_search.png?fm=webp&q=85",
+      "source_url": "https://business.pinterest.com/pt-br/how-to-make-pins/",
+      "captured_at": "2026-10-29T12:46:30.907393+00:00",
+      "collection_method": "web_candidate",
+      "provenance": "online",
+      "semantic_status": "accepted",
+      "semantic_reason": "Pinterest官方Pesquisa章节确认产品与搜索角色；空搜索框带相机入口，主题轮播与推荐专题已加载，底部导航和状态栏齐全；官方完整iPhone页面示例而非现场操作截图，透明外边不影响UI阅读，版本日期未披露。 来源认证与截图App登录状态分开；图内无法确定目标App账号状态。",
+      "collection_status": "collected",
+      "quality_status": "accepted",
+      "quality_reason": "真实解码、格式和尺寸通过",
+      "page_role": "search_discovery",
+      "interaction_stage": "before_action",
+      "render_state": "loaded",
+      "login_state": "unknown",
+      "review_reason_codes": [
+        "product_identity",
+        "target_page",
+        "interaction_stage",
+        "render_state",
+        "surface",
+        "completeness",
+        "asset_kind",
+        "visual_quality",
+        "source_context"
+      ],
+      "observed_structure": [],
+      "observed_patterns": [],
+      "notes": "采集于2026-10-29；采集登记时间不代表App拍摄时间。 从公开文章导入原始图片，非本机现场App截图；修正Stage3C通用导入默认browser_screenshot标签。 官方葡语页面示例，保留透明外边与原图全部UI。",
+      "failure_reason": "",
+      "capture_id": "cap-pinterest-discovery",
+      "source_attempt_id": "pinterest-public",
+      "source_candidate_id": "pinterest-discovery",
+      "source_entry_url": "https://business.pinterest.com/pt-br/how-to-make-pins/",
+      "source_detail_url": "https://business.pinterest.com/pt-br/how-to-make-pins/",
+      "requested_url": "https://business.pinterest.com/pt-br/how-to-make-pins/",
+      "final_url": "https://business.pinterest.com/pt-br/how-to-make-pins/",
+      "width": 784,
+      "height": 1081,
+      "decode_format": "WEBP",
+      "content_sha256": "058b997db2204b59fe5c1d28b036b8a4eda0e82a91799beeed142a27a68a01eb",
+      "display_caveats": [
+        "官方页面示例",
+        "版本日期未披露"
+      ]
+    }
+  ],
+  "classification": {
+    "classification_status": "ready",
+    "classification_dimension": "搜索阶段与页面承担的查找任务",
+    "classification_reason": "先隔离输入前与已加载结果，再按可见查找方式归组；地区保留为卡片标签，不把同一App的重复页视为独立产品。",
+    "groups": [
+      {
+        "id": "discovery-text",
+        "name": "搜索发现 · 热词与榜单",
+        "reason": "搜索框尚未提交，主体用文字推荐或榜单给出搜索方向。",
+        "material_ids": [
+          "mat-cap-cn-040111883183137917",
+          "mat-cap-cn-239599899659689297",
+          "mat-cap-cn-325011932937479043"
+        ],
+        "asset_ids": [
+          "mat-cap-cn-040111883183137917",
+          "mat-cap-cn-239599899659689297",
+          "mat-cap-cn-325011932937479043"
+        ],
+        "audit": {
+          "inclusion_criteria": "搜索框尚未提交，主体用文字推荐或榜单给出搜索方向。",
+          "shared_mechanism": "以可点词条和排序内容作为无查询时的起点。",
+          "adjacent_difference": "与视觉主题组相比依赖短词和名次；与结果组相比没有已提交查询。",
+          "member_reasons": [
+            {
+              "material_id": "mat-cap-cn-040111883183137917",
+              "reason": "热词之后接作品榜，把不知道搜什么的用户引向具体书名。 路径与状态见逐图审核。"
+            },
+            {
+              "material_id": "mat-cap-cn-239599899659689297",
+              "reason": "历史、推荐问题和热榜分层摆放，可比较三种查找起点。 路径与状态见逐图审核。"
+            },
+            {
+              "material_id": "mat-cap-cn-325011932937479043",
+              "reason": "车型词条与销量榜并列，搜索入口也承担选车浏览。 路径与状态见逐图审核。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "discovery-file",
+        "name": "搜索发现 · 文件与最近操作",
+        "reason": "输入前以文件类型和最近操作作为范围入口。",
+        "material_ids": [
+          "mat-cap-cn-000639345333241040"
+        ],
+        "asset_ids": [
+          "mat-cap-cn-000639345333241040"
+        ],
+        "audit": {
+          "inclusion_criteria": "输入前以文件类型和最近操作作为范围入口。",
+          "shared_mechanism": "从文件属性与用户记忆切入查找。",
+          "adjacent_difference": "侧重找已知文件，不是热榜或兴趣内容发现。",
+          "member_reasons": [
+            {
+              "material_id": "mat-cap-cn-000639345333241040",
+              "reason": "用“最近做过什么”和文件类型缩小范围，适合找已知文件。 路径与状态见逐图审核。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "discovery-visual",
+        "name": "搜索发现 · 类型与视觉主题",
+        "reason": "输入前以大面积封面或专题图给出探索方向。",
+        "material_ids": [
+          "mat-cap-spotify-discovery",
+          "mat-cap-pinterest-discovery"
+        ],
+        "asset_ids": [
+          "mat-cap-spotify-discovery",
+          "mat-cap-pinterest-discovery"
+        ],
+        "audit": {
+          "inclusion_criteria": "输入前以大面积封面或专题图给出探索方向。",
+          "shared_mechanism": "把可浏览分类和主题内容放在搜索框下。",
+          "adjacent_difference": "区别于文字榜单，也不包含已提交查询的结果。",
+          "member_reasons": [
+            {
+              "material_id": "mat-cap-spotify-discovery",
+              "reason": "常听类型与完整分类分区，可比较无需输入的音乐发现。 路径与状态见逐图审核。"
+            },
+            {
+              "material_id": "mat-cap-pinterest-discovery",
+              "reason": "搜索框下直接展示视觉主题，用图片帮助用户形成搜索方向。 路径与状态见逐图审核。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "results-mixed",
+        "name": "搜索结果 · 综合与内容分类",
+        "reason": "可见查询与加载内容，并提供多类型切换或完整类别入口。",
+        "material_ids": [
+          "mat-cap-cn-566060765477449935",
+          "mat-cap-cn-303979190798404008",
+          "mat-cap-spotify-mixed-results"
+        ],
+        "asset_ids": [
+          "mat-cap-cn-566060765477449935",
+          "mat-cap-cn-303979190798404008",
+          "mat-cap-spotify-mixed-results"
+        ],
+        "audit": {
+          "inclusion_criteria": "可见查询与加载内容，并提供多类型切换或完整类别入口。",
+          "shared_mechanism": "先聚合多种匹配，再提供按内容类型深入的路径。",
+          "adjacent_difference": "与范围结果组不同，仍承担多个内容类别之间的分流；Spotify是下段。",
+          "member_reasons": [
+            {
+              "material_id": "mat-cap-cn-566060765477449935",
+              "reason": "内容类型、排序和筛选分层放置，结果卡突出命中词。 路径与状态见逐图审核。"
+            },
+            {
+              "material_id": "mat-cap-cn-303979190798404008",
+              "reason": "综合结果先给品牌与车型，再接资讯，兼顾找车和读内容。 路径与状态见逐图审核。"
+            },
+            {
+              "material_id": "mat-cap-spotify-mixed-results",
+              "reason": "综合结果下段用“See all”进入完整类别，保留歌曲播放条。 路径与状态见逐图审核。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "results-scoped",
+        "name": "搜索结果 · 限定范围与当前任务",
+        "reason": "结果已限定素材类型、歌单类型或单篇文档；搜索内容可直接承接当前任务。",
+        "material_ids": [
+          "mat-cap-cn-802166209579519510",
+          "mat-cap-cn-333660062646119993",
+          "mat-cap-spotify-playlist-results",
+          "mat-cap-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936"
+        ],
+        "asset_ids": [
+          "mat-cap-cn-802166209579519510",
+          "mat-cap-cn-333660062646119993",
+          "mat-cap-spotify-playlist-results",
+          "mat-cap-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936"
+        ],
+        "audit": {
+          "inclusion_criteria": "结果已限定素材类型、歌单类型或单篇文档；搜索内容可直接承接当前任务。",
+          "shared_mechanism": "在明确范围内用贴近任务的结果字段和动作继续操作。",
+          "adjacent_difference": "不将创作素材、歌单子页或文档内查找当作全站综合结果；只比较范围标识和内容呈现。",
+          "member_reasons": [
+            {
+              "material_id": "mat-cap-cn-802166209579519510",
+              "reason": "视频结果保留时长和已选素材，查找过程能接回创作任务。 路径与状态见逐图审核。"
+            },
+            {
+              "material_id": "mat-cap-cn-333660062646119993",
+              "reason": "图片结果去掉视频时长，保留同一套选中与添加动作。 路径与状态见逐图审核。"
+            },
+            {
+              "material_id": "mat-cap-spotify-playlist-results",
+              "reason": "进入歌单类别后以大封面网格展示结果，标题交代搜索范围。 路径与状态见逐图审核。"
+            },
+            {
+              "material_id": "mat-cap-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936",
+              "reason": "文档内查找用高亮片段、页码和总数帮助定位具体段落。 路径与状态见逐图审核。"
+            }
+          ]
+        }
+      }
+    ],
+    "material_labels": [
+      {
+        "material_id": "mat-cap-cn-040111883183137917",
+        "labels": {
+          "page_role": "search_discovery",
+          "path_stage": "search_input_before",
+          "interaction_stage": "input_before",
+          "render_state": "loaded_complete",
+          "login_state": "unknown",
+          "scope": "内容搜索",
+          "version_status": "historical_version"
+        }
+      },
+      {
+        "material_id": "mat-cap-cn-239599899659689297",
+        "labels": {
+          "page_role": "search_discovery",
+          "path_stage": "search_input_before",
+          "interaction_stage": "input_before",
+          "render_state": "loaded_complete",
+          "login_state": "unknown",
+          "scope": "内容搜索",
+          "version_status": "historical_version"
+        }
+      },
+      {
+        "material_id": "mat-cap-cn-325011932937479043",
+        "labels": {
+          "page_role": "search_discovery",
+          "path_stage": "search_input_before",
+          "interaction_stage": "input_before",
+          "render_state": "loaded_complete",
+          "login_state": "unknown",
+          "scope": "内容搜索",
+          "version_status": "historical_version"
+        }
+      },
+      {
+        "material_id": "mat-cap-cn-000639345333241040",
+        "labels": {
+          "page_role": "search_discovery",
+          "path_stage": "search_input_before",
+          "interaction_stage": "input_before",
+          "render_state": "loaded_complete",
+          "login_state": "unknown",
+          "scope": "内容搜索",
+          "version_status": "historical_version"
+        }
+      },
+      {
+        "material_id": "mat-cap-spotify-discovery",
+        "labels": {
+          "page_role": "search_discovery",
+          "path_stage": "search_input_before",
+          "interaction_stage": "input_before",
+          "render_state": "loaded_complete",
+          "login_state": "unknown",
+          "scope": "内容搜索",
+          "version_status": "historical_version"
+        }
+      },
+      {
+        "material_id": "mat-cap-pinterest-discovery",
+        "labels": {
+          "page_role": "search_discovery",
+          "path_stage": "search_input_before",
+          "interaction_stage": "input_before",
+          "render_state": "loaded_complete",
+          "login_state": "unknown",
+          "scope": "内容搜索",
+          "version_status": "version_unverified"
+        }
+      },
+      {
+        "material_id": "mat-cap-cn-566060765477449935",
+        "labels": {
+          "page_role": "search_results",
+          "path_stage": "search_results",
+          "interaction_stage": "submitted_loaded",
+          "render_state": "loaded_complete",
+          "login_state": "unknown",
+          "scope": "内容搜索",
+          "version_status": "historical_version"
+        }
+      },
+      {
+        "material_id": "mat-cap-cn-303979190798404008",
+        "labels": {
+          "page_role": "search_results",
+          "path_stage": "search_results",
+          "interaction_stage": "submitted_loaded",
+          "render_state": "loaded_complete",
+          "login_state": "unknown",
+          "scope": "内容搜索",
+          "version_status": "historical_version"
+        }
+      },
+      {
+        "material_id": "mat-cap-spotify-mixed-results",
+        "labels": {
+          "page_role": "search_results",
+          "path_stage": "search_results_scrolled_lower",
+          "interaction_stage": "submitted_loaded",
+          "render_state": "loaded_complete",
+          "login_state": "unknown",
+          "scope": "内容搜索",
+          "version_status": "historical_version"
+        }
+      },
+      {
+        "material_id": "mat-cap-cn-802166209579519510",
+        "labels": {
+          "page_role": "search_results",
+          "path_stage": "creation_asset_tab_results",
+          "interaction_stage": "submitted_loaded",
+          "render_state": "loaded_complete",
+          "login_state": "unknown",
+          "scope": "创作素材",
+          "version_status": "historical_version"
+        }
+      },
+      {
+        "material_id": "mat-cap-cn-333660062646119993",
+        "labels": {
+          "page_role": "search_results",
+          "path_stage": "creation_asset_tab_results",
+          "interaction_stage": "submitted_loaded",
+          "render_state": "loaded_complete",
+          "login_state": "unknown",
+          "scope": "创作素材",
+          "version_status": "historical_version"
+        }
+      },
+      {
+        "material_id": "mat-cap-spotify-playlist-results",
+        "labels": {
+          "page_role": "search_results",
+          "path_stage": "playlist_tab_results",
+          "interaction_stage": "submitted_loaded",
+          "render_state": "loaded_complete",
+          "login_state": "unknown",
+          "scope": "内容搜索",
+          "version_status": "historical_version"
+        }
+      },
+      {
+        "material_id": "mat-cap-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936",
+        "labels": {
+          "page_role": "search_results",
+          "path_stage": "document_search_sheet",
+          "interaction_stage": "submitted_loaded",
+          "render_state": "loaded_complete",
+          "login_state": "unknown",
+          "scope": "单篇文档",
+          "version_status": "version_unverified"
+        }
+      }
+    ],
+    "schema_version": 2,
+    "comparison_basis": {
+      "primary_dimension": "搜索阶段与查找任务",
+      "rationale": "宽泛截图收集按阶段浏览，再比较同阶段中搜索范围、内容字段和下一步动作。",
+      "scope": "只包含已审核完整iOS单屏；创作素材、歌单和文档内查找明确保留子页边界。"
+    }
+  },
+  "fallback_requests": [
+    {
+      "product_name": "百度知道",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "status": "resolved",
+      "reason": "已有有效素材",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "起点读书",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "status": "resolved",
+      "reason": "已有有效素材",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "不背单词",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "创作猫",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "status": "resolved",
+      "reason": "已有有效素材",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "懂车帝",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "status": "resolved",
+      "reason": "已有有效素材",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "阿里云盘",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "status": "resolved",
+      "reason": "已有有效素材",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "马蜂窝",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "盯潮",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "LinkedIn",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Dropbox",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "status": "resolved",
+      "reason": "已有有效素材",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Neuecast",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Spotify",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "status": "resolved",
+      "reason": "已有有效素材",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Pinterest",
+      "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+      "status": "resolved",
+      "reason": "已有有效素材",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    }
+  ],
+  "evidence_statistics": {
+    "sources": {
+      "attempted": 12,
+      "access_status": {
+        "accessible": 4,
+        "blocked": 1,
+        "empty": 0,
+        "error": 0,
+        "login_required": 5,
+        "paywall": 2,
+        "unknown": 0
+      },
+      "unknown_access": 12
+    },
+    "candidates": {
+      "accepted": 26,
+      "rejected": 12,
+      "not_reviewed": 20
+    },
+    "semantic_reviews": {
+      "accepted": 13,
+      "rejected": 13,
+      "not_reviewed": 0
+    },
+    "materials": {
+      "collected": 13,
+      "rejected": 13,
+      "pending": 0,
+      "needs_manual_capture": 0,
+      "unavailable": 0
+    },
+    "fallback": {
+      "resolved": 8,
+      "open": 5
+    },
+    "coverage": {
+      "planned_product_count": 13,
+      "products_with_collected_material": 8,
+      "products_without_collected_material": 5,
+      "pending_candidate_count": 20,
+      "source_access_boundary_count": 12
+    }
+  },
+  "coverage_boundary": {
+    "planned_product_count": 13,
+    "products_with_collected_material": 8,
+    "products_without_collected_material": 5,
+    "pending_candidate_count": 20,
+    "source_access_boundary_count": 12
+  },
+  "excluded_summary": {
+    "rejected": 13,
+    "pending": 0,
+    "unavailable": 0
+  },
+  "source_evidence": {
+    "source_attempts": [
+      {
+        "id": "mobbin",
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&filter=screenPatterns.Search",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "Search"
+          ]
+        },
+        "actual_query": "Search",
+        "search_mode": "screen_pattern",
+        "discovery_batch": 1,
+        "web_text_accessible": "unknown",
+        "browser_accessible": true,
+        "browser_interactive": false,
+        "content_available": false,
+        "access_status": "login_required",
+        "observed_scope": "搜索入口重定向到营销介绍页；未获得候选",
+        "attempt_status": "blocked",
+        "failure_reason": "已登记登录继续选择；当前能力以复查为准，未声明来源耗尽"
+      },
+      {
+        "id": "refero",
+        "source_type": "ui_database",
+        "source_provider": "Refero",
+        "entry_url": "https://refero.design/apps/search?query=Search",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": []
+        },
+        "actual_query": "Search",
+        "search_mode": "keyword",
+        "discovery_batch": 1,
+        "web_text_accessible": "unknown",
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": true,
+        "access_status": "paywall",
+        "observed_scope": "已识别登录；6个免费详情与完整原图可访问；9988个更多结果和 Other pages 仍需 Pro",
+        "attempt_status": "blocked",
+        "failure_reason": "登录已恢复免费单屏；更多候选仍受订阅限制"
+      },
+      {
+        "id": "uinotes",
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "entry_url": "https://uinotes.com/pin?functions=65",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "web_text_accessible": "unknown",
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": true,
+        "access_status": "login_required",
+        "observed_scope": "231 张中公开前 20 张；后续提示登录。起点读书 021 单屏详情、版本、完整原图可用",
+        "attempt_status": "blocked",
+        "failure_reason": "已登记登录继续选择；当前能力以复查为准，未声明来源耗尽"
+      },
+      {
+        "id": "pttrns",
+        "source_type": "ui_database",
+        "source_provider": "PTTRNS",
+        "entry_url": "https://app.pttrns.com/patterns",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": []
+        },
+        "actual_query": "Search（计划分类；未执行）",
+        "search_mode": "preflight",
+        "discovery_batch": 1,
+        "web_text_accessible": "unknown",
+        "browser_accessible": true,
+        "browser_interactive": false,
+        "content_available": false,
+        "access_status": "login_required",
+        "observed_scope": "入口重定向到介绍页，有免费账号注册和登录入口；未获得候选",
+        "attempt_status": "blocked",
+        "failure_reason": "已登记登录继续选择；当前能力以复查为准，未声明来源耗尽"
+      },
+      {
+        "id": "uinotes-results",
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "entry_url": "https://uinotes.com/pin?functions=66",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "web_text_accessible": "unknown",
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": true,
+        "access_status": "login_required",
+        "observed_scope": "共288条，公开前20条；未声明来源耗尽",
+        "attempt_status": "blocked",
+        "failure_reason": "公开批次用于结果页筛选，后续访问存在登录边界"
+      },
+      {
+        "id": "uinotes-keyword",
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "entry_url": "https://uinotes.com/search?wd=%E6%90%9C%E7%B4%A2&type=pin",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索",
+        "search_mode": "keyword_tag",
+        "discovery_batch": 1,
+        "web_text_accessible": "unknown",
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": true,
+        "access_status": "login_required",
+        "observed_scope": "标签搜图802条，公开前20条；多数与功能分类重复，新增项保存未审核",
+        "attempt_status": "blocked",
+        "failure_reason": "首个公开批次后需登录，未声明耗尽"
+      },
+      {
+        "id": "uinotes-ocr",
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "entry_url": "https://uinotes.com/search?wd=%E6%90%9C%E7%B4%A2&type=ocr",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索；另执行 Search 与 Spotify（均0条）",
+        "search_mode": "ocr",
+        "discovery_batch": 1,
+        "web_text_accessible": "unknown",
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": true,
+        "access_status": "accessible",
+        "observed_scope": "中文 OCR 显示15775条；未再审核新增项；搜索/标签模式已提供核心样本",
+        "attempt_status": "completed",
+        "failure_reason": ""
+      },
+      {
+        "id": "screensdesign",
+        "source_type": "ui_database",
+        "source_provider": "ScreensDesign",
+        "entry_url": "https://screensdesign.com/library",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "Search / Text inside Screens",
+        "search_mode": "site_search",
+        "discovery_batch": 1,
+        "web_text_accessible": "unknown",
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": false,
+        "access_status": "paywall",
+        "observed_scope": "仅初始预览，更多原图显示 Unlock Pro；未获得目标单屏",
+        "attempt_status": "blocked",
+        "failure_reason": "仅初始预览，更多原图显示 Unlock Pro；未获得目标单屏"
+      },
+      {
+        "id": "spotify-public",
+        "source_type": "public_web",
+        "source_provider": "Business Insider",
+        "entry_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "Spotify Search / Search playlists",
+        "search_mode": "public_article",
+        "discovery_batch": 1,
+        "web_text_accessible": "unknown",
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": true,
+        "access_status": "accessible",
+        "observed_scope": "公开教程中的3张 iPhone 完整单屏；历史约2020年，不代表当前版本",
+        "attempt_status": "completed",
+        "failure_reason": ""
+      },
+      {
+        "id": "pinterest-public",
+        "source_type": "public_web",
+        "source_provider": "Pinterest 官方",
+        "entry_url": "https://business.pinterest.com/pt-br/how-to-make-pins/",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "Pesquisa / Search",
+        "search_mode": "official_article",
+        "discovery_batch": 1,
+        "web_text_accessible": "unknown",
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": true,
+        "access_status": "accessible",
+        "observed_scope": "Pesquisa章节完整移动端页面示例；原图有透明外边，版本日期未披露",
+        "attempt_status": "completed",
+        "failure_reason": ""
+      },
+      {
+        "id": "pinterest-archive",
+        "source_type": "public_web",
+        "source_provider": "Pinterest Newsroom Archive",
+        "entry_url": "https://newsroom-archive.pinterest.com/en-gb/pinterest-search-just-got-smarter-0",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "Search Results / Filter Boards",
+        "search_mode": "official_archive",
+        "discovery_batch": 1,
+        "web_text_accessible": "unknown",
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": true,
+        "access_status": "accessible",
+        "observed_scope": "2015-06-16文章，结果示意图为3屏拼图且底部裁切，拒绝作为单屏",
+        "attempt_status": "completed",
+        "failure_reason": ""
+      },
+      {
+        "id": "pinterest-private",
+        "source_type": "public_web",
+        "source_provider": "Chikae Oh",
+        "entry_url": "https://chikaeoh.com/journal/pinterest-lens-search-tool",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "Pinterest Lens search",
+        "search_mode": "public_article",
+        "discovery_batch": 1,
+        "web_text_accessible": "unknown",
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": false,
+        "access_status": "blocked",
+        "observed_scope": "站点显示 Private Site，没有取得截图",
+        "attempt_status": "blocked",
+        "failure_reason": "站点显示 Private Site，没有取得截图"
+      }
+    ],
+    "candidates": [
+      {
+        "id": "cn-896601244427093351",
+        "source_attempt_id": "uinotes",
+        "product_name": "百度知道",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=65",
+        "source_detail_url": "https://uinotes.com/pin/896601244427093351",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/896601244427093351.webp?v1",
+        "candidate_rank": 1,
+        "candidate_status": "rejected",
+        "disposition_reason": "百度知道同一发现页键盘展开版本，已保留信息更多的收起版本。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "cn-239599899659689297",
+        "source_attempt_id": "uinotes",
+        "product_name": "百度知道",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=65",
+        "source_detail_url": "https://uinotes.com/pin/239599899659689297",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/239599899659689297.webp?v1",
+        "candidate_rank": 2,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "cn-040111883183137917",
+        "source_attempt_id": "uinotes",
+        "product_name": "起点读书",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=65",
+        "source_detail_url": "https://uinotes.com/pin/040111883183137917",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/040111883183137917.webp?v1",
+        "candidate_rank": 3,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "search_discovery",
+        "interaction_stage": "input_before",
+        "render_state": "loaded_complete",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "cn-070797724193380068",
+        "source_attempt_id": "uinotes",
+        "product_name": "起点读书",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=65",
+        "source_detail_url": "https://uinotes.com/pin/070797724193380068",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/070797724193380068.webp?v1",
+        "candidate_rank": 4,
+        "candidate_status": "rejected",
+        "disposition_reason": "同一起点发现页横向榜单切换，已保留首屏，避免重复。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "cn-558777772119088200",
+        "source_attempt_id": "uinotes",
+        "product_name": "起点读书",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=65",
+        "source_detail_url": "https://uinotes.com/pin/558777772119088200",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/558777772119088200.webp?v1",
+        "candidate_rank": 5,
+        "candidate_status": "rejected",
+        "disposition_reason": "同一起点发现页滚动下段，已保留首屏，不增加产品覆盖。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "cn-660893368424500194",
+        "source_attempt_id": "uinotes",
+        "product_name": "起点读书",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=65",
+        "source_detail_url": "https://uinotes.com/pin/660893368424500194",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/660893368424500194.webp?v1",
+        "candidate_rank": 6,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "cn-407681093921403060",
+        "source_attempt_id": "uinotes",
+        "product_name": "不背单词",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=65",
+        "source_detail_url": "https://uinotes.com/pin/407681093921403060",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/407681093921403060.webp?v1",
+        "candidate_rank": 7,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "cn-864635590650150934",
+        "source_attempt_id": "uinotes",
+        "product_name": "不背单词",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=65",
+        "source_detail_url": "https://uinotes.com/pin/864635590650150934",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/864635590650150934.webp?v1",
+        "candidate_rank": 8,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "cn-679003840476925098",
+        "source_attempt_id": "uinotes",
+        "product_name": "不背单词",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=65",
+        "source_detail_url": "https://uinotes.com/pin/679003840476925098",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/679003840476925098.webp?v1",
+        "candidate_rank": 9,
+        "candidate_status": "rejected",
+        "disposition_reason": "只有单个历史词条和键盘，信息量有限，保留其他完整发现案例。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "cn-365632558849972599",
+        "source_attempt_id": "uinotes",
+        "product_name": "创作猫",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=65",
+        "source_detail_url": "https://uinotes.com/pin/365632558849972599",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/365632558849972599.webp?v1",
+        "candidate_rank": 10,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "cn-345517574218498692",
+        "source_attempt_id": "uinotes",
+        "product_name": "创作猫",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=65",
+        "source_detail_url": "https://uinotes.com/pin/345517574218498692",
+        "source_asset_url": "",
+        "candidate_rank": 11,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开可见候选已登记；本轮按跨产品覆盖与基础页面优先停止，未继续审核；未声明来源耗尽。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "cn-503724770698415041",
+        "source_attempt_id": "uinotes",
+        "product_name": "创作猫",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=65",
+        "source_detail_url": "https://uinotes.com/pin/503724770698415041",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/503724770698415041.webp?v1",
+        "candidate_rank": 12,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "cn-336133501500443523",
+        "source_attempt_id": "uinotes",
+        "product_name": "懂车帝",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=65",
+        "source_detail_url": "https://uinotes.com/pin/336133501500443523",
+        "source_asset_url": "",
+        "candidate_rank": 13,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开可见候选已登记；本轮按跨产品覆盖与基础页面优先停止，未继续审核；未声明来源耗尽。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "cn-325011932937479043",
+        "source_attempt_id": "uinotes",
+        "product_name": "懂车帝",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=65",
+        "source_detail_url": "https://uinotes.com/pin/325011932937479043",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/325011932937479043.webp?v1",
+        "candidate_rank": 14,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "cn-618756952998347349",
+        "source_attempt_id": "uinotes",
+        "product_name": "懂车帝",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=65",
+        "source_detail_url": "https://uinotes.com/pin/618756952998347349",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/618756952998347349.webp?v1",
+        "candidate_rank": 15,
+        "candidate_status": "rejected",
+        "disposition_reason": "同一懂车帝发现页榜单切换，已保留销量首屏。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "cn-059638027910884440",
+        "source_attempt_id": "uinotes",
+        "product_name": "懂车帝",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=65",
+        "source_detail_url": "https://uinotes.com/pin/059638027910884440",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/059638027910884440.webp?v1",
+        "candidate_rank": 16,
+        "candidate_status": "rejected",
+        "disposition_reason": "同一懂车帝发现页榜单切换，已保留首屏。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "cn-801679485119445692",
+        "source_attempt_id": "uinotes",
+        "product_name": "懂车帝",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=65",
+        "source_detail_url": "https://uinotes.com/pin/801679485119445692",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/801679485119445692.webp?v1",
+        "candidate_rank": 17,
+        "candidate_status": "rejected",
+        "disposition_reason": "大众输入中的联想建议，不属于已加载结果。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "cn-000639345333241040",
+        "source_attempt_id": "uinotes",
+        "product_name": "阿里云盘",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=65",
+        "source_detail_url": "https://uinotes.com/pin/000639345333241040",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/000639345333241040.webp?v1",
+        "candidate_rank": 18,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "cn-173870001932023934",
+        "source_attempt_id": "uinotes",
+        "product_name": "马蜂窝",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=65",
+        "source_detail_url": "https://uinotes.com/pin/173870001932023934",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/173870001932023934.webp?v1",
+        "candidate_rank": 19,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "cn-096989313961765489",
+        "source_attempt_id": "uinotes",
+        "product_name": "盯潮",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=65",
+        "source_detail_url": "https://uinotes.com/pin/096989313961765489",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/096989313961765489.webp?v1",
+        "candidate_rank": 20,
+        "candidate_status": "rejected",
+        "disposition_reason": "仅一个热门词和大面积空白，信息量不足。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索页面",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "intl-2a9c4cd4-60a4-4992-a735-393fc147dd0d",
+        "source_attempt_id": "refero",
+        "product_name": "LinkedIn",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://refero.design/apps/search?query=Search",
+        "source_detail_url": "https://refero.design/screens/2a9c4cd4-60a4-4992-a735-393fc147dd0d?query=Search&source=search",
+        "source_asset_url": "https://images.refero.design/screenshots/9/mobile/cb499930-7828-4e16-98ad-23d603bc120d.jpg",
+        "candidate_rank": 1,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": []
+        },
+        "actual_query": "Search",
+        "search_mode": "keyword",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "Refero",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "intl-1a7f7204-6a14-4baa-97d6-2a1366236ce2",
+        "source_attempt_id": "refero",
+        "product_name": "LinkedIn",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://refero.design/apps/search?query=Search",
+        "source_detail_url": "https://refero.design/screens/1a7f7204-6a14-4baa-97d6-2a1366236ce2?query=Search&source=search",
+        "source_asset_url": "https://images.refero.design/screenshots/9/mobile/e18b0c5d-620e-4b5e-b064-b712ccbebcaf.jpg",
+        "candidate_rank": 2,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": []
+        },
+        "actual_query": "Search",
+        "search_mode": "keyword",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "Refero",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "intl-acc54740-cb39-4e3c-afa6-eaadee9d8bcc",
+        "source_attempt_id": "refero",
+        "product_name": "LinkedIn",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://refero.design/apps/search?query=Search",
+        "source_detail_url": "https://refero.design/screens/acc54740-cb39-4e3c-afa6-eaadee9d8bcc?query=Search&source=search",
+        "source_asset_url": "https://images.refero.design/screenshots/9/mobile/04faaf65-50a3-416c-b4cd-4af6b4090af2.jpg",
+        "candidate_rank": 3,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": []
+        },
+        "actual_query": "Search",
+        "search_mode": "keyword",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "Refero",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "intl-c3edaea2-cdc8-4d21-9033-8a9aea86fc82",
+        "source_attempt_id": "refero",
+        "product_name": "LinkedIn",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://refero.design/apps/search?query=Search",
+        "source_detail_url": "https://refero.design/screens/c3edaea2-cdc8-4d21-9033-8a9aea86fc82?query=Search&source=search",
+        "source_asset_url": "https://images.refero.design/screenshots/9/mobile/174cf188-43d5-4966-b3fe-8c2a664e2458.jpg",
+        "candidate_rank": 4,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": []
+        },
+        "actual_query": "Search",
+        "search_mode": "keyword",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "Refero",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "intl-ff202414-ca6b-4e81-8735-9cd7f6c47936",
+        "source_attempt_id": "refero",
+        "product_name": "Dropbox",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://refero.design/apps/search?query=Search",
+        "source_detail_url": "https://refero.design/screens/ff202414-ca6b-4e81-8735-9cd7f6c47936?query=Search&source=search",
+        "source_asset_url": "https://images.refero.design/screenshots/7/mobile/18055776-6ad8-4162-a8ff-a1e2cc443189.jpg",
+        "candidate_rank": 5,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": []
+        },
+        "actual_query": "Search",
+        "search_mode": "keyword",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "Refero",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "intl-614a5768-09ed-45ab-bf56-35d5be54d00e",
+        "source_attempt_id": "refero",
+        "product_name": "Neuecast",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://refero.design/apps/search?query=Search",
+        "source_detail_url": "https://refero.design/screens/614a5768-09ed-45ab-bf56-35d5be54d00e?query=Search&source=search",
+        "source_asset_url": "https://images.refero.design/screenshots/156/mobile/9c7a2b90-984d-4eaa-b02f-68e32a4dc1e1.jpg",
+        "candidate_rank": 6,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": []
+        },
+        "actual_query": "Search",
+        "search_mode": "keyword",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "Refero",
+        "target_surface": "mobile_app",
+        "browser_session_id": "codex-iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "cn-566060765477449935",
+        "source_attempt_id": "uinotes-results",
+        "product_name": "起点读书",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=66",
+        "source_detail_url": "https://uinotes.com/pin/566060765477449935",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/566060765477449935.webp?v1",
+        "candidate_rank": 1,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-620924775316229180",
+        "source_attempt_id": "uinotes-results",
+        "product_name": "起点读书",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=66",
+        "source_detail_url": "https://uinotes.com/pin/620924775316229180",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/620924775316229180.webp?v1",
+        "candidate_rank": 2,
+        "candidate_status": "rejected",
+        "disposition_reason": "推荐排序菜单展开，属于排序过程；本轮保留结果基础页。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-722379867171397876",
+        "source_attempt_id": "uinotes-results",
+        "product_name": "起点读书",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=66",
+        "source_detail_url": "https://uinotes.com/pin/722379867171397876",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/722379867171397876.webp?v1",
+        "candidate_rank": 3,
+        "candidate_status": "rejected",
+        "disposition_reason": "筛选面板等待确认，属于过程态；本轮保留结果基础页。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-886504874566301516",
+        "source_attempt_id": "uinotes-results",
+        "product_name": "起点读书",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=66",
+        "source_detail_url": "https://uinotes.com/pin/886504874566301516",
+        "source_asset_url": "",
+        "candidate_rank": 4,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开可见候选已登记；本轮按跨产品覆盖与基础页面优先停止，未继续审核；未声明来源耗尽。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-602963019525373909",
+        "source_attempt_id": "uinotes-results",
+        "product_name": "起点读书",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=66",
+        "source_detail_url": "https://uinotes.com/pin/602963019525373909",
+        "source_asset_url": "",
+        "candidate_rank": 5,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开可见候选已登记；本轮按跨产品覆盖与基础页面优先停止，未继续审核；未声明来源耗尽。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-927008468991186691",
+        "source_attempt_id": "uinotes-results",
+        "product_name": "起点读书",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=66",
+        "source_detail_url": "https://uinotes.com/pin/927008468991186691",
+        "source_asset_url": "",
+        "candidate_rank": 6,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开可见候选已登记；本轮按跨产品覆盖与基础页面优先停止，未继续审核；未声明来源耗尽。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-911556403358592761",
+        "source_attempt_id": "uinotes-results",
+        "product_name": "起点读书",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=66",
+        "source_detail_url": "https://uinotes.com/pin/911556403358592761",
+        "source_asset_url": "",
+        "candidate_rank": 7,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开可见候选已登记；本轮按跨产品覆盖与基础页面优先停止，未继续审核；未声明来源耗尽。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-164685357086419188",
+        "source_attempt_id": "uinotes-results",
+        "product_name": "不背单词",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=66",
+        "source_detail_url": "https://uinotes.com/pin/164685357086419188",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/164685357086419188.webp?v1",
+        "candidate_rank": 8,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-218514881892238167",
+        "source_attempt_id": "uinotes-results",
+        "product_name": "不背单词",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=66",
+        "source_detail_url": "https://uinotes.com/pin/218514881892238167",
+        "source_asset_url": "",
+        "candidate_rank": 9,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开可见候选已登记；本轮按跨产品覆盖与基础页面优先停止，未继续审核；未声明来源耗尽。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-006003032946050939",
+        "source_attempt_id": "uinotes-results",
+        "product_name": "不背单词",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=66",
+        "source_detail_url": "https://uinotes.com/pin/006003032946050939",
+        "source_asset_url": "",
+        "candidate_rank": 10,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开可见候选已登记；本轮按跨产品覆盖与基础页面优先停止，未继续审核；未声明来源耗尽。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-472720985875476213",
+        "source_attempt_id": "uinotes-results",
+        "product_name": "不背单词",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=66",
+        "source_detail_url": "https://uinotes.com/pin/472720985875476213",
+        "source_asset_url": "",
+        "candidate_rank": 11,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开可见候选已登记；本轮按跨产品覆盖与基础页面优先停止，未继续审核；未声明来源耗尽。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-545306120966496420",
+        "source_attempt_id": "uinotes-results",
+        "product_name": "不背单词",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=66",
+        "source_detail_url": "https://uinotes.com/pin/545306120966496420",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/545306120966496420.webp?v1",
+        "candidate_rank": 12,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-172603144622570819",
+        "source_attempt_id": "uinotes-results",
+        "product_name": "不背单词",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=66",
+        "source_detail_url": "https://uinotes.com/pin/172603144622570819",
+        "source_asset_url": "",
+        "candidate_rank": 13,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开可见候选已登记；本轮按跨产品覆盖与基础页面优先停止，未继续审核；未声明来源耗尽。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-802166209579519510",
+        "source_attempt_id": "uinotes-results",
+        "product_name": "创作猫",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=66",
+        "source_detail_url": "https://uinotes.com/pin/802166209579519510",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/802166209579519510.webp?v1",
+        "candidate_rank": 14,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-333660062646119993",
+        "source_attempt_id": "uinotes-results",
+        "product_name": "创作猫",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=66",
+        "source_detail_url": "https://uinotes.com/pin/333660062646119993",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/333660062646119993.webp?v1",
+        "candidate_rank": 15,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-243277820689350594",
+        "source_attempt_id": "uinotes-results",
+        "product_name": "懂车帝",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=66",
+        "source_detail_url": "https://uinotes.com/pin/243277820689350594",
+        "source_asset_url": "",
+        "candidate_rank": 16,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开可见候选已登记；本轮按跨产品覆盖与基础页面优先停止，未继续审核；未声明来源耗尽。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-606364694842186306",
+        "source_attempt_id": "uinotes-results",
+        "product_name": "懂车帝",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=66",
+        "source_detail_url": "https://uinotes.com/pin/606364694842186306",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/606364694842186306.webp?v1",
+        "candidate_rank": 17,
+        "candidate_status": "rejected",
+        "disposition_reason": "截图查询框缺少可见查询词，无法可靠确认其与结果的关系。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-303979190798404008",
+        "source_attempt_id": "uinotes-results",
+        "product_name": "懂车帝",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=66",
+        "source_detail_url": "https://uinotes.com/pin/303979190798404008",
+        "source_asset_url": "https://uinotes-img.oss-cn-shanghai.aliyuncs.com/image/origin-webp/303979190798404008.webp?v1",
+        "candidate_rank": 18,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-592857706195800748",
+        "source_attempt_id": "uinotes-results",
+        "product_name": "懂车帝",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=66",
+        "source_detail_url": "https://uinotes.com/pin/592857706195800748",
+        "source_asset_url": "",
+        "candidate_rank": 19,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开可见候选已登记；本轮按跨产品覆盖与基础页面优先停止，未继续审核；未声明来源耗尽。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-273953378232342243",
+        "source_attempt_id": "uinotes-results",
+        "product_name": "懂车帝",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/pin?functions=66",
+        "source_detail_url": "https://uinotes.com/pin/273953378232342243",
+        "source_asset_url": "",
+        "candidate_rank": 20,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开可见候选已登记；本轮按跨产品覆盖与基础页面优先停止，未继续审核；未声明来源耗尽。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索结果",
+        "search_mode": "function_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-277880937525107226",
+        "source_attempt_id": "uinotes-keyword",
+        "product_name": "起点读书",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/search?wd=%E6%90%9C%E7%B4%A2&type=pin",
+        "source_detail_url": "https://uinotes.com/pin/277880937525107226",
+        "source_asset_url": "",
+        "candidate_rank": 1,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开可见候选已登记；本轮按跨产品覆盖与基础页面优先停止，未继续审核；未声明来源耗尽。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索",
+        "search_mode": "keyword_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-286979416545126856",
+        "source_attempt_id": "uinotes-keyword",
+        "product_name": "起点读书",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/search?wd=%E6%90%9C%E7%B4%A2&type=pin",
+        "source_detail_url": "https://uinotes.com/pin/286979416545126856",
+        "source_asset_url": "",
+        "candidate_rank": 2,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开可见候选已登记；本轮按跨产品覆盖与基础页面优先停止，未继续审核；未声明来源耗尽。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索",
+        "search_mode": "keyword_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-217937031100919000",
+        "source_attempt_id": "uinotes-keyword",
+        "product_name": "起点读书",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/search?wd=%E6%90%9C%E7%B4%A2&type=pin",
+        "source_detail_url": "https://uinotes.com/pin/217937031100919000",
+        "source_asset_url": "",
+        "candidate_rank": 3,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开可见候选已登记；本轮按跨产品覆盖与基础页面优先停止，未继续审核；未声明来源耗尽。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索",
+        "search_mode": "keyword_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-638173469456985705",
+        "source_attempt_id": "uinotes-keyword",
+        "product_name": "起点读书",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/search?wd=%E6%90%9C%E7%B4%A2&type=pin",
+        "source_detail_url": "https://uinotes.com/pin/638173469456985705",
+        "source_asset_url": "",
+        "candidate_rank": 4,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开可见候选已登记；本轮按跨产品覆盖与基础页面优先停止，未继续审核；未声明来源耗尽。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索",
+        "search_mode": "keyword_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-166065005008261008",
+        "source_attempt_id": "uinotes-keyword",
+        "product_name": "起点读书",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/search?wd=%E6%90%9C%E7%B4%A2&type=pin",
+        "source_detail_url": "https://uinotes.com/pin/166065005008261008",
+        "source_asset_url": "",
+        "candidate_rank": 5,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开可见候选已登记；本轮按跨产品覆盖与基础页面优先停止，未继续审核；未声明来源耗尽。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索",
+        "search_mode": "keyword_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-227710266307057877",
+        "source_attempt_id": "uinotes-keyword",
+        "product_name": "起点读书",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/search?wd=%E6%90%9C%E7%B4%A2&type=pin",
+        "source_detail_url": "https://uinotes.com/pin/227710266307057877",
+        "source_asset_url": "",
+        "candidate_rank": 6,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开可见候选已登记；本轮按跨产品覆盖与基础页面优先停止，未继续审核；未声明来源耗尽。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索",
+        "search_mode": "keyword_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cn-229351385017061255",
+        "source_attempt_id": "uinotes-keyword",
+        "product_name": "起点读书",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_entry_url": "https://uinotes.com/search?wd=%E6%90%9C%E7%B4%A2&type=pin",
+        "source_detail_url": "https://uinotes.com/pin/229351385017061255",
+        "source_asset_url": "",
+        "candidate_rank": 7,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开可见候选已登记；本轮按跨产品覆盖与基础页面优先停止，未继续审核；未声明来源耗尽。",
+        "page_role": "unknown",
+        "interaction_stage": "unknown",
+        "render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "搜索",
+        "search_mode": "keyword_tag",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "UI Notes",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "spotify-discovery",
+        "product_name": "Spotify",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_attempt_id": "spotify-public",
+        "source_entry_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+        "source_detail_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+        "source_asset_url": "https://i.insider.com/5e5402bdfee23d146f6707c9",
+        "candidate_rank": 1,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "Spotify Search / Search playlists",
+        "search_mode": "public_article",
+        "discovery_batch": 1,
+        "source_type": "public_web",
+        "source_provider": "Business Insider",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "spotify-mixed-results",
+        "product_name": "Spotify",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_attempt_id": "spotify-public",
+        "source_entry_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+        "source_detail_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+        "source_asset_url": "https://i.insider.com/5e540301fee23d15217c0e29",
+        "candidate_rank": 2,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "Spotify Search / Search playlists",
+        "search_mode": "public_article",
+        "discovery_batch": 1,
+        "source_type": "public_web",
+        "source_provider": "Business Insider",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "spotify-playlist-results",
+        "product_name": "Spotify",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_attempt_id": "spotify-public",
+        "source_entry_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+        "source_detail_url": "https://www.businessinsider.com/reference/how-to-search-playlists-on-spotify",
+        "source_asset_url": "https://i.insider.com/5e540354fee23d161c52dd37",
+        "candidate_rank": 3,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "Spotify Search / Search playlists",
+        "search_mode": "public_article",
+        "discovery_batch": 1,
+        "source_type": "public_web",
+        "source_provider": "Business Insider",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "pinterest-discovery",
+        "product_name": "Pinterest",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_attempt_id": "pinterest-public",
+        "source_entry_url": "https://business.pinterest.com/pt-br/how-to-make-pins/",
+        "source_detail_url": "https://business.pinterest.com/pt-br/how-to-make-pins/",
+        "source_asset_url": "https://images.ctfassets.net/h67z7i6sbjau/7DNB4wTqDvxiVPMRLsgwll/1ed87e7a7ecf7f2ddbffc6f65ae82f71/2x_ptBR_search.png?fm=webp&q=85",
+        "candidate_rank": 4,
+        "candidate_status": "accepted",
+        "disposition_reason": "原图已取得，进入独立语义审核；候选接受不代表最终纳入。",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "Pesquisa / Search",
+        "search_mode": "official_article",
+        "discovery_batch": 1,
+        "source_type": "public_web",
+        "source_provider": "Pinterest 官方",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "pinterest-results",
+        "product_name": "Pinterest",
+        "target_page": "搜索页（搜索发现与已加载搜索结果，分组呈现）",
+        "source_attempt_id": "pinterest-archive",
+        "source_entry_url": "https://newsroom-archive.pinterest.com/en-gb/pinterest-search-just-got-smarter-0",
+        "source_detail_url": "https://newsroom-archive.pinterest.com/en-gb/pinterest-search-just-got-smarter-0",
+        "source_asset_url": "https://newsroom-archive.pinterest.com/static/images/filter-boards-en_0.jpg",
+        "candidate_rank": 5,
+        "candidate_status": "rejected",
+        "disposition_reason": "官方3屏拼图且画面底部被裁切，不能作为完整单屏。",
+        "query_mapping": {
+          "raw_page_intent": "搜索",
+          "mapped_terms": [
+            "Search",
+            "Search Home",
+            "Explore",
+            "Discover",
+            "Search Results"
+          ],
+          "source_taxonomy_terms": [
+            "搜索页面",
+            "搜索入口",
+            "搜索结果"
+          ]
+        },
+        "actual_query": "Search Results / Filter Boards",
+        "search_mode": "official_archive",
+        "discovery_batch": 1,
+        "source_type": "public_web",
+        "source_provider": "Pinterest Newsroom Archive",
+        "target_surface": "mobile_app"
+      }
+    ],
+    "candidate_pool": [
+      "cn-239599899659689297",
+      "cn-040111883183137917",
+      "cn-660893368424500194",
+      "cn-407681093921403060",
+      "cn-864635590650150934",
+      "cn-365632558849972599",
+      "cn-503724770698415041",
+      "cn-325011932937479043",
+      "cn-000639345333241040",
+      "cn-173870001932023934",
+      "intl-2a9c4cd4-60a4-4992-a735-393fc147dd0d",
+      "intl-1a7f7204-6a14-4baa-97d6-2a1366236ce2",
+      "intl-acc54740-cb39-4e3c-afa6-eaadee9d8bcc",
+      "intl-c3edaea2-cdc8-4d21-9033-8a9aea86fc82",
+      "intl-ff202414-ca6b-4e81-8735-9cd7f6c47936",
+      "intl-614a5768-09ed-45ab-bf56-35d5be54d00e",
+      "cn-566060765477449935",
+      "cn-164685357086419188",
+      "cn-545306120966496420",
+      "cn-802166209579519510",
+      "cn-333660062646119993",
+      "cn-303979190798404008",
+      "spotify-discovery",
+      "spotify-mixed-results",
+      "spotify-playlist-results",
+      "pinterest-discovery"
+    ],
+    "candidate_limit": {
+      "max": 50,
+      "unit": "candidate_records",
+      "applies_to": "candidate_pool",
+      "ordering_basis": "页面匹配、国内外、查询阶段、完整单屏、跨产品覆盖；未因容量停止。已审核基础模式，继续的新价值受订阅与历史版本限制。",
+      "truncated_candidate_ids": [
+        "cn-345517574218498692",
+        "cn-336133501500443523",
+        "cn-886504874566301516",
+        "cn-602963019525373909",
+        "cn-927008468991186691",
+        "cn-911556403358592761",
+        "cn-218514881892238167",
+        "cn-006003032946050939",
+        "cn-472720985875476213",
+        "cn-172603144622570819",
+        "cn-243277820689350594",
+        "cn-592857706195800748",
+        "cn-273953378232342243",
+        "cn-277880937525107226",
+        "cn-286979416545126856",
+        "cn-217937031100919000",
+        "cn-638173469456985705",
+        "cn-166065005008261008",
+        "cn-227710266307057877",
+        "cn-229351385017061255"
+      ]
+    },
+    "access_preparation": {
+      "schema_version": 1,
+      "id": "preflight-app-search-20261029",
+      "research_scope": "国内外移动App搜索页面截图",
+      "started_at": "2026-10-29T12:04:00+00:00",
+      "completed_at": "2026-10-29T12:46:30.907393+00:00",
+      "relevant_source_attempt_ids": [
+        "mobbin",
+        "refero",
+        "uinotes",
+        "pttrns"
+      ],
+      "checks": [
+        {
+          "id": "check-mobbin",
+          "source_attempt_id": "mobbin",
+          "phase": "preflight",
+          "checked_at": "2026-10-29T12:14:07.325001+00:00",
+          "browser_session_id": "codex-iab-3",
+          "browser_session_kind": "agent_browser",
+          "browser_tab_id": "1",
+          "page_open": true,
+          "search_usable": false,
+          "filter_usable": false,
+          "detail_usable": false,
+          "original_asset_usable": false,
+          "pagination_usable": false,
+          "authentication_state": "anonymous",
+          "access_barrier": "login_required",
+          "visible_scope": "搜索入口重定向到营销介绍页；未获得候选",
+          "coverage_impact": "material",
+          "notes": "同会话真实浏览器观察；无凭据保存。UI Notes 和 PTTRNS 是随后补充的预检；本批受限来源统一待选择。"
+        },
+        {
+          "id": "check-refero",
+          "source_attempt_id": "refero",
+          "phase": "preflight",
+          "checked_at": "2026-10-29T12:14:07.325001+00:00",
+          "browser_session_id": "codex-iab-3",
+          "browser_session_kind": "agent_browser",
+          "browser_tab_id": "2",
+          "page_open": true,
+          "search_usable": true,
+          "filter_usable": false,
+          "detail_usable": false,
+          "original_asset_usable": false,
+          "pagination_usable": false,
+          "authentication_state": "anonymous",
+          "access_barrier": "login_required",
+          "visible_scope": "6 条缩略图结果，显示另有 9,988 个隐藏结果；点击 LinkedIn 单屏触发登录弹窗",
+          "coverage_impact": "material",
+          "notes": "同会话真实浏览器观察；无凭据保存。UI Notes 和 PTTRNS 是随后补充的预检；本批受限来源统一待选择。"
+        },
+        {
+          "id": "check-uinotes",
+          "source_attempt_id": "uinotes",
+          "phase": "preflight",
+          "checked_at": "2026-10-29T12:14:07.325001+00:00",
+          "browser_session_id": "codex-iab-3",
+          "browser_session_kind": "agent_browser",
+          "browser_tab_id": "3",
+          "page_open": true,
+          "search_usable": true,
+          "filter_usable": true,
+          "detail_usable": true,
+          "original_asset_usable": true,
+          "pagination_usable": false,
+          "authentication_state": "anonymous",
+          "access_barrier": "login_required",
+          "visible_scope": "231 张中公开前 20 张；后续提示登录。起点读书 021 单屏详情、版本、完整原图可用",
+          "coverage_impact": "minor",
+          "notes": "同会话真实浏览器观察；无凭据保存。UI Notes 和 PTTRNS 是随后补充的预检；本批受限来源统一待选择。"
+        },
+        {
+          "id": "check-pttrns",
+          "source_attempt_id": "pttrns",
+          "phase": "preflight",
+          "checked_at": "2026-10-29T12:14:07.325001+00:00",
+          "browser_session_id": "codex-iab-3",
+          "browser_session_kind": "agent_browser",
+          "browser_tab_id": "4",
+          "page_open": true,
+          "search_usable": false,
+          "filter_usable": false,
+          "detail_usable": false,
+          "original_asset_usable": false,
+          "pagination_usable": false,
+          "authentication_state": "anonymous",
+          "access_barrier": "login_required",
+          "visible_scope": "入口重定向到介绍页，有免费账号注册和登录入口；未获得候选",
+          "coverage_impact": "minor",
+          "notes": "同会话真实浏览器观察；无凭据保存。UI Notes 和 PTTRNS 是随后补充的预检；本批受限来源统一待选择。"
+        },
+        {
+          "id": "recheck-mobbin",
+          "source_attempt_id": "mobbin",
+          "phase": "recheck",
+          "checked_at": "2026-10-29T12:46:30.907393+00:00",
+          "browser_session_id": "codex-iab-3",
+          "browser_session_kind": "agent_browser",
+          "browser_tab_id": "1",
+          "page_open": true,
+          "search_usable": false,
+          "filter_usable": false,
+          "detail_usable": false,
+          "original_asset_usable": false,
+          "pagination_usable": false,
+          "authentication_state": "anonymous",
+          "access_barrier": "login_required",
+          "visible_scope": "搜索仍重定向营销页，Log in入口可见，无法验证详情与原图",
+          "coverage_impact": "material",
+          "notes": "同一IAB会话复查；未导入Chrome凭据。Refero身份及免费原图能力实际发生变化，订阅边界保留。"
+        },
+        {
+          "id": "recheck-refero",
+          "source_attempt_id": "refero",
+          "phase": "recheck",
+          "checked_at": "2026-10-29T12:46:30.907393+00:00",
+          "browser_session_id": "codex-iab-3",
+          "browser_session_kind": "agent_browser",
+          "browser_tab_id": "2",
+          "page_open": true,
+          "search_usable": true,
+          "filter_usable": false,
+          "detail_usable": true,
+          "original_asset_usable": true,
+          "pagination_usable": false,
+          "authentication_state": "authenticated",
+          "access_barrier": "paywall",
+          "visible_scope": "已识别账户；免费6详情和完整原图可下载；9988更多结果及Other pages需Pro",
+          "coverage_impact": "material",
+          "notes": "同一IAB会话复查；未导入Chrome凭据。Refero身份及免费原图能力实际发生变化，订阅边界保留。"
+        },
+        {
+          "id": "recheck-uinotes",
+          "source_attempt_id": "uinotes",
+          "phase": "recheck",
+          "checked_at": "2026-10-29T12:46:30.907393+00:00",
+          "browser_session_id": "codex-iab-3",
+          "browser_session_kind": "agent_browser",
+          "browser_tab_id": "3",
+          "page_open": true,
+          "search_usable": true,
+          "filter_usable": true,
+          "detail_usable": true,
+          "original_asset_usable": true,
+          "pagination_usable": false,
+          "authentication_state": "anonymous",
+          "access_barrier": "login_required",
+          "visible_scope": "详情原图可用；搜索结果分类288条只显示前20，滚动到底明确要求登录",
+          "coverage_impact": "minor",
+          "notes": "同一IAB会话复查；未导入Chrome凭据。Refero身份及免费原图能力实际发生变化，订阅边界保留。"
+        }
+      ],
+      "decision": {
+        "status": "login_then_continue",
+        "prompted_at": "2026-10-29T12:09:00+00:00",
+        "decided_at": "2026-10-29T12:40:42+00:00",
+        "restricted_source_attempt_ids": [
+          "mobbin",
+          "refero"
+        ],
+        "summary": "用户回复已登录，并说明在Chrome；Chrome连接未能接入。IAB复查时Refero已识别账户，免费详情原图可用，更多内容仍受Pro订阅；Mobbin仍为营销登录入口。决定登记时间非精确用户发言时间。",
+        "choice_is_final_for_batch": false
+      },
+      "resume": {
+        "status": "partial",
+        "checkpoint_candidate_ids": [
+          "cn-040111883183137917"
+        ],
+        "completed_candidate_ids": [
+          "cn-896601244427093351",
+          "cn-239599899659689297",
+          "cn-040111883183137917",
+          "cn-070797724193380068",
+          "cn-558777772119088200",
+          "cn-660893368424500194",
+          "cn-407681093921403060",
+          "cn-864635590650150934",
+          "cn-679003840476925098",
+          "cn-365632558849972599",
+          "cn-503724770698415041",
+          "cn-325011932937479043",
+          "cn-618756952998347349",
+          "cn-059638027910884440",
+          "cn-801679485119445692",
+          "cn-000639345333241040",
+          "cn-173870001932023934",
+          "cn-096989313961765489",
+          "intl-2a9c4cd4-60a4-4992-a735-393fc147dd0d",
+          "intl-1a7f7204-6a14-4baa-97d6-2a1366236ce2",
+          "intl-acc54740-cb39-4e3c-afa6-eaadee9d8bcc",
+          "intl-c3edaea2-cdc8-4d21-9033-8a9aea86fc82",
+          "intl-ff202414-ca6b-4e81-8735-9cd7f6c47936",
+          "intl-614a5768-09ed-45ab-bf56-35d5be54d00e",
+          "cn-566060765477449935",
+          "cn-620924775316229180",
+          "cn-722379867171397876",
+          "cn-164685357086419188",
+          "cn-545306120966496420",
+          "cn-802166209579519510",
+          "cn-333660062646119993",
+          "cn-606364694842186306",
+          "cn-303979190798404008",
+          "spotify-discovery",
+          "spotify-mixed-results",
+          "spotify-playlist-results",
+          "pinterest-discovery",
+          "pinterest-results"
+        ],
+        "remaining_candidate_ids": [
+          "cn-345517574218498692",
+          "cn-336133501500443523",
+          "cn-886504874566301516",
+          "cn-602963019525373909",
+          "cn-927008468991186691",
+          "cn-911556403358592761",
+          "cn-218514881892238167",
+          "cn-006003032946050939",
+          "cn-472720985875476213",
+          "cn-172603144622570819",
+          "cn-243277820689350594",
+          "cn-592857706195800748",
+          "cn-273953378232342243",
+          "cn-277880937525107226",
+          "cn-286979416545126856",
+          "cn-217937031100919000",
+          "cn-638173469456985705",
+          "cn-166065005008261008",
+          "cn-227710266307057877",
+          "cn-229351385017061255"
+        ],
+        "recheck_ids": [
+          "recheck-mobbin",
+          "recheck-refero",
+          "recheck-uinotes"
+        ],
+        "resumed_at": "2026-10-29T12:46:30.907393+00:00"
+      },
+      "current_checks_by_source": {
+        "mobbin": "recheck-mobbin",
+        "refero": "recheck-refero",
+        "uinotes": "recheck-uinotes",
+        "pttrns": "check-pttrns"
+      }
+    },
+    "access_preparation_status": "validated"
+  },
+  "analysis": {
+    "schema_version": 2,
+    "title": "国内外 App 搜索页面图集",
+    "research": {
+      "question": "国内外移动App搜索页在输入前发现和已加载结果两个阶段，有哪些可参考的入口、内容组织与范围表达？",
+      "scope": "8款App的13张iOS单屏：国内5款、海外3款；包含历史版本、官方页面示例和版本日期未披露素材。输入前与已加载结果隔离，子页与滚动位置单独标记。",
+      "constraints": [
+        "无用户当前产品或改版目标，不判断通用优劣。",
+        "不纳入输入中联想、空白、加载、登录阻断或多屏拼图。"
+      ]
+    },
+    "analysis_process": {
+      "material_observations": [
+        {
+          "id": "obs-cn-040111883183137917",
+          "material_id": "mat-cap-cn-040111883183137917",
+          "visible_facts": [
+            "搜索发现词条在搜索框下方分两行排列。",
+            "热搜作品榜带名次、热度和摘要，旁边露出其他榜单。"
+          ],
+          "evidence_boundaries": [
+            "热度依据及榜单效果未验证。"
+          ]
+        },
+        {
+          "id": "obs-cn-239599899659689297",
+          "material_id": "mat-cap-cn-239599899659689297",
+          "visible_facts": [
+            "搜索历史有一条芯片与清除图标。",
+            "猜你想搜采用双列词条，热门问答榜显示问题和回答量。"
+          ],
+          "evidence_boundaries": [
+            "无法从截图判断词条推荐规则。"
+          ]
+        },
+        {
+          "id": "obs-cn-325011932937479043",
+          "material_id": "mat-cap-cn-325011932937479043",
+          "visible_facts": [
+            "搜索框下排列车型相关词，下面有宝马广告。",
+            "销量排行、懂车分榜与精选直播占据主体。"
+          ],
+          "evidence_boundaries": [
+            "广告占位和排序效果均无行为证据。"
+          ]
+        },
+        {
+          "id": "obs-cn-000639345333241040",
+          "material_id": "mat-cap-cn-000639345333241040",
+          "visible_facts": [
+            "快捷访问区有最近转存、备份、下载、上传。",
+            "按类型搜索含图片、视频、文档、音频、文件夹，底部有全网搜索。"
+          ],
+          "evidence_boundaries": [
+            "截图未展示快捷入口点击后的结果。"
+          ]
+        },
+        {
+          "id": "obs-spotify-discovery",
+          "material_id": "mat-cap-spotify-discovery",
+          "visible_facts": [
+            "Your top genres有Pop、Indie、Rock、R&B彩色卡片。",
+            "Browse all在其下，底部迷你播放器持续显示。"
+          ],
+          "evidence_boundaries": [
+            "历史约2020年，不代表当前Spotify结构。"
+          ]
+        },
+        {
+          "id": "obs-pinterest-discovery",
+          "material_id": "mat-cap-pinterest-discovery",
+          "visible_facts": [
+            "搜索框右端有相机入口。",
+            "美甲主题轮播下接冰咖啡和卧室装饰专题，以多张图呈现。"
+          ],
+          "evidence_boundaries": [
+            "官方葡语页面示例，版本日期未披露；不是现场操作记录。"
+          ]
+        },
+        {
+          "id": "obs-cn-566060765477449935",
+          "material_id": "mat-cap-cn-566060765477449935",
+          "visible_facts": [
+            "精灵查询下有作品、漫画、听书、对话、书单Tab。",
+            "推荐排序与筛选位于结果上方，书名和摘要高亮精灵。"
+          ],
+          "evidence_boundaries": [
+            "只可确认静态结构，不能判断搜索相关性质量。"
+          ]
+        },
+        {
+          "id": "obs-cn-303979190798404008",
+          "material_id": "mat-cap-cn-303979190798404008",
+          "visible_facts": [
+            "大众查询下有综合、新车、视频、小视频、图片、二手车等Tab。",
+            "综合首屏先放品牌车型与价格，再放相关资讯和视频。"
+          ],
+          "evidence_boundaries": [
+            "不能从位置判断这些模块的实际使用频率。"
+          ]
+        },
+        {
+          "id": "obs-spotify-mixed-results",
+          "material_id": "mat-cap-spotify-mixed-results",
+          "visible_facts": [
+            "cleaning查询的下段显示Podcast、Album等类型副标题。",
+            "See all artists、songs、playlists等类别入口按行排列。"
+          ],
+          "evidence_boundaries": [
+            "滚动下段截图，不能代表结果首屏；约2020年历史版本。"
+          ]
+        },
+        {
+          "id": "obs-cn-802166209579519510",
+          "material_id": "mat-cap-cn-802166209579519510",
+          "visible_facts": [
+            "动漫查询下选中视频Tab，3列缩略图带时长。",
+            "底部显示总时长48:00、两个已选素材及添加(2)。"
+          ],
+          "evidence_boundaries": [
+            "创作流程内子页，不等同于独立全站搜索入口。"
+          ]
+        },
+        {
+          "id": "obs-cn-333660062646119993",
+          "material_id": "mat-cap-cn-333660062646119993",
+          "visible_facts": [
+            "同一动漫查询下切换图片Tab，主体为3列图片网格。",
+            "底部仍保留两个素材与添加(2)动作。"
+          ],
+          "evidence_boundaries": [
+            "与视频页来自同产品，不计作第二个独立产品。"
+          ]
+        },
+        {
+          "id": "obs-spotify-playlist-results",
+          "material_id": "mat-cap-spotify-playlist-results",
+          "visible_facts": [
+            "标题明确为cleaning in Playlists。",
+            "2列歌单封面加名称，底部保留迷你播放器。"
+          ],
+          "evidence_boundaries": [
+            "约2020年历史版本，不代表当前界面。"
+          ]
+        },
+        {
+          "id": "obs-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936",
+          "material_id": "mat-cap-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936",
+          "visible_facts": [
+            "anim查询的4条匹配结果有文档缩略图、片段和Page1/Page2位置。",
+            "Animal、animals的命中部分为黄色高亮，底部显示4 matches found。"
+          ],
+          "evidence_boundaries": [
+            "版本日期未披露，截图不证明查找是否必须提交或是否实时更新。"
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "id": "cmp-discovery-text",
+          "material_ids": [
+            "mat-cap-cn-040111883183137917",
+            "mat-cap-cn-239599899659689297",
+            "mat-cap-cn-325011932937479043"
+          ],
+          "comparison_findings": [
+            "起点与懂车帝都使用榜单，但书籍榜突出书名与热度，汽车榜突出车型、销量或评分。",
+            "百度知道把历史、推荐问题和问答榜分开，不直接复用书籍或汽车卡字段。"
+          ],
+          "design_judgment": "可比较搜索框下先放历史、热词还是排行榜。",
+          "recommendation": "选取与用户查找范围一致的入口、字段与后续动作，再比较视觉样式。",
+          "applicability": "同阶段、相近查找目标的结构参考；跨业务只比较明确共同机制。",
+          "tradeoffs": [
+            "推荐或封面增加可浏览内容，也占用结果与输入区域；是否需要应结合任务验证。"
+          ],
+          "evidence_boundaries": [
+            "历史版本、官方示例与未披露日期素材分别标识；静态图不证明触发过程和体验效果。"
+          ]
+        },
+        {
+          "id": "cmp-discovery-file",
+          "material_ids": [
+            "mat-cap-cn-000639345333241040",
+            "mat-cap-cn-239599899659689297",
+            "mat-cap-spotify-discovery"
+          ],
+          "comparison_findings": [
+            "阿里云盘用最近操作和文件类型；百度知道用历史问题和热榜；Spotify用内容类型封面。",
+            "三者都在输入前给方向，但文件页依赖记忆线索，内容页依赖兴趣探索。"
+          ],
+          "design_judgment": "可比较已知文件应先按来源动作还是按类型缩小范围。",
+          "recommendation": "选取与用户查找范围一致的入口、字段与后续动作，再比较视觉样式。",
+          "applicability": "同阶段、相近查找目标的结构参考；跨业务只比较明确共同机制。",
+          "tradeoffs": [
+            "推荐或封面增加可浏览内容，也占用结果与输入区域；是否需要应结合任务验证。"
+          ],
+          "evidence_boundaries": [
+            "历史版本、官方示例与未披露日期素材分别标识；静态图不证明触发过程和体验效果。"
+          ]
+        },
+        {
+          "id": "cmp-discovery-visual",
+          "material_ids": [
+            "mat-cap-spotify-discovery",
+            "mat-cap-pinterest-discovery"
+          ],
+          "comparison_findings": [
+            "Spotify把个人常听类型与完整分类分区，Pinterest按图片主题组织推荐。",
+            "二者都允许先浏览再输入，但不据此推断国家或所有海外App的通用趋势。"
+          ],
+          "design_judgment": "可比较用分类封面还是主题图片帮助用户开始浏览。",
+          "recommendation": "选取与用户查找范围一致的入口、字段与后续动作，再比较视觉样式。",
+          "applicability": "同阶段、相近查找目标的结构参考；跨业务只比较明确共同机制。",
+          "tradeoffs": [
+            "推荐或封面增加可浏览内容，也占用结果与输入区域；是否需要应结合任务验证。"
+          ],
+          "evidence_boundaries": [
+            "历史版本、官方示例与未披露日期素材分别标识；静态图不证明触发过程和体验效果。"
+          ]
+        },
+        {
+          "id": "cmp-results-mixed",
+          "material_ids": [
+            "mat-cap-cn-566060765477449935",
+            "mat-cap-cn-303979190798404008",
+            "mat-cap-spotify-mixed-results"
+          ],
+          "comparison_findings": [
+            "起点与懂车帝用Tab分内容类型；Spotify下段用See all按行进入完整类型结果。",
+            "懂车帝综合页先放实体品牌与车型，起点以图书结果卡为主。"
+          ],
+          "design_judgment": "可比较多类型结果如何聚合，以及何时进入完整类别。",
+          "recommendation": "选取与用户查找范围一致的入口、字段与后续动作，再比较视觉样式。",
+          "applicability": "同阶段、相近查找目标的结构参考；跨业务只比较明确共同机制。",
+          "tradeoffs": [
+            "推荐或封面增加可浏览内容，也占用结果与输入区域；是否需要应结合任务验证。"
+          ],
+          "evidence_boundaries": [
+            "历史版本、官方示例与未披露日期素材分别标识；静态图不证明触发过程和体验效果。"
+          ]
+        },
+        {
+          "id": "cmp-results-scoped",
+          "material_ids": [
+            "mat-cap-cn-802166209579519510",
+            "mat-cap-cn-333660062646119993",
+            "mat-cap-spotify-playlist-results",
+            "mat-cap-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936"
+          ],
+          "comparison_findings": [
+            "创作猫的结果接多选和添加；Spotify歌单页保留播放条；Dropbox结果显示页码与命中片段。",
+            "共有边界是范围已经明确；图像网格适合选素材或歌单，文档片段列表适合定位文字。",
+            "创作猫两张为同一产品的不同内容Tab，不构成两款竞品。"
+          ],
+          "design_judgment": "可比较缩小范围后，结果卡应突出封面、时长还是命中位置。",
+          "recommendation": "选取与用户查找范围一致的入口、字段与后续动作，再比较视觉样式。",
+          "applicability": "同阶段、相近查找目标的结构参考；跨业务只比较明确共同机制。",
+          "tradeoffs": [
+            "推荐或封面增加可浏览内容，也占用结果与输入区域；是否需要应结合任务验证。"
+          ],
+          "evidence_boundaries": [
+            "历史版本、官方示例与未披露日期素材分别标识；静态图不证明触发过程和体验效果。"
+          ]
+        }
+      ]
+    },
+    "overall": {
+      "id": "overall",
+      "kind": "inference",
+      "statement": "输入前可用热词、最近操作或视觉主题帮助用户起步；有结果后，再按内容类型与查找范围组织。图书、车型、素材和文档需要保留各自的结果字段。",
+      "evidence_refs": [
+        {
+          "kind": "group",
+          "id": "discovery-text"
+        },
+        {
+          "kind": "group",
+          "id": "discovery-file"
+        },
+        {
+          "kind": "group",
+          "id": "discovery-visual"
+        },
+        {
+          "kind": "group",
+          "id": "results-mixed"
+        },
+        {
+          "kind": "group",
+          "id": "results-scoped"
+        }
+      ],
+      "analysis_refs": [
+        "cmp-discovery-text",
+        "cmp-discovery-file",
+        "cmp-discovery-visual",
+        "cmp-results-mixed",
+        "cmp-results-scoped"
+      ],
+      "recommendation": "先浏览相同搜索阶段，再按“找已知内容”或“探索灵感”挑选参考样式。",
+      "applicability": "用于本轮搜索页面设计参考；具体方案仍取决于内容与查找任务。",
+      "limitations": "截图只能支持可见结构比较，不能证明使用频率、效果或当前版本。"
+    },
+    "groups": [
+      {
+        "group_id": "discovery-text",
+        "takeaway": {
+          "id": "take-discovery-text",
+          "kind": "inference",
+          "statement": "可比较搜索框下先放历史、热词还是排行榜。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-cn-040111883183137917"
+            },
+            {
+              "kind": "material",
+              "id": "mat-cap-cn-239599899659689297"
+            },
+            {
+              "kind": "material",
+              "id": "mat-cap-cn-325011932937479043"
+            }
+          ],
+          "analysis_refs": [
+            "cmp-discovery-text"
+          ],
+          "recommendation": "按这组页面的查找任务选样式，保留范围和内容类型提示。",
+          "applicability": "用于本轮搜索页面设计参考；具体方案仍取决于内容与查找任务。",
+          "limitations": "截图只能支持可见结构比较，不能证明使用频率、效果或当前版本。"
+        }
+      },
+      {
+        "group_id": "discovery-file",
+        "takeaway": {
+          "id": "take-discovery-file",
+          "kind": "inference",
+          "statement": "可比较已知文件应先按来源动作还是按类型缩小范围。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-cn-000639345333241040"
+            }
+          ],
+          "analysis_refs": [
+            "cmp-discovery-file"
+          ],
+          "recommendation": "按这组页面的查找任务选样式，保留范围和内容类型提示。",
+          "applicability": "用于本轮搜索页面设计参考；具体方案仍取决于内容与查找任务。",
+          "limitations": "截图只能支持可见结构比较，不能证明使用频率、效果或当前版本。"
+        }
+      },
+      {
+        "group_id": "discovery-visual",
+        "takeaway": {
+          "id": "take-discovery-visual",
+          "kind": "inference",
+          "statement": "可比较用分类封面还是主题图片帮助用户开始浏览。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-spotify-discovery"
+            },
+            {
+              "kind": "material",
+              "id": "mat-cap-pinterest-discovery"
+            }
+          ],
+          "analysis_refs": [
+            "cmp-discovery-visual"
+          ],
+          "recommendation": "按这组页面的查找任务选样式，保留范围和内容类型提示。",
+          "applicability": "用于本轮搜索页面设计参考；具体方案仍取决于内容与查找任务。",
+          "limitations": "截图只能支持可见结构比较，不能证明使用频率、效果或当前版本。"
+        }
+      },
+      {
+        "group_id": "results-mixed",
+        "takeaway": {
+          "id": "take-results-mixed",
+          "kind": "inference",
+          "statement": "可比较多类型结果如何聚合，以及何时进入完整类别。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-cn-566060765477449935"
+            },
+            {
+              "kind": "material",
+              "id": "mat-cap-cn-303979190798404008"
+            },
+            {
+              "kind": "material",
+              "id": "mat-cap-spotify-mixed-results"
+            }
+          ],
+          "analysis_refs": [
+            "cmp-results-mixed"
+          ],
+          "recommendation": "按这组页面的查找任务选样式，保留范围和内容类型提示。",
+          "applicability": "用于本轮搜索页面设计参考；具体方案仍取决于内容与查找任务。",
+          "limitations": "截图只能支持可见结构比较，不能证明使用频率、效果或当前版本。"
+        }
+      },
+      {
+        "group_id": "results-scoped",
+        "takeaway": {
+          "id": "take-results-scoped",
+          "kind": "inference",
+          "statement": "可比较缩小范围后，结果卡应突出封面、时长还是命中位置。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-cn-802166209579519510"
+            },
+            {
+              "kind": "material",
+              "id": "mat-cap-cn-333660062646119993"
+            },
+            {
+              "kind": "material",
+              "id": "mat-cap-spotify-playlist-results"
+            },
+            {
+              "kind": "material",
+              "id": "mat-cap-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936"
+            }
+          ],
+          "analysis_refs": [
+            "cmp-results-scoped"
+          ],
+          "recommendation": "按这组页面的查找任务选样式，保留范围和内容类型提示。",
+          "applicability": "用于本轮搜索页面设计参考；具体方案仍取决于内容与查找任务。",
+          "limitations": "截图只能支持可见结构比较，不能证明使用频率、效果或当前版本。"
+        }
+      }
+    ],
+    "materials": [
+      {
+        "material_id": "mat-cap-cn-040111883183137917",
+        "insight": {
+          "id": "insight-cn-040111883183137917",
+          "kind": "observation",
+          "statement": "热词之后接作品榜，把不知道搜什么的用户引向具体书名。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-cn-040111883183137917"
+            }
+          ],
+          "analysis_refs": [
+            "obs-cn-040111883183137917"
+          ]
+        }
+      },
+      {
+        "material_id": "mat-cap-cn-239599899659689297",
+        "insight": {
+          "id": "insight-cn-239599899659689297",
+          "kind": "observation",
+          "statement": "历史、推荐问题和热榜分层摆放，可比较三种查找起点。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-cn-239599899659689297"
+            }
+          ],
+          "analysis_refs": [
+            "obs-cn-239599899659689297"
+          ]
+        }
+      },
+      {
+        "material_id": "mat-cap-cn-325011932937479043",
+        "insight": {
+          "id": "insight-cn-325011932937479043",
+          "kind": "observation",
+          "statement": "车型词条与销量榜并列，搜索入口也承担选车浏览。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-cn-325011932937479043"
+            }
+          ],
+          "analysis_refs": [
+            "obs-cn-325011932937479043"
+          ]
+        }
+      },
+      {
+        "material_id": "mat-cap-cn-000639345333241040",
+        "insight": {
+          "id": "insight-cn-000639345333241040",
+          "kind": "observation",
+          "statement": "用“最近做过什么”和文件类型缩小范围，适合找已知文件。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-cn-000639345333241040"
+            }
+          ],
+          "analysis_refs": [
+            "obs-cn-000639345333241040"
+          ]
+        }
+      },
+      {
+        "material_id": "mat-cap-spotify-discovery",
+        "insight": {
+          "id": "insight-spotify-discovery",
+          "kind": "observation",
+          "statement": "常听类型与完整分类分区，可比较无需输入的音乐发现。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-spotify-discovery"
+            }
+          ],
+          "analysis_refs": [
+            "obs-spotify-discovery"
+          ]
+        }
+      },
+      {
+        "material_id": "mat-cap-pinterest-discovery",
+        "insight": {
+          "id": "insight-pinterest-discovery",
+          "kind": "observation",
+          "statement": "搜索框下直接展示视觉主题，用图片帮助用户形成搜索方向。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-pinterest-discovery"
+            }
+          ],
+          "analysis_refs": [
+            "obs-pinterest-discovery"
+          ]
+        }
+      },
+      {
+        "material_id": "mat-cap-cn-566060765477449935",
+        "insight": {
+          "id": "insight-cn-566060765477449935",
+          "kind": "observation",
+          "statement": "内容类型、排序和筛选分层放置，结果卡突出命中词。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-cn-566060765477449935"
+            }
+          ],
+          "analysis_refs": [
+            "obs-cn-566060765477449935"
+          ]
+        }
+      },
+      {
+        "material_id": "mat-cap-cn-303979190798404008",
+        "insight": {
+          "id": "insight-cn-303979190798404008",
+          "kind": "observation",
+          "statement": "综合结果先给品牌与车型，再接资讯，兼顾找车和读内容。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-cn-303979190798404008"
+            }
+          ],
+          "analysis_refs": [
+            "obs-cn-303979190798404008"
+          ]
+        }
+      },
+      {
+        "material_id": "mat-cap-spotify-mixed-results",
+        "insight": {
+          "id": "insight-spotify-mixed-results",
+          "kind": "observation",
+          "statement": "综合结果下段用“See all”进入完整类别，保留歌曲播放条。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-spotify-mixed-results"
+            }
+          ],
+          "analysis_refs": [
+            "obs-spotify-mixed-results"
+          ]
+        }
+      },
+      {
+        "material_id": "mat-cap-cn-802166209579519510",
+        "insight": {
+          "id": "insight-cn-802166209579519510",
+          "kind": "observation",
+          "statement": "视频结果保留时长和已选素材，查找过程能接回创作任务。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-cn-802166209579519510"
+            }
+          ],
+          "analysis_refs": [
+            "obs-cn-802166209579519510"
+          ]
+        }
+      },
+      {
+        "material_id": "mat-cap-cn-333660062646119993",
+        "insight": {
+          "id": "insight-cn-333660062646119993",
+          "kind": "observation",
+          "statement": "图片结果去掉视频时长，保留同一套选中与添加动作。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-cn-333660062646119993"
+            }
+          ],
+          "analysis_refs": [
+            "obs-cn-333660062646119993"
+          ]
+        }
+      },
+      {
+        "material_id": "mat-cap-spotify-playlist-results",
+        "insight": {
+          "id": "insight-spotify-playlist-results",
+          "kind": "observation",
+          "statement": "进入歌单类别后以大封面网格展示结果，标题交代搜索范围。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-spotify-playlist-results"
+            }
+          ],
+          "analysis_refs": [
+            "obs-spotify-playlist-results"
+          ]
+        }
+      },
+      {
+        "material_id": "mat-cap-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936",
+        "insight": {
+          "id": "insight-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936",
+          "kind": "observation",
+          "statement": "文档内查找用高亮片段、页码和总数帮助定位具体段落。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936"
+            }
+          ],
+          "analysis_refs": [
+            "obs-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936"
+          ]
+        }
+      }
+    ],
+    "synthesis": {
+      "findings": [
+        {
+          "id": "synth-order",
+          "kind": "inference",
+          "statement": "参考顺序：先确定搜索范围，再选结果字段，最后比较布局与视觉。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-cn-000639345333241040"
+            },
+            {
+              "kind": "material",
+              "id": "mat-cap-cn-566060765477449935"
+            },
+            {
+              "kind": "material",
+              "id": "mat-cap-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936"
+            }
+          ],
+          "analysis_refs": [
+            "cmp-discovery-file",
+            "cmp-results-scoped"
+          ],
+          "recommendation": "文件、内容、素材与文档内查找分别建参照；不要将子页直接当作全站入口。",
+          "applicability": "用于本轮搜索页面设计参考；具体方案仍取决于内容与查找任务。",
+          "limitations": "截图只能支持可见结构比较，不能证明使用频率、效果或当前版本。"
+        }
+      ],
+      "validation_questions": [
+        {
+          "id": "question-user-intent",
+          "kind": "question",
+          "statement": "你的产品主要帮助用户找已知内容，还是先浏览再形成搜索方向？",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-cn-000639345333241040"
+            },
+            {
+              "kind": "material",
+              "id": "mat-cap-pinterest-discovery"
+            }
+          ],
+          "analysis_refs": [
+            "cmp-discovery-file",
+            "cmp-discovery-visual"
+          ]
+        },
+        {
+          "id": "question-type-scope",
+          "kind": "question",
+          "statement": "用户进入结果时，是否已明确内容类型，还是需要综合结果先分流？",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-cap-cn-566060765477449935"
+            },
+            {
+              "kind": "material",
+              "id": "mat-cap-spotify-playlist-results"
+            }
+          ],
+          "analysis_refs": [
+            "cmp-results-mixed",
+            "cmp-results-scoped"
+          ]
+        }
+      ]
+    },
+    "coverage_assessment": {
+      "status": "limited",
+      "research_question": "国内外移动App搜索页在输入前发现和已加载结果两个阶段，有哪些可参考的入口、内容组织与范围表达？",
+      "summary": "输入前与结果页均有多个独立产品可比较；只交付可见结构的小样本方向参考，不能代表2026年最新国内外App趋势",
+      "questions": [
+        {
+          "id": "q-before",
+          "question": "输入前如何给出搜索方向？",
+          "material_ids": [
+            "mat-cap-cn-040111883183137917",
+            "mat-cap-cn-239599899659689297",
+            "mat-cap-cn-325011932937479043",
+            "mat-cap-cn-000639345333241040",
+            "mat-cap-spotify-discovery",
+            "mat-cap-pinterest-discovery"
+          ],
+          "comparison_ids": [
+            "cmp-discovery-text",
+            "cmp-discovery-file",
+            "cmp-discovery-visual"
+          ],
+          "strategies": [
+            "历史和热词",
+            "榜单",
+            "最近操作与文件类型",
+            "封面分类与视觉主题"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "q-results",
+          "question": "已有结果后如何表达范围与后续动作？",
+          "material_ids": [
+            "mat-cap-cn-566060765477449935",
+            "mat-cap-cn-303979190798404008",
+            "mat-cap-spotify-mixed-results",
+            "mat-cap-cn-802166209579519510",
+            "mat-cap-cn-333660062646119993",
+            "mat-cap-spotify-playlist-results",
+            "mat-cap-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936"
+          ],
+          "comparison_ids": [
+            "cmp-results-mixed",
+            "cmp-results-scoped"
+          ],
+          "strategies": [
+            "综合结果按类型分流",
+            "限定类型的封面网格",
+            "素材多选与添加",
+            "文档命中片段与页码"
+          ],
+          "status": "comparable"
+        }
+      ],
+      "gaps": [
+        {
+          "reason": "permission_restricted",
+          "detail": "Mobbin与UI Notes后续批次仍有登录边界；Chrome会话不能直接接入。",
+          "question_ids": [
+            "q-before",
+            "q-results"
+          ],
+          "source_attempt_ids": [
+            "mobbin",
+            "uinotes"
+          ]
+        },
+        {
+          "reason": "subscription_restricted",
+          "detail": "Refero已恢复免费单屏，更多结果仍需Pro；ScreensDesign更多图受Pro限制。",
+          "question_ids": [
+            "q-before",
+            "q-results"
+          ],
+          "source_attempt_ids": [
+            "refero",
+            "screensdesign"
+          ]
+        },
+        {
+          "reason": "evidence_boundary",
+          "detail": "国内为2022—2023历史UI，Spotify约2020；另有官方示例与日期未披露素材。不能作最新版或效果结论。",
+          "question_ids": [
+            "q-before",
+            "q-results"
+          ],
+          "source_attempt_ids": [
+            "uinotes",
+            "spotify-public",
+            "pinterest-public",
+            "refero"
+          ]
+        },
+        {
+          "reason": "scope_imbalance",
+          "detail": "海外只有3款；全站结果主要来自Spotify，Dropbox仅文档内查找；Android无有效样本。",
+          "question_ids": [
+            "q-before",
+            "q-results"
+          ],
+          "source_attempt_ids": [
+            "refero",
+            "spotify-public"
+          ]
+        }
+      ],
+      "user_decision": {
+        "status": "not_required",
+        "research_question": "国内外移动App搜索页在输入前发现和已加载结果两个阶段，有哪些可参考的入口、内容组织与范围表达？",
+        "provenance": "not_required"
+      }
+    },
+    "information_gaps": [
+      {
+        "section": "当前产品与使用数据",
+        "status": "not_provided",
+        "reason": "用户仅要求收集截图，没有当前产品、改版方向或行为数据；不编造业务结论。"
+      },
+      {
+        "section": "最新版本与Android",
+        "status": "unknown",
+        "reason": "本轮有效素材均为iOS；国内样本主要2022—2023，Spotify约2020，Refero与Pinterest示例未披露版本日期。"
+      }
+    ],
+    "methodology": [
+      {
+        "title": "来源与采集方式",
+        "text": "2026-10-29访问UI Notes、Refero、Mobbin、PTTRNS和ScreensDesign；数据库受限后补充官方公开示例与公开教程。国内图片与Dropbox为UI数据库原图；Spotify和Pinterest为文章中的原始图，不是本机实机抓取。"
+      },
+      {
+        "title": "候选停止边界",
+        "text": "58条候选全部登记；26条进入独立语义审核，13条纳入，12条在候选层排除，20条未继续审核。未以50条容量为收集目标，未声称来源耗尽。继续补充的主要价值是更新版本、Android及海外全局结果页。"
+      },
+      {
+        "title": "登录后范围",
+        "text": "用户说明在Chrome登录，Chrome连接未接入。后续IAB复查发现Refero已识别登录，六个免费详情原图恢复，但更多结果仍需Pro；Mobbin未恢复。未购买订阅或绕过权限。"
+      }
+    ],
+    "quality_review": {
+      "review_type": "agent_self_review",
+      "independent": false,
+      "reviewed_claim_ids": [
+        "overall",
+        "take-discovery-text",
+        "take-discovery-file",
+        "take-discovery-visual",
+        "take-results-mixed",
+        "take-results-scoped",
+        "insight-cn-040111883183137917",
+        "insight-cn-239599899659689297",
+        "insight-cn-325011932937479043",
+        "insight-cn-000639345333241040",
+        "insight-spotify-discovery",
+        "insight-pinterest-discovery",
+        "insight-cn-566060765477449935",
+        "insight-cn-303979190798404008",
+        "insight-spotify-mixed-results",
+        "insight-cn-802166209579519510",
+        "insight-cn-333660062646119993",
+        "insight-spotify-playlist-results",
+        "insight-intl-ff202414-ca6b-4e81-8735-9cd7f6c47936",
+        "synth-order",
+        "question-user-intent",
+        "question-type-scope"
+      ],
+      "checks": {
+        "evidence_supported": true,
+        "reference_value_clear": true,
+        "research_relevant": true,
+        "exceptions_considered": true,
+        "duplicates_resolved": true,
+        "generic_claims_removed": true
+      },
+      "edits": [],
+      "notes": [
+        "逐图复核产品、路径、阶段、完整性与可读性。联想、空白、词典说明、词条详情与拼图均排除。",
+        "已核对观察、语义审核、分类、卡片与综合结论；子页、下段、历史与官方示例边界一致。",
+        "本记录是Agent自查，非独立人工审核；未推断使用频率、转化或国家普遍差异。"
+      ]
+    }
+  },
+  "report_schema_version": 1,
+  "generation": {
+    "mode": "formal",
+    "analysis_status": "provided",
+    "analysis_standard": "v2_agent_self_review",
+    "standard_acceptance": "not_assessed"
+  }
+}

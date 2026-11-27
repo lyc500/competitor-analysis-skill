@@ -1,0 +1,3760 @@
+{
+  "task": {
+    "raw_request": "这是我在做的语音通话界面。请帮我搜集通话中头像声纹动效的相关竞品",
+    "research_goal": "搜集头像周围发言声纹动效真实案例，比较轮廓波纹、发光描边、独立音量波形，服务用户现有中央圆头像的一对一语音通话设计。",
+    "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+    "target_surface": "mobile_app",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "regions": [
+      "中国",
+      "海外"
+    ],
+    "specified_products": [],
+    "assumptions": [
+      "page_role/path: 已接通语音通话为主，语音房作为明确标记的延展参考。",
+      "interaction_stage: in_progress，正在说话或聆听；排除响铃、拨号、邀请与消息录音。",
+      "render_state: loaded；通话进行中不等于页面加载中。排除加载、错误、登录拦截和概念稿。",
+      "声纹在本次指发言时的声音可视反馈，不指生物识别声纹。",
+      "动态原片优先；静态只能证明外观，历史样本标注日期，不声称是2026最新版。",
+      "用户图为设计现状，不计入竞品素材或覆盖统计。"
+    ],
+    "needs_clarification": false,
+    "task_status": "ready",
+    "planning_strategy": "agent_only",
+    "competitors": [
+      {
+        "product_name": "Telegram",
+        "region": "全球",
+        "product_type": "即时通讯",
+        "platform": "iOS / Android",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "high",
+        "reason": "头像外沿有机波纹与通话背景动态"
+      },
+      {
+        "product_name": "WhatsApp",
+        "region": "全球",
+        "product_type": "即时通讯",
+        "platform": "iOS / Android",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "high",
+        "reason": "发言者波形与头像的空间关系"
+      },
+      {
+        "product_name": "Discord",
+        "region": "全球",
+        "product_type": "语音社区",
+        "platform": "iOS / Android",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "high",
+        "reason": "头像描边指示发言者"
+      },
+      {
+        "product_name": "Clubhouse",
+        "region": "全球",
+        "product_type": "语音社区",
+        "platform": "iOS / Android",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "低对比头像发言环"
+      },
+      {
+        "product_name": "X Spaces",
+        "region": "全球",
+        "product_type": "语音直播",
+        "platform": "iOS / Android",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "多人头像发言状态"
+      },
+      {
+        "product_name": "Facebook Live Audio Rooms",
+        "region": "海外",
+        "product_type": "语音直播",
+        "platform": "iOS / Android",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "历史渐变光环参考"
+      },
+      {
+        "product_name": "Soul",
+        "region": "中国",
+        "product_type": "语音社交",
+        "platform": "iOS / Android",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "国内语音匹配头像动效候选"
+      },
+      {
+        "product_name": "微信",
+        "region": "中国",
+        "product_type": "即时通讯",
+        "platform": "iOS / Android",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "国内通话视觉基线"
+      },
+      {
+        "product_name": "LINE",
+        "region": "亚洲",
+        "product_type": "即时通讯",
+        "platform": "iOS / Android",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "通话状态反馈候选"
+      },
+      {
+        "product_name": "Messenger",
+        "region": "全球",
+        "product_type": "即时通讯",
+        "platform": "iOS / Android",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "通话头像反馈候选"
+      },
+      {
+        "product_name": "Pi",
+        "region": "全球",
+        "product_type": "AI语音",
+        "platform": "iOS / Android",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "无真人头像的相邻机制"
+      },
+      {
+        "product_name": "Signal",
+        "region": "全球",
+        "product_type": "即时通讯",
+        "platform": "iOS / Android",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "通话头像反馈候选"
+      },
+      {
+        "product_name": "Viber",
+        "region": "全球",
+        "product_type": "即时通讯",
+        "platform": "iOS / Android",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "通话头像反馈候选"
+      },
+      {
+        "product_name": "Zoom",
+        "region": "全球",
+        "product_type": "在线会议",
+        "platform": "iOS / Android",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "会议发言状态相邻机制"
+      },
+      {
+        "product_name": "Granola",
+        "region": "海外",
+        "product_type": "会议工具",
+        "platform": "iOS / Android",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "数据库相邻结果"
+      },
+      {
+        "product_name": "Uber",
+        "region": "全球",
+        "product_type": "出行",
+        "platform": "iOS / Android",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "数据库相邻结果"
+      },
+      {
+        "product_name": "ChatGPT",
+        "region": "全球",
+        "product_type": "AI语音",
+        "platform": "iOS / Android",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "无真人头像的相邻机制"
+      },
+      {
+        "product_name": "Gmail",
+        "region": "全球",
+        "product_type": "邮件",
+        "platform": "iOS / Android",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "medium",
+        "reason": "数据库相邻结果"
+      },
+      {
+        "product_name": "Airbnb",
+        "region": "海外",
+        "product_type": "检索扩展候选",
+        "platform": "iOS",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "low",
+        "reason": "截图文字检索发现；仅作候选登记，不代表已确认支持目标动效"
+      },
+      {
+        "product_name": "Substack",
+        "region": "海外",
+        "product_type": "检索扩展候选",
+        "platform": "iOS",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "low",
+        "reason": "截图文字检索发现；仅作候选登记，不代表已确认支持目标动效"
+      },
+      {
+        "product_name": "Tiimo",
+        "region": "海外",
+        "product_type": "检索扩展候选",
+        "platform": "iOS",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "low",
+        "reason": "截图文字检索发现；仅作候选登记，不代表已确认支持目标动效"
+      },
+      {
+        "product_name": "Zesty",
+        "region": "海外",
+        "product_type": "检索扩展候选",
+        "platform": "iOS",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "low",
+        "reason": "截图文字检索发现；仅作候选登记，不代表已确认支持目标动效"
+      },
+      {
+        "product_name": "Zocdoc",
+        "region": "海外",
+        "product_type": "检索扩展候选",
+        "platform": "iOS",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "low",
+        "reason": "截图文字检索发现；仅作候选登记，不代表已确认支持目标动效"
+      },
+      {
+        "product_name": "Beside",
+        "region": "海外",
+        "product_type": "检索扩展候选",
+        "platform": "iOS",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "low",
+        "reason": "截图文字检索发现；仅作候选登记，不代表已确认支持目标动效"
+      },
+      {
+        "product_name": "Swiggy",
+        "region": "海外",
+        "product_type": "检索扩展候选",
+        "platform": "iOS",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "low",
+        "reason": "截图文字检索发现；仅作候选登记，不代表已确认支持目标动效"
+      },
+      {
+        "product_name": "Future Pro",
+        "region": "海外",
+        "product_type": "检索扩展候选",
+        "platform": "iOS",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "low",
+        "reason": "截图文字检索发现；仅作候选登记，不代表已确认支持目标动效"
+      },
+      {
+        "product_name": "TextNow",
+        "region": "海外",
+        "product_type": "检索扩展候选",
+        "platform": "iOS",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "low",
+        "reason": "截图文字检索发现；仅作候选登记，不代表已确认支持目标动效"
+      },
+      {
+        "product_name": "Bolt",
+        "region": "海外",
+        "product_type": "检索扩展候选",
+        "platform": "iOS",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "low",
+        "reason": "截图文字检索发现；仅作候选登记，不代表已确认支持目标动效"
+      },
+      {
+        "product_name": "Tinder",
+        "region": "海外",
+        "product_type": "检索扩展候选",
+        "platform": "iOS",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "low",
+        "reason": "截图文字检索发现；仅作候选登记，不代表已确认支持目标动效"
+      },
+      {
+        "product_name": "Revolut",
+        "region": "海外",
+        "product_type": "检索扩展候选",
+        "platform": "iOS",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "low",
+        "reason": "截图文字检索发现；仅作候选登记，不代表已确认支持目标动效"
+      },
+      {
+        "product_name": "Waymo",
+        "region": "海外",
+        "product_type": "检索扩展候选",
+        "platform": "iOS",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "planning_source": "agent_planned",
+        "priority": "low",
+        "reason": "截图文字检索发现；仅作候选登记，不代表已确认支持目标动效"
+      }
+    ],
+    "request": "这是我在做的语音通话界面。请帮我搜集通话中头像声纹动效的相关竞品"
+  },
+  "materials": [
+    {
+      "id": "mat-tg-active",
+      "product_name": "Telegram",
+      "page_name": "已接通语音通话或实时语音房中的头像发言反馈",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "region": "全球",
+      "product_type": "即时通讯",
+      "platform": "Android",
+      "target_surface": "mobile_app",
+      "target_surface_match": "matched",
+      "image_path": "assets/4c813b724244c171.gif",
+      "source_type": "public_web",
+      "source_provider": "Telegram 官方",
+      "source_asset_url": "https://telegram.org/file/400780400824/5/nMT1AZRY-Bs.7958640.mp4/dd702112956a1096df",
+      "source_url": "https://telegram.org/blog/calls-and-bots",
+      "captured_at": "2026-11-05T10:54:21+08:00",
+      "collection_method": "web_candidate",
+      "provenance": "online",
+      "semantic_status": "accepted",
+      "semantic_reason": "产品身份：由官方或版本报道上下文与界面确认Telegram；页面角色：一对一已接通语音通话；交互阶段：in_progress；渲染状态：loaded；Surface：完整移动App屏幕，平台Android；主体完整：标题/头像/通话或房间控制区可见；图片类型：发布素材中提取的ui_page，不是概念稿；可读性：已看原尺寸和约280px卡片尺寸，头像、目标效果、核心控制可辨识。浏览器下载2023官方MP4，截取原片3.45–4.65秒，原速15fps，裁去外部手机框与宣传背景，保留完整App屏幕；未重绘或合成声纹。短循环包含原片背景过渡与加密提示文字，不将其当成声纹机制。。短片可见头像外轮廓变化，但没有可验证的对应人声，不能证明逐帧音量同步或量化时序。",
+      "collection_status": "collected",
+      "quality_status": "accepted",
+      "quality_reason": "真实解码、格式和尺寸通过",
+      "page_role": "一对一已接通语音通话",
+      "interaction_stage": "in_progress",
+      "render_state": "loaded",
+      "login_state": "unknown",
+      "review_reason_codes": [
+        "product_identity",
+        "target_page",
+        "interaction_stage",
+        "render_state",
+        "surface",
+        "completeness",
+        "asset_kind",
+        "visual_quality",
+        "source_context"
+      ],
+      "observed_structure": [],
+      "observed_patterns": [],
+      "notes": "浏览器下载2023官方MP4，截取原片3.45–4.65秒，原速15fps，裁去外部手机框与宣传背景，保留完整App屏幕；未重绘或合成声纹。短循环包含原片背景过渡与加密提示文字，不将其当成声纹机制。",
+      "failure_reason": "",
+      "capture_id": "tg-active",
+      "source_attempt_id": "tg-official",
+      "source_candidate_id": "tg-active",
+      "source_entry_url": "https://telegram.org/blog/calls-and-bots",
+      "source_detail_url": "https://telegram.org/blog/calls-and-bots",
+      "requested_url": "https://telegram.org/blog/calls-and-bots",
+      "final_url": "https://telegram.org/blog/calls-and-bots",
+      "width": 504,
+      "height": 1036,
+      "decode_format": "GIF",
+      "content_sha256": "16f2f8c1de8e1f4c1b2cad7f37fdc78ad5b74f16d6a801495b62558ea0a67201"
+    },
+    {
+      "id": "mat-wa-active",
+      "product_name": "WhatsApp",
+      "page_name": "已接通语音通话或实时语音房中的头像发言反馈",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "region": "全球",
+      "product_type": "即时通讯",
+      "platform": "iOS",
+      "target_surface": "mobile_app",
+      "target_surface_match": "matched",
+      "image_path": "assets/ab79c0637bc59c23.png",
+      "source_type": "public_web",
+      "source_provider": "WABetaInfo",
+      "source_asset_url": "https://wabetainfo.com/wp-content/uploads/2022/02/WA_VOICE_CALLS_NEW_UI_IOS.png",
+      "source_url": "https://wabetainfo.com/whatsapp-beta-for-ios-22-5-0-70-whats-new/",
+      "captured_at": "2026-11-05T10:54:21+08:00",
+      "collection_method": "web_candidate",
+      "provenance": "online",
+      "semantic_status": "accepted",
+      "semantic_reason": "产品身份：由官方或版本报道上下文与界面确认WhatsApp；页面角色：群组语音通话；交互阶段：in_progress；渲染状态：loaded；Surface：完整移动App屏幕，平台iOS；主体完整：标题/头像/通话或房间控制区可见；图片类型：发布素材中提取的ui_page，不是概念稿；可读性：已看原尺寸和约280px卡片尺寸，头像、目标效果、核心控制可辨识。浏览器下载2022 beta iOS完整PNG，未改UI内容。2022-12官方文章作为功能语义佐证，不能证明2026版UI。。静态截图只支持外观与位置比较，不支持循环、响应延迟或音量映射的结论。",
+      "collection_status": "collected",
+      "quality_status": "accepted",
+      "quality_reason": "真实解码、格式和尺寸通过",
+      "page_role": "群组语音通话",
+      "interaction_stage": "in_progress",
+      "render_state": "loaded",
+      "login_state": "unknown",
+      "review_reason_codes": [
+        "product_identity",
+        "target_page",
+        "interaction_stage",
+        "render_state",
+        "surface",
+        "completeness",
+        "asset_kind",
+        "visual_quality",
+        "source_context"
+      ],
+      "observed_structure": [],
+      "observed_patterns": [],
+      "notes": "浏览器下载2022 beta iOS完整PNG，未改UI内容。2022-12官方文章作为功能语义佐证，不能证明2026版UI。",
+      "failure_reason": "",
+      "capture_id": "wa-active",
+      "source_attempt_id": "wa-beta",
+      "source_candidate_id": "wa-active",
+      "source_entry_url": "https://wabetainfo.com/whatsapp-beta-for-ios-22-5-0-70-whats-new/",
+      "source_detail_url": "https://wabetainfo.com/whatsapp-beta-for-ios-22-5-0-70-whats-new/",
+      "requested_url": "https://wabetainfo.com/whatsapp-beta-for-ios-22-5-0-70-whats-new/",
+      "final_url": "https://wabetainfo.com/whatsapp-beta-for-ios-22-5-0-70-whats-new/",
+      "width": 1242,
+      "height": 2208,
+      "decode_format": "PNG",
+      "content_sha256": "92cdf306bd254567c735adf308057f5290ed3c85bacb3290d27a3f750f0e03a3"
+    },
+    {
+      "id": "mat-fb-active",
+      "product_name": "Facebook Live Audio Rooms",
+      "page_name": "已接通语音通话或实时语音房中的头像发言反馈",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "region": "海外",
+      "product_type": "语音直播",
+      "platform": "iOS",
+      "target_surface": "mobile_app",
+      "target_surface_match": "matched",
+      "image_path": "assets/8c4ae73402bd3fa8.png",
+      "source_type": "public_web",
+      "source_provider": "Meta 官方",
+      "source_asset_url": "https://about.fb.com/wp-content/uploads/2021/06/01_LAR_Exp.jpg",
+      "source_url": "https://about.fb.com/news/2021/06/live-audio-rooms-and-podcasts-on-facebook/",
+      "captured_at": "2026-11-05T10:54:21+08:00",
+      "collection_method": "web_candidate",
+      "provenance": "online",
+      "semantic_status": "accepted",
+      "semantic_reason": "产品身份：由官方或版本报道上下文与界面确认Facebook Live Audio Rooms；页面角色：历史实时语音房；交互阶段：in_progress；渲染状态：loaded；Surface：完整移动App屏幕，平台iOS；主体完整：标题/头像/通话或房间控制区可见；图片类型：发布素材中提取的ui_page，不是概念稿；可读性：已看原尺寸和约280px卡片尺寸，头像、目标效果、核心控制可辨识。浏览器下载2021官方JPEG，裁切矩形(484,100,1055,1308)去除留白及外部设备框，保留完整App屏幕；屏幕圆角边缘有少量设备边，未改UI内容。。静态截图只支持外观与位置比较，不支持循环、响应延迟或音量映射的结论。",
+      "collection_status": "collected",
+      "quality_status": "accepted",
+      "quality_reason": "真实解码、格式和尺寸通过",
+      "page_role": "历史实时语音房",
+      "interaction_stage": "in_progress",
+      "render_state": "loaded",
+      "login_state": "unknown",
+      "review_reason_codes": [
+        "product_identity",
+        "target_page",
+        "interaction_stage",
+        "render_state",
+        "surface",
+        "completeness",
+        "asset_kind",
+        "visual_quality",
+        "source_context"
+      ],
+      "observed_structure": [],
+      "observed_patterns": [],
+      "notes": "浏览器下载2021官方JPEG，裁切矩形(484,100,1055,1308)去除留白及外部设备框，保留完整App屏幕；屏幕圆角边缘有少量设备边，未改UI内容。",
+      "failure_reason": "",
+      "capture_id": "fb-active",
+      "source_attempt_id": "fb-official",
+      "source_candidate_id": "fb-active",
+      "source_entry_url": "https://about.fb.com/news/2021/06/live-audio-rooms-and-podcasts-on-facebook/",
+      "source_detail_url": "https://about.fb.com/news/2021/06/live-audio-rooms-and-podcasts-on-facebook/",
+      "requested_url": "https://about.fb.com/news/2021/06/live-audio-rooms-and-podcasts-on-facebook/",
+      "final_url": "https://about.fb.com/news/2021/06/live-audio-rooms-and-podcasts-on-facebook/",
+      "width": 571,
+      "height": 1208,
+      "decode_format": "PNG",
+      "content_sha256": "6376cc043d2b4899ecbd55be8ad67c78918157819b03d4a63c47ea860ca6b323"
+    }
+  ],
+  "classification": {
+    "classification_status": "ready",
+    "classification_dimension": "声音反馈与头像的空间关系及表现形式",
+    "classification_reason": "围绕用户大头像布局，区分外沿形变、旁置波形和多人识别光环；不按产品地区分组。",
+    "groups": [
+      {
+        "id": "avatar-ripple",
+        "name": "头像外沿波纹",
+        "reason": "围绕头像的半透明有机轮廓，原片可见形变。",
+        "material_ids": [
+          "mat-tg-active"
+        ],
+        "asset_ids": [
+          "mat-tg-active"
+        ],
+        "audit": {
+          "inclusion_criteria": "围绕头像的半透明有机轮廓，原片可见形变。",
+          "shared_mechanism": "波纹直接依附头像轮廓",
+          "adjacent_difference": "头像旁独立条形波形不在此组。",
+          "member_reasons": [
+            {
+              "material_id": "mat-tg-active",
+              "reason": "围绕头像的半透明有机轮廓，原片可见形变。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "adjacent-wave",
+        "name": "头像旁独立声波",
+        "reason": "头像旁显示一排点线及高低不等的波形柱。",
+        "material_ids": [
+          "mat-wa-active"
+        ],
+        "asset_ids": [
+          "mat-wa-active"
+        ],
+        "audit": {
+          "inclusion_criteria": "头像旁显示一排点线及高低不等的波形柱。",
+          "shared_mechanism": "身份图像与声波形状在卡片内并列",
+          "adjacent_difference": "只强化头像边缘、不显示独立声波的案例不在此组。",
+          "member_reasons": [
+            {
+              "material_id": "mat-wa-active",
+              "reason": "头像旁显示一排点线及高低不等的波形柱。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "speaker-halo",
+        "name": "发言者渐变光环",
+        "reason": "语音房顶部Amanda头像外有蓝紫色高亮轮廓，其他头像无同等光环。",
+        "material_ids": [
+          "mat-fb-active"
+        ],
+        "asset_ids": [
+          "mat-fb-active"
+        ],
+        "audit": {
+          "inclusion_criteria": "语音房顶部Amanda头像外有蓝紫色高亮轮廓，其他头像无同等光环。",
+          "shared_mechanism": "用头像边缘高亮区分多人状态",
+          "adjacent_difference": "单人沉浸通话与独立波形卡片不混作语音房。",
+          "member_reasons": [
+            {
+              "material_id": "mat-fb-active",
+              "reason": "语音房顶部Amanda头像外有蓝紫色高亮轮廓，其他头像无同等光环。"
+            }
+          ]
+        }
+      }
+    ],
+    "material_labels": [
+      {
+        "material_id": "mat-tg-active",
+        "labels": {
+          "page_role": "一对一语音通话",
+          "path_stage": "已接通/房间进行中",
+          "interaction_stage": "in_progress",
+          "render_state": "loaded_complete",
+          "login_state": "unknown",
+          "version_status": "historical_version",
+          "source_date": "2023-12-31",
+          "version": "2023年官方演示",
+          "evidence_type": "官方视频原速片段；可见轮廓变化，声画同步未知"
+        }
+      },
+      {
+        "material_id": "mat-wa-active",
+        "labels": {
+          "page_role": "群组语音通话",
+          "path_stage": "已接通/房间进行中",
+          "interaction_stage": "in_progress",
+          "render_state": "loaded_complete",
+          "login_state": "unknown",
+          "version_status": "historical_version",
+          "source_date": "2022-02-19",
+          "version": "iOS beta 22.5.0.70",
+          "evidence_type": "完整静态截图；实时声波功能另有官方文字佐证"
+        }
+      },
+      {
+        "material_id": "mat-fb-active",
+        "labels": {
+          "page_role": "历史语音房延展",
+          "path_stage": "已接通/房间进行中",
+          "interaction_stage": "in_progress",
+          "render_state": "loaded_complete",
+          "login_state": "unknown",
+          "version_status": "historical_version",
+          "source_date": "2021-06-21",
+          "version": "Live Audio Rooms上线时期",
+          "evidence_type": "官方静态发布素材；不代表现有版本"
+        }
+      }
+    ],
+    "schema_version": 2,
+    "comparison_basis": {
+      "primary_dimension": "如何让头像传达实时语音状态",
+      "rationale": "比较声音反馈的位置、视觉占用与人物识别；版本、通话人数和动态证据分别作为条件。",
+      "scope": "已接通移动语音界面；Facebook仅为历史语音房延展。"
+    }
+  },
+  "fallback_requests": [
+    {
+      "product_name": "Telegram",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "resolved",
+      "reason": "已有有效素材",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "WhatsApp",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "resolved",
+      "reason": "已有有效素材",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Discord",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Clubhouse",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "X Spaces",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Facebook Live Audio Rooms",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "resolved",
+      "reason": "已有有效素材",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Soul",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "微信",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "LINE",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Messenger",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Pi",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Signal",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Viber",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Zoom",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Granola",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Uber",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "ChatGPT",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Gmail",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Airbnb",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Substack",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Tiimo",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Zesty",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Zocdoc",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Beside",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Swiggy",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Future Pro",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "TextNow",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Bolt",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Tinder",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Revolut",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    },
+    {
+      "product_name": "Waymo",
+      "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+      "status": "open",
+      "reason": "公开截图失败或未通过语义审核",
+      "allowed_methods": [
+        "user_upload",
+        "device_capture"
+      ]
+    }
+  ],
+  "evidence_statistics": {
+    "sources": {
+      "attempted": 14,
+      "access_status": {
+        "accessible": 11,
+        "blocked": 0,
+        "empty": 0,
+        "error": 0,
+        "login_required": 1,
+        "paywall": 2,
+        "unknown": 0
+      },
+      "unknown_access": 6
+    },
+    "candidates": {
+      "accepted": 3,
+      "rejected": 12,
+      "not_reviewed": 27
+    },
+    "semantic_reviews": {
+      "accepted": 3,
+      "rejected": 0,
+      "not_reviewed": 0
+    },
+    "materials": {
+      "collected": 3,
+      "rejected": 0,
+      "pending": 0,
+      "needs_manual_capture": 0,
+      "unavailable": 0
+    },
+    "fallback": {
+      "resolved": 3,
+      "open": 28
+    },
+    "coverage": {
+      "planned_product_count": 31,
+      "products_with_collected_material": 3,
+      "products_without_collected_material": 28,
+      "pending_candidate_count": 27,
+      "source_access_boundary_count": 6
+    }
+  },
+  "coverage_boundary": {
+    "planned_product_count": 31,
+    "products_with_collected_material": 3,
+    "products_without_collected_material": 28,
+    "pending_candidate_count": 27,
+    "source_access_boundary_count": 6
+  },
+  "excluded_summary": {
+    "rejected": 0,
+    "pending": 0,
+    "unavailable": 0
+  },
+  "source_evidence": {
+    "source_attempts": [
+      {
+        "id": "mobbin-call",
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&filter=screenPatterns.Call",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Call",
+        "search_mode": "screen_pattern",
+        "discovery_batch": 1,
+        "web_text_accessible": "unknown",
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": true,
+        "access_status": "paywall",
+        "observed_scope": "分类显示210屏；3个可开详情，后续预览受Pro订阅限制。WhatsApp详情已查看，单帧未显示目标发言效果。",
+        "attempt_status": "completed",
+        "failure_reason": ""
+      },
+      {
+        "id": "mobbin-ocr",
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&text_in_screenshot=call",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "call",
+        "search_mode": "text_in_screenshot",
+        "discovery_batch": 2,
+        "web_text_accessible": "unknown",
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": true,
+        "access_status": "paywall",
+        "observed_scope": "OCR检索显示100屏；首3屏为Airbnb。滚动后加载更多产品预览，但完整原图仍受Pro限制；因相关性及访问边界停止，未宣称耗尽。",
+        "attempt_status": "completed",
+        "failure_reason": ""
+      },
+      {
+        "id": "refero-voice",
+        "source_type": "ui_database",
+        "source_provider": "Refero",
+        "entry_url": "https://refero.design/apps/search?query=voice%20call",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "voice call",
+        "search_mode": "site_keyword",
+        "discovery_batch": 1,
+        "web_text_accessible": "unknown",
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": true,
+        "access_status": "login_required",
+        "observed_scope": "公开6个结果，其余显示需登录；Telegram详情可见但为视频与麦克风波纹，不是头像声纹。此限制对本轮方向性比较影响较小，官方来源提供核心案例。",
+        "attempt_status": "completed",
+        "failure_reason": ""
+      },
+      {
+        "id": "tg-official",
+        "source_type": "public_web",
+        "source_provider": "Telegram 官方",
+        "entry_url": "https://telegram.org/blog/calls-and-bots",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Telegram new calls avatar animation",
+        "search_mode": "official_article",
+        "discovery_batch": 1,
+        "web_text_accessible": true,
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": true,
+        "access_status": "accessible",
+        "observed_scope": "公开文章及完整素材可见",
+        "attempt_status": "completed",
+        "failure_reason": ""
+      },
+      {
+        "id": "wa-beta",
+        "source_type": "public_web",
+        "source_provider": "WABetaInfo",
+        "entry_url": "https://wabetainfo.com/whatsapp-beta-for-ios-22-5-0-70-whats-new/",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "WhatsApp voice waveforms iOS 22.5.0.70",
+        "search_mode": "official_article",
+        "discovery_batch": 1,
+        "web_text_accessible": true,
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": true,
+        "access_status": "accessible",
+        "observed_scope": "公开文章及完整素材可见",
+        "attempt_status": "completed",
+        "failure_reason": ""
+      },
+      {
+        "id": "fb-official",
+        "source_type": "public_web",
+        "source_provider": "Meta 官方",
+        "entry_url": "https://about.fb.com/news/2021/06/live-audio-rooms-and-podcasts-on-facebook/",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Facebook Live Audio Rooms speaking ring",
+        "search_mode": "official_article",
+        "discovery_batch": 1,
+        "web_text_accessible": true,
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": true,
+        "access_status": "accessible",
+        "observed_scope": "公开文章及完整素材可见",
+        "attempt_status": "completed",
+        "failure_reason": ""
+      },
+      {
+        "id": "wa-official",
+        "source_type": "public_web",
+        "source_provider": "Meta 官方",
+        "entry_url": "https://about.fb.com/news/2022/12/improved-calling-features-on-whatsapp/",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "WhatsApp colorful waveforms",
+        "search_mode": "public_web_search_followed_by_source",
+        "discovery_batch": 1,
+        "web_text_accessible": true,
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": true,
+        "access_status": "accessible",
+        "observed_scope": "官方文字佐证彩色声波用于识别发言者；图中手机较小且混合视频，不作核心可比较单屏。",
+        "attempt_status": "completed",
+        "failure_reason": ""
+      },
+      {
+        "id": "discord-guide",
+        "source_type": "public_web",
+        "source_provider": "Discord 官方",
+        "entry_url": "https://support.discord.com/hc/en-us/articles/360046618751-Getting-Started-on-Mobile",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Discord mobile voice call speaking indicator",
+        "search_mode": "public_web_search_followed_by_source",
+        "discovery_batch": 1,
+        "web_text_accessible": true,
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": true,
+        "access_status": "accessible",
+        "observed_scope": "已查看官方两人通话完整屏幕；未见清楚的头像发言环，挂断按钮有原始标注，不足以证明目标动效。",
+        "attempt_status": "completed",
+        "failure_reason": ""
+      },
+      {
+        "id": "discord-overlay",
+        "source_type": "public_web",
+        "source_provider": "Discord 官方",
+        "entry_url": "https://support.discord.com/hc/en-us/articles/360042693171-Mobile-Voice-Overlay-Android",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Discord mobile voice overlay avatar ring",
+        "search_mode": "public_web_search_followed_by_source",
+        "discovery_batch": 1,
+        "web_text_accessible": true,
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": true,
+        "access_status": "accessible",
+        "observed_scope": "横屏游戏的局部语音覆盖层；目标头像声纹不清楚，不作为完整语音通话页面参考。",
+        "attempt_status": "completed",
+        "failure_reason": ""
+      },
+      {
+        "id": "club-article",
+        "source_type": "public_web",
+        "source_provider": "The Podcast Host",
+        "entry_url": "https://www.thepodcasthost.com/websites-hosting/clubhouse-for-podcasters/",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Clubhouse speaking flashing beige ring",
+        "search_mode": "public_web_search_followed_by_source",
+        "discovery_batch": 1,
+        "web_text_accessible": true,
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": true,
+        "access_status": "accessible",
+        "observed_scope": "2021文章文字描述发言环，但图仅281×609且人脸文字模糊；可见头像装饰不能直接认定发言状态，质量及目标证据不足。",
+        "attempt_status": "completed",
+        "failure_reason": ""
+      },
+      {
+        "id": "spaces-blog",
+        "source_type": "public_web",
+        "source_provider": "X 官方",
+        "entry_url": "https://blog.x.com/en/product/spaces-is-here",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Twitter Spaces speaker purple waveform",
+        "search_mode": "public_web_search_followed_by_source",
+        "discovery_batch": 1,
+        "web_text_accessible": true,
+        "browser_accessible": true,
+        "browser_interactive": true,
+        "content_available": true,
+        "access_status": "accessible",
+        "observed_scope": "2021官方博客迁移后正文图片缺失；图片URL浏览器返回404，不能把搜索缩略图当完整有效素材。",
+        "attempt_status": "completed",
+        "failure_reason": ""
+      },
+      {
+        "id": "wechat-guide",
+        "source_type": "public_web",
+        "source_provider": "华为支持",
+        "entry_url": "https://consumer.huawei.com/cn/support/content/zh-cn16079154/",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "微信 语音通话 头像 声波 动效",
+        "search_mode": "public_web_search_followed_by_source",
+        "discovery_batch": 1,
+        "web_text_accessible": true,
+        "browser_accessible": "unknown",
+        "browser_interactive": "unknown",
+        "content_available": true,
+        "access_status": "accessible",
+        "observed_scope": "公开支持内容仅说明通话头像模糊背景，未提供目标声纹证据。",
+        "attempt_status": "completed",
+        "failure_reason": ""
+      },
+      {
+        "id": "line-guide",
+        "source_type": "public_web",
+        "source_provider": "LINE 帮助",
+        "entry_url": "https://help.line.me/line?contentId=20000273",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "LINE voice call speaking animation",
+        "search_mode": "public_web_search_followed_by_source",
+        "discovery_batch": 1,
+        "web_text_accessible": true,
+        "browser_accessible": "unknown",
+        "browser_interactive": "unknown",
+        "content_available": true,
+        "access_status": "accessible",
+        "observed_scope": "通话特效和贴纸说明与发言时头像声纹不同，不作有效素材。",
+        "attempt_status": "completed",
+        "failure_reason": ""
+      },
+      {
+        "id": "signal-guide",
+        "source_type": "public_web",
+        "source_provider": "Signal 支持",
+        "entry_url": "https://support.signal.org/hc/en-us/articles/360007060492-Voice-or-Video-Calling/",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Signal voice call avatar speaking",
+        "search_mode": "public_web_search_followed_by_source",
+        "discovery_batch": 1,
+        "web_text_accessible": true,
+        "browser_accessible": "unknown",
+        "browser_interactive": "unknown",
+        "content_available": true,
+        "access_status": "accessible",
+        "observed_scope": "仅有通话操作说明，未取得目标发言动效完整屏幕。",
+        "attempt_status": "completed",
+        "failure_reason": ""
+      }
+    ],
+    "candidates": [
+      {
+        "id": "db-whatsapp",
+        "source_attempt_id": "mobbin-call",
+        "product_name": "WhatsApp",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&filter=screenPatterns.Call",
+        "source_detail_url": "https://mobbin.com/screens/422b4da0-d343-491b-8a8e-1085ee345915",
+        "source_asset_url": "",
+        "candidate_rank": 1,
+        "candidate_status": "rejected",
+        "disposition_reason": "已查看通话00:35完整单屏；该静态帧不提供目标声纹外观证据，不能据此断言产品无动效。",
+        "initial_page_role": "实时语音界面候选",
+        "initial_interaction_stage": "in_progress",
+        "initial_render_state": "loaded",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Call",
+        "search_mode": "screen_pattern",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "db-messenger",
+        "source_attempt_id": "mobbin-call",
+        "product_name": "Messenger",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&filter=screenPatterns.Call",
+        "source_detail_url": "https://mobbin.com/screens/344371c1-05ea-44e7-b939-b31c87faaee4",
+        "source_asset_url": "",
+        "candidate_rank": 2,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "仅保留发现线索；未取得并审核完整目标声纹单屏。",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Call",
+        "search_mode": "screen_pattern",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "db-pi",
+        "source_attempt_id": "mobbin-call",
+        "product_name": "Pi",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&filter=screenPatterns.Call",
+        "source_detail_url": "https://mobbin.com/screens/7f86354d-c06a-4c2f-8396-616c1ac2995c",
+        "source_asset_url": "",
+        "candidate_rank": 3,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "仅保留发现线索；未取得并审核完整目标声纹单屏。",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Call",
+        "search_mode": "screen_pattern",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "db-discord",
+        "source_attempt_id": "mobbin-call",
+        "product_name": "Discord",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&filter=screenPatterns.Call",
+        "source_detail_url": "https://mobbin.com/apps/discord-ios-90f29f76-0877-4845-9633-e11b67f88ec8/59dec23c-212a-447d-b87a-992255efe464/screens",
+        "source_asset_url": "",
+        "candidate_rank": 4,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "仅保留发现线索；未取得并审核完整目标声纹单屏。",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Call",
+        "search_mode": "screen_pattern",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "db-telegram",
+        "source_attempt_id": "mobbin-call",
+        "product_name": "Telegram",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&filter=screenPatterns.Call",
+        "source_detail_url": "https://mobbin.com/apps/telegram-ios-44ac8dd4-0d80-468e-9851-c6db7df39b0b/5738e33e-ca11-4831-a07d-307d1ac543f5/screens",
+        "source_asset_url": "",
+        "candidate_rank": 5,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "仅保留发现线索；未取得并审核完整目标声纹单屏。",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Call",
+        "search_mode": "screen_pattern",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "db-granola",
+        "source_attempt_id": "mobbin-call",
+        "product_name": "Granola",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&filter=screenPatterns.Call",
+        "source_detail_url": "https://mobbin.com/apps/granola-ios-c6a2ae2a-2618-465b-9ef1-bd991224362d/1742729d-3a65-4e0a-bf1a-b80b6cdfcc2e/screens",
+        "source_asset_url": "",
+        "candidate_rank": 6,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "仅保留发现线索；未取得并审核完整目标声纹单屏。",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Call",
+        "search_mode": "screen_pattern",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "db-uber",
+        "source_attempt_id": "mobbin-call",
+        "product_name": "Uber",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&filter=screenPatterns.Call",
+        "source_detail_url": "https://mobbin.com/apps/uber-ios-51d7d6f1-1a92-4d18-bb0c-0958f4d14598/205ac674-b645-41c6-9908-40f4914d3c92/screens",
+        "source_asset_url": "",
+        "candidate_rank": 7,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "仅保留发现线索；未取得并审核完整目标声纹单屏。",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Call",
+        "search_mode": "screen_pattern",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "db-zoom",
+        "source_attempt_id": "mobbin-call",
+        "product_name": "Zoom",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&filter=screenPatterns.Call",
+        "source_detail_url": "https://mobbin.com/apps/zoom-ios-c631da7e-a1fb-4984-a1fc-040d793404ed/0be27310-a375-4675-b78d-f530ebf73e28/screens",
+        "source_asset_url": "",
+        "candidate_rank": 8,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "仅保留发现线索；未取得并审核完整目标声纹单屏。",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Call",
+        "search_mode": "screen_pattern",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "ocr-airbnb-1",
+        "source_attempt_id": "mobbin-ocr",
+        "product_name": "Airbnb",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&text_in_screenshot=call",
+        "source_detail_url": "https://mobbin.com/screens/f83e7df9-abbd-4045-941e-5777f9ecd226",
+        "source_asset_url": "",
+        "candidate_rank": 1,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "受订阅限制，仅见候选预览；不计入有效素材",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "call",
+        "search_mode": "text_in_screenshot",
+        "discovery_batch": 2,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "ocr-airbnb-2",
+        "source_attempt_id": "mobbin-ocr",
+        "product_name": "Airbnb",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&text_in_screenshot=call",
+        "source_detail_url": "https://mobbin.com/screens/2f50217b-f4f1-423e-b594-7e33845cd4bc",
+        "source_asset_url": "",
+        "candidate_rank": 2,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "受订阅限制，仅见候选预览；不计入有效素材",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "call",
+        "search_mode": "text_in_screenshot",
+        "discovery_batch": 2,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "ocr-airbnb-3",
+        "source_attempt_id": "mobbin-ocr",
+        "product_name": "Airbnb",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&text_in_screenshot=call",
+        "source_detail_url": "https://mobbin.com/screens/80b459e6-da95-4a46-a7c3-fd67f311ac2a",
+        "source_asset_url": "",
+        "candidate_rank": 3,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "受订阅限制，仅见候选预览；不计入有效素材",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "call",
+        "search_mode": "text_in_screenshot",
+        "discovery_batch": 2,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "ocr-substack-1",
+        "source_attempt_id": "mobbin-ocr",
+        "product_name": "Substack",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&text_in_screenshot=call",
+        "source_detail_url": "https://mobbin.com/apps/substack-ios-b6c44af8-cf5d-4e04-b6d6-6873da839d0d/5242013f-e051-4c8b-8050-29bf4339de22/screens",
+        "source_asset_url": "",
+        "candidate_rank": 1,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "受订阅限制，仅见候选预览；不计入有效素材",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "call",
+        "search_mode": "text_in_screenshot",
+        "discovery_batch": 2,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "ocr-tiimo-1",
+        "source_attempt_id": "mobbin-ocr",
+        "product_name": "Tiimo",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&text_in_screenshot=call",
+        "source_detail_url": "https://mobbin.com/apps/tiimo-ios-92e196c8-3689-45c1-8869-449f9b7207c4/dc39e0c5-e9cb-4411-a8c4-75cc3a5e8169/screens",
+        "source_asset_url": "",
+        "candidate_rank": 1,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "受订阅限制，仅见候选预览；不计入有效素材",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "call",
+        "search_mode": "text_in_screenshot",
+        "discovery_batch": 2,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "ocr-zesty-1",
+        "source_attempt_id": "mobbin-ocr",
+        "product_name": "Zesty",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&text_in_screenshot=call",
+        "source_detail_url": "https://mobbin.com/apps/zesty-ios-30c11d7e-20b8-4cba-a1ef-16cd0334f360/ccd0b6ad-86f2-46a1-8fc8-b09872d5251d/screens",
+        "source_asset_url": "",
+        "candidate_rank": 1,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "受订阅限制，仅见候选预览；不计入有效素材",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "call",
+        "search_mode": "text_in_screenshot",
+        "discovery_batch": 2,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "ocr-zocdoc-1",
+        "source_attempt_id": "mobbin-ocr",
+        "product_name": "Zocdoc",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&text_in_screenshot=call",
+        "source_detail_url": "https://mobbin.com/apps/zocdoc-ios-89d74a60-29fd-45d7-99b4-da5dc37538e5/e1e4d9b8-3588-42c5-8519-a2bc6d069562/screens",
+        "source_asset_url": "",
+        "candidate_rank": 1,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "受订阅限制，仅见候选预览；不计入有效素材",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "call",
+        "search_mode": "text_in_screenshot",
+        "discovery_batch": 2,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "ocr-beside-1",
+        "source_attempt_id": "mobbin-ocr",
+        "product_name": "Beside",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&text_in_screenshot=call",
+        "source_detail_url": "https://mobbin.com/apps/beside-ios-7ec4a660-83da-42bf-9499-5b5e9cc31d18/7ae7e94f-389a-47ec-88c9-da531d483011/screens",
+        "source_asset_url": "",
+        "candidate_rank": 1,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "受订阅限制，仅见候选预览；不计入有效素材",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "call",
+        "search_mode": "text_in_screenshot",
+        "discovery_batch": 2,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "ocr-swiggy-1",
+        "source_attempt_id": "mobbin-ocr",
+        "product_name": "Swiggy",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&text_in_screenshot=call",
+        "source_detail_url": "https://mobbin.com/apps/swiggy-ios-7fa88b22-91ce-40bd-ac85-7f9b93f01a3d/0429cf1a-f185-4f54-ad85-d359c6f4c422/screens",
+        "source_asset_url": "",
+        "candidate_rank": 1,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "受订阅限制，仅见候选预览；不计入有效素材",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "call",
+        "search_mode": "text_in_screenshot",
+        "discovery_batch": 2,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "ocr-future-pro-1",
+        "source_attempt_id": "mobbin-ocr",
+        "product_name": "Future Pro",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&text_in_screenshot=call",
+        "source_detail_url": "https://mobbin.com/apps/future-pro-ios-e5c0e84e-d7e7-46cd-9662-23bffc92ca32/8fba2dd4-4fc0-4314-8f01-68905043db53/screens",
+        "source_asset_url": "",
+        "candidate_rank": 1,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "受订阅限制，仅见候选预览；不计入有效素材",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "call",
+        "search_mode": "text_in_screenshot",
+        "discovery_batch": 2,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "ocr-textnow-1",
+        "source_attempt_id": "mobbin-ocr",
+        "product_name": "TextNow",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&text_in_screenshot=call",
+        "source_detail_url": "https://mobbin.com/apps/text-now-ios-0660ad4c-c550-475e-8273-8437507fd998/bda3a2ad-9ea3-4040-a019-0fc83389ee36/screens",
+        "source_asset_url": "",
+        "candidate_rank": 1,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "受订阅限制，仅见候选预览；不计入有效素材",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "call",
+        "search_mode": "text_in_screenshot",
+        "discovery_batch": 2,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "ocr-bolt-1",
+        "source_attempt_id": "mobbin-ocr",
+        "product_name": "Bolt",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&text_in_screenshot=call",
+        "source_detail_url": "https://mobbin.com/apps/bolt-ios-f0a3d6d3-1368-4e56-9865-b0e2fa909bfb/7affebb7-7144-4778-b5a9-db074118b2ea/screens",
+        "source_asset_url": "",
+        "candidate_rank": 1,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "受订阅限制，仅见候选预览；不计入有效素材",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "call",
+        "search_mode": "text_in_screenshot",
+        "discovery_batch": 2,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "ocr-tinder-1",
+        "source_attempt_id": "mobbin-ocr",
+        "product_name": "Tinder",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&text_in_screenshot=call",
+        "source_detail_url": "https://mobbin.com/apps/tinder-ios-07fb8b21-7220-4f22-b3ad-d598f140b438/fdac2d36-68c0-45f9-8c7c-069ce350e970/screens",
+        "source_asset_url": "",
+        "candidate_rank": 1,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "受订阅限制，仅见候选预览；不计入有效素材",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "call",
+        "search_mode": "text_in_screenshot",
+        "discovery_batch": 2,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "ocr-revolut-1",
+        "source_attempt_id": "mobbin-ocr",
+        "product_name": "Revolut",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&text_in_screenshot=call",
+        "source_detail_url": "https://mobbin.com/apps/revolut-ios-28b2d970-a05d-4509-99dd-83d47dbc3a16/87607723-6b74-498c-8fee-c54d7c9a8617/screens",
+        "source_asset_url": "",
+        "candidate_rank": 1,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "受订阅限制，仅见候选预览；不计入有效素材",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "call",
+        "search_mode": "text_in_screenshot",
+        "discovery_batch": 2,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "ocr-waymo-1",
+        "source_attempt_id": "mobbin-ocr",
+        "product_name": "Waymo",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://mobbin.com/search/apps/ios?content_type=screens&sort=popularity&text_in_screenshot=call",
+        "source_detail_url": "https://mobbin.com/apps/waymo-ios-028a65c1-23a8-4fe1-bcf0-aab15ced5842/0e31114f-86fd-4619-a1c4-e8f94e4aa770/screens",
+        "source_asset_url": "",
+        "candidate_rank": 1,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "受订阅限制，仅见候选预览；不计入有效素材",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "call",
+        "search_mode": "text_in_screenshot",
+        "discovery_batch": 2,
+        "source_type": "ui_database",
+        "source_provider": "Mobbin",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "ref-23445835",
+        "source_attempt_id": "refero-voice",
+        "product_name": "WhatsApp",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://refero.design/apps/search?query=voice%20call",
+        "source_detail_url": "https://refero.design/screens/23445835-7a79-474a-ba24-86c7e74428a2?query=voice%20call&source=search",
+        "source_asset_url": "",
+        "candidate_rank": 1,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开检索发现，未完成目标单屏审核；不计入有效素材。",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "voice call",
+        "search_mode": "site_keyword",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "Refero",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "ref-ea4b232c",
+        "source_attempt_id": "refero-voice",
+        "product_name": "Telegram",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://refero.design/apps/search?query=voice%20call",
+        "source_detail_url": "https://refero.design/screens/ea4b232c-4bec-4c59-9c65-23d695c911e7?query=voice%20call&source=search",
+        "source_asset_url": "",
+        "candidate_rank": 2,
+        "candidate_status": "rejected",
+        "disposition_reason": "已逐图查看：多人视频通话及麦克风按钮波纹；头像声纹目标不匹配。",
+        "initial_page_role": "实时语音界面候选",
+        "initial_interaction_stage": "in_progress",
+        "initial_render_state": "loaded",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "voice call",
+        "search_mode": "site_keyword",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "Refero",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "ref-b28e1e6d",
+        "source_attempt_id": "refero-voice",
+        "product_name": "ChatGPT",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://refero.design/apps/search?query=voice%20call",
+        "source_detail_url": "https://refero.design/screens/b28e1e6d-3f6b-4d36-bef4-56714f0eac24?query=voice%20call&source=search",
+        "source_asset_url": "",
+        "candidate_rank": 3,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开检索发现，未完成目标单屏审核；不计入有效素材。",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "voice call",
+        "search_mode": "site_keyword",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "Refero",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "ref-cd79e6e9",
+        "source_attempt_id": "refero-voice",
+        "product_name": "X Spaces",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://refero.design/apps/search?query=voice%20call",
+        "source_detail_url": "https://refero.design/screens/cd79e6e9-4eb6-4502-86ab-2a7caec6c92c?query=voice%20call&source=search",
+        "source_asset_url": "",
+        "candidate_rank": 4,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开检索发现，未完成目标单屏审核；不计入有效素材。",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "voice call",
+        "search_mode": "site_keyword",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "Refero",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "ref-1f6daca5",
+        "source_attempt_id": "refero-voice",
+        "product_name": "Gmail",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://refero.design/apps/search?query=voice%20call",
+        "source_detail_url": "https://refero.design/screens/1f6daca5-b172-43f5-81fd-3ecb137eb778?query=voice%20call&source=search",
+        "source_asset_url": "",
+        "candidate_rank": 5,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开检索发现，未完成目标单屏审核；不计入有效素材。",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "voice call",
+        "search_mode": "site_keyword",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "Refero",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "ref-5cef3e39",
+        "source_attempt_id": "refero-voice",
+        "product_name": "WhatsApp",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://refero.design/apps/search?query=voice%20call",
+        "source_detail_url": "https://refero.design/screens/5cef3e39-224d-4533-9211-eacde0415d5d?query=voice%20call&source=search",
+        "source_asset_url": "",
+        "candidate_rank": 6,
+        "candidate_status": "not_reviewed",
+        "disposition_reason": "公开检索发现，未完成目标单屏审核；不计入有效素材。",
+        "initial_page_role": "待逐图确认",
+        "initial_interaction_stage": "unknown",
+        "initial_render_state": "unknown",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "voice call",
+        "search_mode": "site_keyword",
+        "discovery_batch": 1,
+        "source_type": "ui_database",
+        "source_provider": "Refero",
+        "target_surface": "mobile_app",
+        "browser_session_id": "iab-3",
+        "browser_session_kind": "agent_browser"
+      },
+      {
+        "id": "tg-active",
+        "source_attempt_id": "tg-official",
+        "product_name": "Telegram",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://telegram.org/blog/calls-and-bots",
+        "source_detail_url": "https://telegram.org/blog/calls-and-bots",
+        "source_asset_url": "https://telegram.org/file/400780400824/5/nMT1AZRY-Bs.7958640.mp4/dd702112956a1096df",
+        "candidate_rank": 1,
+        "candidate_status": "accepted",
+        "disposition_reason": "2023-12-31官方视频，已接通00:00–00:01；可观察头像外沿有机波纹。提取完整屏幕动图，未补帧或重绘。",
+        "initial_page_role": "实时语音界面候选",
+        "initial_interaction_stage": "in_progress",
+        "initial_render_state": "loaded",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Telegram new calls avatar animation",
+        "search_mode": "official_article",
+        "discovery_batch": 1,
+        "source_type": "public_web",
+        "source_provider": "Telegram 官方",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "wa-active",
+        "source_attempt_id": "wa-beta",
+        "product_name": "WhatsApp",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://wabetainfo.com/whatsapp-beta-for-ios-22-5-0-70-whats-new/",
+        "source_detail_url": "https://wabetainfo.com/whatsapp-beta-for-ios-22-5-0-70-whats-new/",
+        "source_asset_url": "https://wabetainfo.com/wp-content/uploads/2022/02/WA_VOICE_CALLS_NEW_UI_IOS.png",
+        "candidate_rank": 1,
+        "candidate_status": "accepted",
+        "disposition_reason": "2022-02-19 iOS beta22.5.0.70完整群组语音屏；头像旁可见独立彩色波形，文章说明为实时语音波形。静态图不证明节奏。",
+        "initial_page_role": "实时语音界面候选",
+        "initial_interaction_stage": "in_progress",
+        "initial_render_state": "loaded",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "WhatsApp voice waveforms iOS 22.5.0.70",
+        "search_mode": "official_article",
+        "discovery_batch": 1,
+        "source_type": "public_web",
+        "source_provider": "WABetaInfo",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "fb-active",
+        "source_attempt_id": "fb-official",
+        "product_name": "Facebook Live Audio Rooms",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://about.fb.com/news/2021/06/live-audio-rooms-and-podcasts-on-facebook/",
+        "source_detail_url": "https://about.fb.com/news/2021/06/live-audio-rooms-and-podcasts-on-facebook/",
+        "source_asset_url": "https://about.fb.com/wp-content/uploads/2021/06/01_LAR_Exp.jpg",
+        "candidate_rank": 1,
+        "candidate_status": "accepted",
+        "disposition_reason": "2021-06-21官方上线文章内完整移动语音房屏幕；Amanda头像外有蓝紫光环。历史语音房延展，不等同一对一通话。",
+        "initial_page_role": "实时语音界面候选",
+        "initial_interaction_stage": "in_progress",
+        "initial_render_state": "loaded",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Facebook Live Audio Rooms speaking ring",
+        "search_mode": "official_article",
+        "discovery_batch": 1,
+        "source_type": "public_web",
+        "source_provider": "Meta 官方",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cand-wa-official",
+        "source_attempt_id": "wa-official",
+        "product_name": "WhatsApp",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://about.fb.com/news/2022/12/improved-calling-features-on-whatsapp/",
+        "source_detail_url": "https://about.fb.com/news/2022/12/improved-calling-features-on-whatsapp/",
+        "source_asset_url": "https://about.fb.com/wp-content/uploads/2022/12/01_Group-Call-Settings.jpg",
+        "candidate_rank": 1,
+        "candidate_status": "rejected",
+        "disposition_reason": "官方文字佐证彩色声波用于识别发言者；图中手机较小且混合视频，不作核心可比较单屏。",
+        "initial_page_role": "实时语音界面候选",
+        "initial_interaction_stage": "in_progress",
+        "initial_render_state": "loaded",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "WhatsApp colorful waveforms",
+        "search_mode": "public_web_search_followed_by_source",
+        "discovery_batch": 1,
+        "source_type": "public_web",
+        "source_provider": "Meta 官方",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cand-discord-guide",
+        "source_attempt_id": "discord-guide",
+        "product_name": "Discord",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://support.discord.com/hc/en-us/articles/360046618751-Getting-Started-on-Mobile",
+        "source_detail_url": "https://support.discord.com/hc/en-us/articles/360046618751-Getting-Started-on-Mobile",
+        "source_asset_url": "https://support.discord.com/hc/article_attachments/29019002604311",
+        "candidate_rank": 1,
+        "candidate_status": "rejected",
+        "disposition_reason": "已查看官方两人通话完整屏幕；未见清楚的头像发言环，挂断按钮有原始标注，不足以证明目标动效。",
+        "initial_page_role": "实时语音界面候选",
+        "initial_interaction_stage": "in_progress",
+        "initial_render_state": "loaded",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Discord mobile voice call speaking indicator",
+        "search_mode": "public_web_search_followed_by_source",
+        "discovery_batch": 1,
+        "source_type": "public_web",
+        "source_provider": "Discord 官方",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cand-discord-overlay",
+        "source_attempt_id": "discord-overlay",
+        "product_name": "Discord",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://support.discord.com/hc/en-us/articles/360042693171-Mobile-Voice-Overlay-Android",
+        "source_detail_url": "https://support.discord.com/hc/en-us/articles/360042693171-Mobile-Voice-Overlay-Android",
+        "source_asset_url": "https://support.discord.com/hc/article_attachments/25421595260055",
+        "candidate_rank": 1,
+        "candidate_status": "rejected",
+        "disposition_reason": "横屏游戏的局部语音覆盖层；目标头像声纹不清楚，不作为完整语音通话页面参考。",
+        "initial_page_role": "实时语音界面候选",
+        "initial_interaction_stage": "in_progress",
+        "initial_render_state": "loaded",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Discord mobile voice overlay avatar ring",
+        "search_mode": "public_web_search_followed_by_source",
+        "discovery_batch": 1,
+        "source_type": "public_web",
+        "source_provider": "Discord 官方",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cand-club-article",
+        "source_attempt_id": "club-article",
+        "product_name": "Clubhouse",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://www.thepodcasthost.com/websites-hosting/clubhouse-for-podcasters/",
+        "source_detail_url": "https://www.thepodcasthost.com/websites-hosting/clubhouse-for-podcasters/",
+        "source_asset_url": "https://www.thepodcasthost.com/wp-content/uploads/2021/03/clubhouse-chat-room.png",
+        "candidate_rank": 1,
+        "candidate_status": "rejected",
+        "disposition_reason": "2021文章文字描述发言环，但图仅281×609且人脸文字模糊；可见头像装饰不能直接认定发言状态，质量及目标证据不足。",
+        "initial_page_role": "实时语音界面候选",
+        "initial_interaction_stage": "in_progress",
+        "initial_render_state": "loaded",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Clubhouse speaking flashing beige ring",
+        "search_mode": "public_web_search_followed_by_source",
+        "discovery_batch": 1,
+        "source_type": "public_web",
+        "source_provider": "The Podcast Host",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cand-spaces-blog",
+        "source_attempt_id": "spaces-blog",
+        "product_name": "X Spaces",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://blog.x.com/en/product/spaces-is-here",
+        "source_detail_url": "https://blog.x.com/en/product/spaces-is-here",
+        "source_asset_url": "https://blog.x.com/content/dam/blog-twitter/official/en_us/products/2021/spaces/viz4.png.img.fullhd.medium.png",
+        "candidate_rank": 1,
+        "candidate_status": "rejected",
+        "disposition_reason": "2021官方博客迁移后正文图片缺失；图片URL浏览器返回404，不能把搜索缩略图当完整有效素材。",
+        "initial_page_role": "实时语音界面候选",
+        "initial_interaction_stage": "in_progress",
+        "initial_render_state": "loaded",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Twitter Spaces speaker purple waveform",
+        "search_mode": "public_web_search_followed_by_source",
+        "discovery_batch": 1,
+        "source_type": "public_web",
+        "source_provider": "X 官方",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cand-wechat-guide",
+        "source_attempt_id": "wechat-guide",
+        "product_name": "微信",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://consumer.huawei.com/cn/support/content/zh-cn16079154/",
+        "source_detail_url": "https://consumer.huawei.com/cn/support/content/zh-cn16079154/",
+        "source_asset_url": "",
+        "candidate_rank": 1,
+        "candidate_status": "rejected",
+        "disposition_reason": "公开支持内容仅说明通话头像模糊背景，未提供目标声纹证据。",
+        "initial_page_role": "实时语音界面候选",
+        "initial_interaction_stage": "in_progress",
+        "initial_render_state": "loaded",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "微信 语音通话 头像 声波 动效",
+        "search_mode": "public_web_search_followed_by_source",
+        "discovery_batch": 1,
+        "source_type": "public_web",
+        "source_provider": "华为支持",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cand-line-guide",
+        "source_attempt_id": "line-guide",
+        "product_name": "LINE",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://help.line.me/line?contentId=20000273",
+        "source_detail_url": "https://help.line.me/line?contentId=20000273",
+        "source_asset_url": "",
+        "candidate_rank": 1,
+        "candidate_status": "rejected",
+        "disposition_reason": "通话特效和贴纸说明与发言时头像声纹不同，不作有效素材。",
+        "initial_page_role": "实时语音界面候选",
+        "initial_interaction_stage": "in_progress",
+        "initial_render_state": "loaded",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "LINE voice call speaking animation",
+        "search_mode": "public_web_search_followed_by_source",
+        "discovery_batch": 1,
+        "source_type": "public_web",
+        "source_provider": "LINE 帮助",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "cand-signal-guide",
+        "source_attempt_id": "signal-guide",
+        "product_name": "Signal",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://support.signal.org/hc/en-us/articles/360007060492-Voice-or-Video-Calling/",
+        "source_detail_url": "https://support.signal.org/hc/en-us/articles/360007060492-Voice-or-Video-Calling/",
+        "source_asset_url": "",
+        "candidate_rank": 1,
+        "candidate_status": "rejected",
+        "disposition_reason": "仅有通话操作说明，未取得目标发言动效完整屏幕。",
+        "initial_page_role": "实时语音界面候选",
+        "initial_interaction_stage": "in_progress",
+        "initial_render_state": "loaded",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Signal voice call avatar speaking",
+        "search_mode": "public_web_search_followed_by_source",
+        "discovery_batch": 1,
+        "source_type": "public_web",
+        "source_provider": "Signal 支持",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "discord-upstream-29019007939991",
+        "source_attempt_id": "discord-guide",
+        "product_name": "Discord",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://support.discord.com/hc/en-us/articles/360046618751-Getting-Started-on-Mobile",
+        "source_detail_url": "https://support.discord.com/hc/en-us/articles/360046618751-Getting-Started-on-Mobile",
+        "source_asset_url": "https://support.discord.com/hc/article_attachments/29019007939991",
+        "candidate_rank": 1,
+        "candidate_status": "rejected",
+        "disposition_reason": "已查看；服务器/聊天上游页面，不是已接通语音通话。",
+        "initial_page_role": "实时语音界面候选",
+        "initial_interaction_stage": "in_progress",
+        "initial_render_state": "loaded",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Discord mobile voice call speaking indicator",
+        "search_mode": "public_web_search_followed_by_source",
+        "discovery_batch": 1,
+        "source_type": "public_web",
+        "source_provider": "Discord 官方",
+        "target_surface": "mobile_app"
+      },
+      {
+        "id": "discord-upstream-29019007946007",
+        "source_attempt_id": "discord-guide",
+        "product_name": "Discord",
+        "target_page": "已接通语音通话或实时语音房中的头像发言反馈",
+        "source_entry_url": "https://support.discord.com/hc/en-us/articles/360046618751-Getting-Started-on-Mobile",
+        "source_detail_url": "https://support.discord.com/hc/en-us/articles/360046618751-Getting-Started-on-Mobile",
+        "source_asset_url": "https://support.discord.com/hc/article_attachments/29019007946007",
+        "candidate_rank": 1,
+        "candidate_status": "rejected",
+        "disposition_reason": "已查看；服务器/聊天上游页面，不是已接通语音通话。",
+        "initial_page_role": "实时语音界面候选",
+        "initial_interaction_stage": "in_progress",
+        "initial_render_state": "loaded",
+        "query_mapping": {
+          "raw_page_intent": "通话中头像声纹动效",
+          "mapped_terms": [
+            "ongoing voice call",
+            "active speaker indicator",
+            "avatar speaking animation",
+            "audio waveform",
+            "voice chat"
+          ],
+          "source_taxonomy_terms": [
+            "Call Screen",
+            "Calling Flow",
+            "Calling",
+            "Avatar"
+          ]
+        },
+        "actual_query": "Discord mobile voice call speaking indicator",
+        "search_mode": "public_web_search_followed_by_source",
+        "discovery_batch": 1,
+        "source_type": "public_web",
+        "source_provider": "Discord 官方",
+        "target_surface": "mobile_app"
+      }
+    ],
+    "candidate_pool": [
+      "tg-active",
+      "wa-active",
+      "fb-active"
+    ],
+    "candidate_limit": {
+      "max": 50,
+      "unit": "candidate_records",
+      "applies_to": "candidate_pool",
+      "ordering_basis": "先目标头像发言反馈，再单屏质量、来源与动态证据；只保留可确认样本，不凑数量。",
+      "truncated_candidate_ids": []
+    },
+    "access_preparation": {
+      "schema_version": 1,
+      "id": "voice-avatar-access-checkpoint",
+      "research_scope": "已接通语音通话或实时语音房中的头像发言反馈",
+      "started_at": "2026-11-05T10:54:21+08:00",
+      "completed_at": "2026-11-05T10:54:21+08:00",
+      "relevant_source_attempt_ids": [
+        "mobbin-ocr",
+        "refero-voice"
+      ],
+      "checks": [
+        {
+          "id": "checkpoint-mobbin-ocr",
+          "source_attempt_id": "mobbin-ocr",
+          "phase": "preflight",
+          "checked_at": "2026-11-05T10:54:21+08:00",
+          "browser_session_id": "iab-3",
+          "browser_session_kind": "agent_browser",
+          "browser_tab_id": "1",
+          "page_open": true,
+          "search_usable": true,
+          "filter_usable": true,
+          "detail_usable": true,
+          "original_asset_usable": "unknown",
+          "pagination_usable": true,
+          "authentication_state": "authenticated",
+          "access_barrier": "paywall",
+          "visible_scope": "当前会话OCR检索与滚动可用；首3张可进详情，其余原图受Pro限制。",
+          "coverage_impact": "minor",
+          "notes": "继续前的实际能力检查；此前发现操作有记录但未保存精确时间，不伪造早期预检时间。公开官方素材可支撑本轮外观机制比较，不能补足当前版本或精确时序。"
+        },
+        {
+          "id": "checkpoint-refero-voice",
+          "source_attempt_id": "refero-voice",
+          "phase": "preflight",
+          "checked_at": "2026-11-05T10:54:21+08:00",
+          "browser_session_id": "iab-3",
+          "browser_session_kind": "agent_browser",
+          "browser_tab_id": "2",
+          "page_open": true,
+          "search_usable": true,
+          "filter_usable": "unknown",
+          "detail_usable": true,
+          "original_asset_usable": "unknown",
+          "pagination_usable": "unknown",
+          "authentication_state": "unknown",
+          "access_barrier": "paywall",
+          "visible_scope": "当前会话仍可查看Telegram详情；其他页面显示Pro，检索页此前显示6项公开结果及登录限制。",
+          "coverage_impact": "minor",
+          "notes": "继续前的实际能力检查；此前发现操作有记录但未保存精确时间，不伪造早期预检时间。公开官方素材可支撑本轮外观机制比较，不能补足当前版本或精确时序。"
+        }
+      ],
+      "decision": {
+        "status": "not_required",
+        "prompted_at": "",
+        "decided_at": "2026-11-05T10:54:21+08:00",
+        "restricted_source_attempt_ids": [],
+        "summary": "保留现有有效会话；数据库部分受订阅限制，公开官方素材可支撑本轮小样本方向比较，无需登录或购买。",
+        "choice_is_final_for_batch": false
+      },
+      "resume": {
+        "status": "not_needed",
+        "checkpoint_candidate_ids": [],
+        "completed_candidate_ids": [],
+        "remaining_candidate_ids": [],
+        "recheck_ids": [],
+        "resumed_at": ""
+      },
+      "current_checks_by_source": {
+        "mobbin-ocr": "checkpoint-mobbin-ocr",
+        "refero-voice": "checkpoint-refero-voice"
+      }
+    },
+    "access_preparation_status": "validated"
+  },
+  "analysis": {
+    "schema_version": 2,
+    "title": "通话中头像声纹动效竞品参考",
+    "research": {
+      "question": "通话中声音反馈如何与头像结合，哪种形式适合当前单人大头像界面？",
+      "scope": "2026-11-05检索；实际纳入2021–2023年历史移动界面：一对一通话、群组通话及明确标记的语音房延展。",
+      "goals": [
+        "搜集与用户现有语音通话界面相关的头像声纹动效案例。"
+      ],
+      "constraints": [
+        "以移动端已接通状态为主，排除响铃、拨号、语音消息、概念稿。",
+        "动态素材优先；静态帧不用于推断时间参数。"
+      ]
+    },
+    "overall": {
+      "id": "overall",
+      "kind": "inference",
+      "statement": "Telegram 的头像外沿波纹最接近你的大头像构图；WhatsApp 的旁置声波适合多人卡片，Facebook 的渐变光环可参考发言者识别。",
+      "evidence_refs": [
+        {
+          "kind": "material",
+          "id": "mat-tg-active"
+        },
+        {
+          "kind": "material",
+          "id": "mat-wa-active"
+        },
+        {
+          "kind": "material",
+          "id": "mat-fb-active"
+        }
+      ],
+      "analysis_refs": [
+        "cmp-placement",
+        "cmp-perimeter"
+      ],
+      "recommendation": "优先在头像外试做1–2层低透明度波纹，保持人物图像稳定；先验证说话、停顿、静音的区别。",
+      "applicability": "沿用当前单人圆头像、模糊背景与底部字幕的布局。",
+      "limitations": "层数属于本次设计建议，非竞品测量参数；历史素材不足以确定动效时序。"
+    },
+    "current_state": {
+      "id": "current",
+      "description": "用户提供的大头像语音通话设计：00:00:23计时、圆形人物头像、姓名、模糊照片背景、底部字幕及麦克风/挂断/扬声器。",
+      "images": [
+        {
+          "id": "current-screen",
+          "image_path": "assets/current-a12310f662a9fba6.png",
+          "caption": "用户提供的静态现状图；不计入竞品样本。"
+        }
+      ],
+      "regions": [
+        {
+          "id": "current-avatar",
+          "image_id": "current-screen",
+          "label": "头像与周围留白",
+          "visible_fact": "圆头像位于画面上半部中央，周围为模糊背景，下方是姓名。"
+        },
+        {
+          "id": "current-caption",
+          "image_id": "current-screen",
+          "label": "字幕与通话控制",
+          "visible_fact": "靠近底部显示一句字幕，其下为三枚通话控制按钮。"
+        }
+      ],
+      "findings": [
+        {
+          "id": "current-fit",
+          "kind": "inference",
+          "statement": "你的头像周围有留白，适合承接外沿波纹；底部已有字幕，新增动效应尽量收在头像附近。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-tg-active"
+            },
+            {
+              "kind": "material",
+              "id": "mat-wa-active"
+            },
+            {
+              "kind": "current_state",
+              "id": "current-avatar"
+            }
+          ],
+          "analysis_refs": [
+            "current-analysis",
+            "cmp-placement"
+          ],
+          "recommendation": "先做头像外沿小范围反馈，并分别检查亮、暗背景下的可辨识性。",
+          "applicability": "沿用当前画面结构。",
+          "limitations": "用户只提供静态图，不能据此判断现有方案是否已经有动效。"
+        }
+      ]
+    },
+    "groups": [
+      {
+        "group_id": "avatar-ripple",
+        "takeaway": {
+          "id": "group-ripple",
+          "kind": "inference",
+          "statement": "把声音反馈围绕人物展开，最容易沿用你现有的单人大头像构图。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-tg-active"
+            }
+          ],
+          "analysis_refs": [
+            "obs-tg",
+            "cmp-placement"
+          ],
+          "recommendation": "外轮廓轻微形变，人物本身保持稳定。",
+          "applicability": "头像周围有足够留白。",
+          "limitations": "原片不能验证声纹与人声的准确同步。"
+        }
+      },
+      {
+        "group_id": "adjacent-wave",
+        "takeaway": {
+          "id": "group-wave",
+          "kind": "inference",
+          "statement": "把头像与波形分开，适合需要同时区分多个参与者的卡片。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-wa-active"
+            }
+          ],
+          "analysis_refs": [
+            "obs-wa",
+            "cmp-placement"
+          ],
+          "recommendation": "未来多人模式可复用头像旁的小型波形区。",
+          "applicability": "参与者以独立卡片排列。",
+          "limitations": "当前单人大头像界面引入宽波形需要额外空间；图为历史beta版。"
+        }
+      },
+      {
+        "group_id": "speaker-halo",
+        "takeaway": {
+          "id": "group-halo",
+          "kind": "inference",
+          "statement": "用清楚的轮廓区分发言者，可作为更克制的外沿提示参考。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-fb-active"
+            }
+          ],
+          "analysis_refs": [
+            "obs-fb",
+            "cmp-perimeter"
+          ],
+          "recommendation": "参考轮廓与静音小标的分工，降低用于单人通话时的饱和度。",
+          "applicability": "需要同时识别人和语音状态。",
+          "limitations": "历史语音房延展；静态图不能确认光环如何运动。"
+        }
+      }
+    ],
+    "materials": [
+      {
+        "material_id": "mat-tg-active",
+        "insight": {
+          "id": "insight-tg",
+          "kind": "inference",
+          "statement": "浅色波纹紧贴头像外沿，形变时仍保留稳定的人物主体；动图可直接观察轮廓变化。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-tg-active"
+            }
+          ],
+          "analysis_refs": [
+            "obs-tg",
+            "cmp-perimeter"
+          ],
+          "recommendation": "重点参考波纹与头像的贴合关系；在你的暖色模糊底上测试辨识度。",
+          "applicability": "头像为视觉中心的一对一通话。",
+          "limitations": "2023官方演示，仅截取1.2秒原速片段；不把循环接点当真实产品节奏。"
+        }
+      },
+      {
+        "material_id": "mat-wa-active",
+        "insight": {
+          "id": "insight-wa",
+          "kind": "inference",
+          "statement": "彩色点线和竖柱在头像旁独立展开，卡片边框沿用同色，适合并列区分参与者。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-wa-active"
+            }
+          ],
+          "analysis_refs": [
+            "obs-wa",
+            "cmp-placement"
+          ],
+          "recommendation": "保留作多人模式参考；当前布局只借鉴“小范围声音反馈”。",
+          "applicability": "参与者卡片有横向空间。",
+          "limitations": "2022 iOS测试版静态截图；音量响应和动画方式需另看录屏。"
+        }
+      },
+      {
+        "material_id": "mat-fb-active",
+        "insight": {
+          "id": "insight-fb",
+          "kind": "inference",
+          "statement": "Amanda 头像外的蓝紫光环与其他头像形成差异，静音另用小图标表达。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-fb-active"
+            }
+          ],
+          "analysis_refs": [
+            "obs-fb",
+            "cmp-perimeter"
+          ],
+          "recommendation": "参考状态集中在头像附近的做法；在现有照片底上减少颜色与扩张面积。",
+          "applicability": "希望人物识别和语音状态一起被看到。",
+          "limitations": "2021历史语音房，只支持局部外观参考；不是当前版本或一对一通话。"
+        }
+      }
+    ],
+    "synthesis": {
+      "findings": [
+        {
+          "id": "next-order",
+          "kind": "inference",
+          "statement": "参考顺序：先看 Telegram 的外沿形变，再看 Facebook 的状态区分；多人扩展时再采用 WhatsApp 的卡片与独立声波。",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-tg-active"
+            },
+            {
+              "kind": "material",
+              "id": "mat-fb-active"
+            },
+            {
+              "kind": "material",
+              "id": "mat-wa-active"
+            }
+          ],
+          "analysis_refs": [
+            "cmp-placement",
+            "cmp-perimeter"
+          ],
+          "recommendation": "做同屏对比原型：低透明波纹与窄光环两种；将姓名、字幕阅读和状态识别作为评估重点。",
+          "applicability": "保持用户既有布局，先比较局部效果。",
+          "limitations": "这是基于样本构图的方案筛选建议，尚无用户测试或性能结论。"
+        }
+      ],
+      "validation_questions": [
+        {
+          "id": "q-silence",
+          "kind": "question",
+          "statement": "停顿时波纹如何收回，才能与“仍在说话”形成清楚区别？",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-tg-active"
+            },
+            {
+              "kind": "material",
+              "id": "mat-fb-active"
+            }
+          ],
+          "analysis_refs": [
+            "cmp-perimeter"
+          ]
+        },
+        {
+          "id": "q-source",
+          "kind": "question",
+          "statement": "头像代表对方时，视觉是否只反馈对方声音？本地麦克风静音与远端发言能否被分别识别？",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-tg-active"
+            },
+            {
+              "kind": "material",
+              "id": "mat-wa-active"
+            }
+          ],
+          "analysis_refs": [
+            "cmp-placement"
+          ]
+        },
+        {
+          "id": "q-caption",
+          "kind": "question",
+          "statement": "在你这张亮暗混合的模糊背景上，波纹是否清楚，同时不分散对底部字幕的注意力？",
+          "evidence_refs": [
+            {
+              "kind": "material",
+              "id": "mat-tg-active"
+            },
+            {
+              "kind": "material",
+              "id": "mat-fb-active"
+            },
+            {
+              "kind": "current_state",
+              "id": "current-caption"
+            }
+          ],
+          "analysis_refs": [
+            "cmp-perimeter",
+            "current-analysis"
+          ]
+        }
+      ]
+    },
+    "analysis_process": {
+      "material_observations": [
+        {
+          "id": "obs-tg",
+          "material_id": "mat-tg-active",
+          "visible_facts": [
+            "头像位于上半屏中央，姓名与00:00–00:01计时在下方。",
+            "头像外有浅色半透明多层轮廓；短片不同帧的外沿形状与厚度有变化，人物图像未随外沿一起变形。",
+            "扬声器、视频、静音和挂断分布在底部；背景在原片中有过渡变化。"
+          ],
+          "evidence_boundaries": [
+            "来自2023-12-31官方演示，不是2026实机当前版。",
+            "原片3.45–4.65秒按正常速度循环；循环接点不是产品自身循环。",
+            "不能从该演示验证波纹是否逐帧对应远端人声音量，也不能量化响应延迟。背景变化、加密提示不归为头像声纹。"
+          ]
+        },
+        {
+          "id": "obs-wa",
+          "material_id": "mat-wa-active",
+          "visible_facts": [
+            "三张参与者卡片分别有黄色、青色轮廓。",
+            "卡片内头像靠左下，点线与不同高度的竖柱波形在头像右侧，颜色与卡片轮廓呼应。",
+            "底部显示扬声器、带斜线的麦克风和红色挂断按钮。"
+          ],
+          "evidence_boundaries": [
+            "WABetaInfo 2022-02-19报道的iOS beta22.5.0.70，属于历史测试版。",
+            "静态图能确认波形的外观和位置，不能推算动效节奏、触发阈值、是否持续运动。",
+            "Meta 2022-12-14官方文章说明彩色波形帮助识别摄像头关闭时的发言者；不据此认定测试版UI后来完全保留。"
+          ]
+        },
+        {
+          "id": "obs-fb",
+          "material_id": "mat-fb-active",
+          "visible_facts": [
+            "房间标题下有三位大头像；Amanda外沿有不等宽的蓝紫色轮廓，另两位头像右下显示静音小标。",
+            "发言区与下方关注者、听众头像分区；光环占用头像外围空间，没有额外横向声波区。",
+            "深色背景提高亮色轮廓与头像的视觉分离。"
+          ],
+          "evidence_boundaries": [
+            "2021-06-21官方发布素材，作为历史语音房延展；不能代表当前Facebook产品功能。",
+            "静态帧不能区分光环旋转、呼吸或随音量形变，也不证明发言者切换速度。",
+            "多人主持/听众的空间组织与用户单人通话任务不同，只迁移局部提示机制。"
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "id": "cmp-perimeter",
+          "material_ids": [
+            "mat-tg-active",
+            "mat-fb-active"
+          ],
+          "comparison_findings": [
+            "两者把反馈绑定到头像外沿，不必增加横向波形区域。",
+            "Telegram使用浅色半透明大轮廓，Facebook在黑底多人头像中使用饱和蓝紫光环。",
+            "Telegram有短片轮廓变化证据；Facebook只有静态外观证据。"
+          ],
+          "design_judgment": "外沿反馈能把注意力留在人像；轮廓的对比和扩张范围必须随背景与头像密度调整。",
+          "recommendation": "用户的模糊照片底适合先尝试低透明度轮廓；若与肤色和亮背景混在一起，再加入窄而清楚的边缘。",
+          "applicability": "头像周围有留白，且语音状态可驱动视觉反馈。",
+          "tradeoffs": [
+            "大幅扩张会抢走姓名、字幕的注意力。",
+            "高饱和光环在模糊暖色背景上可能变成装饰焦点。"
+          ],
+          "evidence_boundaries": [
+            "从构图推导方案适配性，未验证对识别效率或沉浸感的效果。",
+            "不比较两产品的动效频率或音量映射。"
+          ]
+        },
+        {
+          "id": "cmp-placement",
+          "material_ids": [
+            "mat-tg-active",
+            "mat-wa-active",
+            "mat-fb-active"
+          ],
+          "comparison_findings": [
+            "Telegram把声纹外观并入单人大头像；WhatsApp把声波形状与小头像在参与者卡片中并列。",
+            "Facebook语音房同样把提示收在头像边缘，更偏向多人中的视觉区分。",
+            "三者均保留人物识别图像；真正用于外观比较的是波纹位置、面积与颜色，而非人物照片本身。"
+          ],
+          "design_judgment": "单人界面可把反馈贴近人像；多人卡片可容纳可比较的独立波形，但会占用更多宽度。",
+          "recommendation": "先保留用户中央大头像；将WhatsApp作为未来多人卡片的参考，而非直接在当前人像旁增加宽波形。",
+          "applicability": "当前以单个通话对象为主体，底部字幕还需要独立阅读空间。",
+          "tradeoffs": [
+            "独立波形更显眼，但可能与字幕形成第二视觉中心。",
+            "外沿波纹节省布局空间，但在亮背景或缩小时可能难以辨识。"
+          ],
+          "evidence_boundaries": [
+            "人数、版本与页面任务不同，比较的是局部设计机制。",
+            "未获得同一产品同一版本的静音、聆听、说话完整状态序列。"
+          ]
+        }
+      ],
+      "current_state": {
+        "id": "current-analysis",
+        "user_provided_facts": [
+          "用户称该图为正在做的语音通话界面，并希望搜集头像声纹动效相关竞品。"
+        ],
+        "goal_relationship": "需要为现有人像主体补充可比较的实时语音状态表现形式。",
+        "inferences": [
+          "头像外有留白，可尝试外沿反馈。",
+          "字幕已占据底部阅读区域，动效靠近头像更容易保持空间分工。"
+        ],
+        "reference_claim_ids": [
+          "overall",
+          "insight-tg",
+          "insight-wa"
+        ],
+        "evidence_boundaries": [
+          "仅有静态现状，不能认定现有方案缺失动效。",
+          "未提供品牌动效规范、状态逻辑、降低动态效果要求或设备性能约束。"
+        ]
+      }
+    },
+    "coverage_assessment": {
+      "status": "limited",
+      "summary": "3个独立产品，只有Telegram含可观察的动态片段，其余为历史静态外观；可比较位置与表现形式，不能总结行业趋势、当前版本或精确动效规范",
+      "research_question": "通话中声音反馈如何与头像结合，哪种形式适合当前单人大头像界面？",
+      "questions": [
+        {
+          "id": "q-perimeter",
+          "question": "头像外沿有哪些可比较的声音状态表现？",
+          "material_ids": [
+            "mat-tg-active",
+            "mat-fb-active"
+          ],
+          "comparison_ids": [
+            "cmp-perimeter"
+          ],
+          "strategies": [
+            "半透明有机轮廓",
+            "高对比渐变光环"
+          ],
+          "status": "comparable"
+        },
+        {
+          "id": "q-placement",
+          "question": "反馈应依附头像还是放在头像旁？",
+          "material_ids": [
+            "mat-tg-active",
+            "mat-wa-active",
+            "mat-fb-active"
+          ],
+          "comparison_ids": [
+            "cmp-placement"
+          ],
+          "strategies": [
+            "头像外沿反馈",
+            "卡片内头像旁独立声波"
+          ],
+          "status": "comparable"
+        }
+      ],
+      "gaps": [
+        {
+          "reason": "evidence_boundary",
+          "detail": "三例均为历史版本；仅Telegram视频可见形变，不能从现有素材确认声画同步、精确速度、音量映射与完整状态切换。",
+          "question_ids": [
+            "q-perimeter",
+            "q-placement"
+          ],
+          "source_attempt_ids": [
+            "tg-official",
+            "wa-beta",
+            "fb-official"
+          ]
+        },
+        {
+          "reason": "subscription_restricted",
+          "detail": "Mobbin分类及OCR检索可用，但公开详情有限，更多完整原图受Pro限制；没有购买或绕过订阅。",
+          "question_ids": [
+            "q-perimeter",
+            "q-placement"
+          ],
+          "source_attempt_ids": [
+            "mobbin-call",
+            "mobbin-ocr"
+          ]
+        },
+        {
+          "reason": "permission_restricted",
+          "detail": "Refero公开部分可见，更多结果显示登录/Pro要求；已查看Telegram详情但非目标声纹。",
+          "question_ids": [
+            "q-placement"
+          ],
+          "source_attempt_ids": [
+            "refero-voice"
+          ]
+        },
+        {
+          "reason": "semantic_rejected",
+          "detail": "Discord已下载完整通话图未出现清楚的目标声纹，上游服务器页面不匹配；X图源404。",
+          "question_ids": [
+            "q-perimeter"
+          ],
+          "source_attempt_ids": [
+            "discord-guide",
+            "discord-overlay",
+            "spaces-blog"
+          ]
+        },
+        {
+          "reason": "quality_rejected",
+          "detail": "Clubhouse历史图尺寸小且人脸文字模糊，发言环不可可靠辨识；仅保留文字线索。",
+          "question_ids": [
+            "q-perimeter"
+          ],
+          "source_attempt_ids": [
+            "club-article"
+          ]
+        },
+        {
+          "reason": "scope_imbalance",
+          "detail": "微信、Soul等国内候选未取得可核验目标声纹完整图；本轮不足以代表国内产品。",
+          "question_ids": [
+            "q-perimeter",
+            "q-placement"
+          ],
+          "source_attempt_ids": [
+            "wechat-guide"
+          ]
+        }
+      ],
+      "user_decision": {
+        "status": "not_required",
+        "research_question": "通话中声音反馈如何与头像结合，哪种形式适合当前单人大头像界面？",
+        "provenance": "not_required"
+      }
+    },
+    "information_gaps": [
+      {
+        "section": "当前版本与动态参数",
+        "status": "unknown",
+        "reason": "素材不足以确认2026界面、动画时长、缓动、音量响应、降噪阈值或静音切换。"
+      },
+      {
+        "section": "国内与更多动态案例",
+        "status": "unknown",
+        "reason": "国内目标录屏未取得；Discord与Clubhouse可留作后续实机录屏方向，当前未当成有效视觉证据。"
+      }
+    ],
+    "methodology": [
+      {
+        "title": "检索与停止范围",
+        "text": "先查Mobbin的Call分类、call截图文字，再查Refero的voice call；按avatar speaking animation、active speaker indicator、audio waveform等词扩展官方与公开来源。数据库仍有受限内容，本轮因公开可比较样本已形成、更多预览噪声与权限边界而收窄交付，未宣称来源耗尽。"
+      },
+      {
+        "title": "动态与静态",
+        "text": "Telegram来源：2023-12-31官方Calls and Bots视频，取3.45–4.65秒原速循环，保留完整App屏幕；只有轮廓形变是动态直接证据。WhatsApp：2022-02-19 iOS beta22.5.0.70完整静态图，2022-12-14 Meta官方calling文章佐证彩色波形功能。Facebook：2021-06-21官方Live Audio Rooms发布图，裁掉外部设备留白，作为历史延展。"
+      },
+      {
+        "title": "素材来源与可重现性",
+        "text": "素材均由浏览器访问公开来源后下载；没有把来源网站整页、搜索缩略图、概念稿或重绘图充当产品UI。每张图可在详情中回看来源、版本、审核理由与证据链。归档日期为2026-11-05，来源发布时间另标。"
+      },
+      {
+        "title": "旁证与未纳入",
+        "text": "WhatsApp官方功能说明：https://about.fb.com/news/2022/12/improved-calling-features-on-whatsapp/ 。Discord与Clubhouse有发言指示器文字线索，但当前图片不足以证明具体目标效果，保留在来源候选处置中。用户现状图仅用于适配判断。"
+      }
+    ],
+    "quality_review": {
+      "review_type": "agent_self_review",
+      "independent": false,
+      "reviewed_claim_ids": [
+        "overall",
+        "group-ripple",
+        "group-wave",
+        "group-halo",
+        "insight-tg",
+        "insight-wa",
+        "insight-fb",
+        "current-fit",
+        "next-order",
+        "q-silence",
+        "q-source",
+        "q-caption"
+      ],
+      "checks": {
+        "evidence_supported": true,
+        "reference_value_clear": true,
+        "research_relevant": true,
+        "exceptions_considered": true,
+        "duplicates_resolved": true,
+        "generic_claims_removed": true
+      },
+      "edits": [],
+      "notes": [
+        "逐图复核观察、审核、分组、卡片与综合建议；没有把静态图写成动态时序证据。",
+        "三例均显式标记历史版本，Facebook标为语音房延展；没有宣称当前产品或行业完整覆盖。",
+        "用户图不能证明没有动效；1–2层、状态策略属于待验证设计建议。",
+        "自查为同一Agent完成，不是独立验证。"
+      ]
+    }
+  },
+  "report_schema_version": 1,
+  "generation": {
+    "mode": "formal",
+    "analysis_status": "provided",
+    "analysis_standard": "v2_agent_self_review",
+    "standard_acceptance": "not_assessed"
+  }
+}
